@@ -1,0 +1,32 @@
+THE JINN WEDDING - 2 SHORTS FOR DADDY TALES (vertical 1080x1920, under 60 s, "DADDY TALES" at the bottom)
+==========================================================================================================
+
+ORDER (at most one Short a day; not on the same day as a Rake Short)
+1. short_jinn_1_hooves.mp4 - the day the long video goes up, or the day after
+2. short_jinn_2_ruin.mp4   - two days later (it gives away the twist, so it goes second)
+Time of day: as in UPLOAD_PLAN.txt (start of your viewers' darkest block, or 6 PM New York time with Schedule).
+
+FOR EACH SHORT
+- Upload as a Short on Daddy Tales. "Related video": The Jinn Wedding (the long film) - a tappable link to it on the Short.
+- Audience: "No, it's not made for kids".
+- "Full story: The Jinn Wedding" shows over the last 3 seconds.
+
+1  short_jinn_1_hooves.mp4  (44 s)
+   Opens on: the lights flicker and the guests' eyes shine in the dark (within 2 s).
+   Then: "Noura. Look at their feet." - the hooves under the dresses - "Run? Where to?" - "Keep playing. Whatever you see, do not stop."
+   Title:        She Sang at a Wedding. The Guests Had Hooves.
+   Description:  Kuwait, 1997. The most famous wedding singer in Kuwait looked down at the dance floor. Full story: the related video below. #jinn #horror #shorts
+   Hook on screen: "She sang at a wedding. / The guests had hooves."
+
+2  short_jinn_2_ruin.mp4  (52 s)
+   Opens on: a boom, the hall frozen, the mother of the bride's hand raised - "Enough. Thank you, Noura. You were everything they said."
+   Then: the man in the sand - "Nobody lives in this house." - she turns: a burned ruin - hundreds of small hoofprints.
+   Title:        They Played a Wedding All Night. The House Wasn't There.
+   Description:  At dawn a man asked them why they were at a house that had been empty for years. Full story: the related video below. #scarystories #jinn #shorts
+   Hook on screen: "They played all night. / The house wasn't there."
+
+TIKTOK / REELS: the same two files work as they are (vertical, under 60 s, subtitles burned in).
+Remade with: python3 make_jinn_shorts.py (from jinn-wedding-stick/out/jinn_1080p_upload.mp4).
+
+CHECK AFTER 48 HOURS: "Viewed vs swiped away" above 70 % is good. If most people swipe in the first second,
+tell me which one and I'll re-cut it to open on a stronger frame.

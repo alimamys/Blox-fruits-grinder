@@ -21,12 +21,12 @@ DIP = 0.17  # seconds of fade to / from black where two moments are joined
 
 SHORTS = [
     # name, [(start, end) in the film, s], hook line 1 (white), hook line 2 (red)
-    # the hall: eyes shining in the dark, "Look at their feet", the hooves, "Run? Where to?", "Keep playing."
-    ('D_jinn_hooves', [(137.95, 186.0)], 'She sang at a wedding.', 'The guests had hooves.'),
-    # dawn: the mother of the bride raises her hand, "You were everything they said", the man in the sand, the ruin
-    ('E_jinn_ruin', [(211.85, 269.15)], 'They played all night.', "The house wasn't there."),
-    # the call ("Five hundred dinars"), then Yadda's warning and the phone in the majlis ringing
-    ('F_jinn_call', [(45.12, 74.05), (291.85, 306.62)], 'If a stranger calls you,', 'ask whose wedding it is.'),
+    # opens on "And when the lights flickered, their eyes shone..." (the eyes in the dark within 2 s), then
+    # "Noura. Look at their feet.", the hooves, "Run? Where to?", "Keep playing. Whatever you see, do not stop."
+    ('jinn_1_hooves', [(142.0, 186.0)], 'She sang at a wedding.', 'The guests had hooves.'),
+    # opens on the boom and the frozen hall (the mother of the bride's hand up), "Enough. Thank you, Noura. You were
+    # everything they said.", the man in the sand, the ruin, the hoofprints
+    ('jinn_2_ruin', [(217.45, 269.15)], 'They played all night.', "The house wasn't there."),
 ]
 
 
