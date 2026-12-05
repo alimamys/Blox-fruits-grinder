@@ -16,8 +16,8 @@
   integrated, LRA 4.3 LU, true peak -2.9 dBFS. The only run of exact silence is the 2.5 s of black at the end. The
   effects sit above the bed (about -40 dBFS): the brake builds to about -11 dBFS RMS, the impact -12, the car doors
   -18 to -26, the knock -18, the petrol pump -17, the night door closing -26.
-- **Files:** `out/road_1080p_send.mp4` (6.8 Mb/s, 349 MB, the copy to upload), `out/road_1080p_upload.mp4`
-  (388 MB), `previews/road_stick_720p.mp4` (23 MB), three thumbnails in `youtube/`.
+- **Files:** `out/road_1080p_send.mp4` (6.8 Mb/s, 350 MB, the copy to upload), `out/road_1080p_upload.mp4`
+  (395 MB), `previews/road_stick_720p.mp4` (23 MB), three thumbnails in `youtube/`.
 - **After review (v2):** in the car, Faisal and Mariam now sit side-on facing the windscreen, on the seat cushions,
   with their legs down to the floor of the footwell (a new side-on seated pose in `StickPerson`: thighs forward, shins
   to the floor, arms reaching forward to the wheel or resting on the lap, long robes falling over the knees; `headTurn`
