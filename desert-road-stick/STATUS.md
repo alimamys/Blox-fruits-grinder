@@ -1,24 +1,22 @@
-# The Jinn Wedding (stick-figure film): status
+# The Girl on the Desert Road (stick-figure film): status
 
-**Done.** The whole film is rendered, checked and packaged for YouTube (`youtube/UPLOAD.txt`).
+**Done.** The whole film is rendered, checked and packaged for YouTube (`youtube/UPLOAD.txt`, Daddy Tales).
 
-- **Story:** the legend's own names and beats (Noura the taqaqa and her band, Sabahiya, 1997, the call from the mother
-  of the bride, 500 dinars, the silent driver, the unknown house, the guests' eyes and hooves, the sounds behind the
-  walls, playing until dawn, the man in the sand, the ruin, the hoofprints, Noura never singing at a wedding again,
-  the story printed without her name), framed by a girl and her yadda in the majlis. Told as an unproven legend; it
-  makes no claim about any real person.
-- **Length:** 5:09 (7427 frames at 24 fps), 44 voice lines, all passing Whisper QA.
-- **Frame QA:** `node scripts/qa.mjs --every=2`: 0 findings over all frames.
-- **Sound:** the first full render had only the voices: the audio manifest had been written before the sounds were
-  in place, so every bed and effect was skipped as "missing". Fixed with `npm run retime`, and `npm run check` now
-  warns about any sound that is on disk but not in the manifest. The mix was then set against the voices (the
-  wedding drums about 5 dB under speech in the pauses and about 12 dB under it behind the narration, no chatter in
-  the jinn's hall because "nobody spoke"), the sounds behind the walls land on Yadda's words, and the hooves are
-  snapped to the drum loop's beat grid so they click in time with the drums.
-- **Newspaper (after review):** the crime magazine became the front page of a 1990s Kuwaiti daily: an invented paper,
-  "Sawt Al-Deera" (صوت الديرة), with a thuluth masthead, issue number, Saturday 6 Dhu al-Qadah 1417 / 15 March 1997,
-  48 pages for 100 fils, the weather and contents "ears", a red kicker and a heavy headline ("A taqaqa and her band
-  played a wedding until dawn... in an abandoned house!"), a halftone photo of the ruin and justified columns, with an
-  English translation strip. Yadda's line now says "A newspaper printed the story" (re-voiced, Whisper QA passed).
-- **Costs:** images $0.16 (8 plates) and Fish voices about $0.10 (generation and casting auditions) - about $0.26,
-  within the $0.40 estimate.
+- **Story:** an original story on the vanishing-hitchhiker legend, set in the Gulf (`SCRIPT.md`). Three turns: the girl
+  died twenty years ago; Faisal is the driver who hit her and never stopped; and the whole film is his confession to
+  her mother, which we only see at the end. It ends on the open question: "She forgave me on the road. Her mother
+  hasn't. And I still don't know which one I deserve." All characters, places and events are invented.
+- **Length:** 6:38.6 (9567 frames at 24 fps), 56 voice lines (Faisal, Mariam, her mother, the attendant), all passing
+  Whisper QA.
+- **Frame QA:** `node scripts/qa.mjs --every=2`: 0 findings over all frames (`logs/qa.txt`). Review sheets of every
+  scene were checked by eye and fixed (the seated figures in the car, the attendant's scale, the photograph, the
+  mirror close-ups, the jacket, the flashback car); the final contact sheets (`previews/check_contact_*.jpg`, every 4 s)
+  were checked again after the render.
+- **Sound:** the audio manifest lists every bed and effect (`npm run check`: 0 warnings). Master: -15.0 LUFS
+  integrated, LRA 4.3 LU, true peak -2.9 dBFS. The only run of exact silence is the 2.5 s of black at the end. The
+  effects sit above the bed (about -40 dBFS): the brake builds to about -11 dBFS RMS, the impact -12, the car doors
+  -18 to -26, the knock -18, the petrol pump -17, the night door closing -26.
+- **Files:** `out/road_1080p_send.mp4` (6.8 Mb/s, 349 MB, the copy to upload), `out/road_1080p_upload.mp4`
+  (388 MB), `previews/road_stick_720p.mp4` (23 MB), three thumbnails in `youtube/`.
+- **Costs:** images $0.23 (8 plates with gpt-image-2.5-flare, medium) and Fish voices about $0.09 - about $0.32,
+  within the $0.35 estimate.
