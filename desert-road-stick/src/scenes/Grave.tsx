@@ -26,7 +26,7 @@ export const Grave: React.FC = () => {
 	const world = () => (
 		<g>
 			<FoldedJacket x={960} y={978} s={1.15} />
-			<Person is={Faisal} name="faisal" x={1290} y={G.ground} s={1.25} frame={f} turn={-0.3} look={[-1, 0.5]} brows="worried" mouth="flat" arms="down" overlapOk />
+			<Person is={Faisal} name="faisal" x={1290} y={G.ground} s={1.25} frame={f} turn={-0.3} look={[-1, 0.5]} brows="worried" mouth="flat" arms="down" overlapOk edge />
 		</g>
 	);
 	void t;

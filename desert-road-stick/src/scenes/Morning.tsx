@@ -29,7 +29,7 @@ export const Morning: React.FC = () => {
 		shot(T('faisal_023_wall'), 'house_day', 2.4, 2.5, [DOOR_X, 620], [DOOR_X, 620], {tag: 'out'}),
 		shot(tIn, 'majlis_old', 1.2, 1.3, [960, 520], [960, 480], {tag: 'in', light: 'warm'}),
 		// "There was a photograph. The same girl. The same white dress."
-		shot(T('faisal_024_photo', 0.2), 'majlis_old', 2.6, 3.6, [(fx0 + fx1) / 2, (fy0 + fy1) / 2], [(fx0 + fx1) / 2, (fy0 + fy1) / 2 - 10], {tag: 'in', light: 'warm'}),
+		shot(T('faisal_024_photo', 0.2), 'majlis_old', 2.6, 3.6, [(fx0 + fx1) / 2, (fy0 + fy1) / 2], [(fx0 + fx1) / 2, (fy0 + fy1) / 2 - 10], {tag: 'photo', light: 'warm'}),
 		// "My daughter died twenty years ago..."
 		shot(T('mother_001_died'), 'majlis_old', 2.6, 2.7, [1320, 520], [1320, 515], {tag: 'in', light: 'warm'}),
 		shot(T('mother_002_bend', 0.5), 'majlis_old', 1.3, 1.35, [960, 540], [960, 540], {tag: 'in', light: 'warm'}),
@@ -38,6 +38,7 @@ export const Morning: React.FC = () => {
 	const world = (s: Shot) => {
 		const fd = talk('faisal');
 		const md = talk('mother');
+		if (s.tag === 'photo') return <Photo f={f} />;
 		if (s.tag === 'in')
 			return (
 				<g>
