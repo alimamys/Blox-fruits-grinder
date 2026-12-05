@@ -26,5 +26,11 @@
   the bend, 0.82 -> 0.62 at the house), the attendant about pump height (0.88 -> 0.7), and Faisal and her mother
   shorter than the doorway in the morning (1.0 -> 0.72, 0.84 -> 0.66). Close shots were re-aimed to keep the faces in
   frame. Frame QA: 0 findings again.
+- **After review (v3):** the outside shots used to show Faisal in the car as a tiny head (scale 0.55), which made
+  Mariam and the attendant look like giants next to him. The car is now a taller SUV with bigger windows, and Faisal
+  (and Mariam, when she is in the back) are drawn at full scale in the windows - head and shoulders, clipped by the
+  glass - so they match the people standing outside. Mariam is now smaller than Faisal everywhere: 0.72 at the bend
+  (was 0.77), 0.58 at the house (was 0.62), and in the back seat 2.15 against his 2.6 (was 2.4). The attendant at 0.7
+  matches Faisal in the window. Thumbnails A and B were re-rendered. Frame QA: 0 findings in frames 0-9566.
 - **Costs:** images $0.23 (8 plates with gpt-image-2.5-flare, medium) and Fish voices about $0.09 - about $0.32,
   within the $0.35 estimate.

@@ -41,7 +41,8 @@ export const Car: React.FC<{x: number; y: number; s?: number; frame: number; dis
 			</g>
 		</g>
 	);
-	const win: Pt[] = [[-200, -150], [110, -150], [160, -224], [-150, -224]];
+	// a tall Gulf SUV: high roof, big side windows (the people inside are seen head and shoulders at their real scale)
+	const win: Pt[] = [[-235, -150], [125, -150], [165, -268], [-180, -268]];
 	return (
 		<g transform={`translate(${x} ${y}) scale(${s})`}>
 			{lights ? (
@@ -51,7 +52,7 @@ export const Car: React.FC<{x: number; y: number; s?: number; frame: number; dis
 				</g>
 			) : null}
 			<ellipse cx={0} cy={-2} rx={320} ry={13} fill="#000" opacity={0.35} />
-			<path d={wobPoly([[-320, -60], [-310, -150], [-170, -244], [180, -244], [270, -150], [310, -70], [300, -50], [-310, -50]], sd + 10, 1)} fill={color} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+			<path d={wobPoly([[-320, -60], [-312, -150], [-205, -288], [175, -288], [275, -150], [310, -70], [300, -50], [-310, -50]], sd + 10, 1)} fill={color} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
 			<path d={wobLine(-300, -112, 300, -112, sd + 14, 0.6)} stroke="#3a3c44" strokeWidth={4} />
 			<defs>
 				<clipPath id={`cw_${id}`}>
@@ -61,15 +62,15 @@ export const Car: React.FC<{x: number; y: number; s?: number; frame: number; dis
 			<path d={wobPoly(win, sd + 11, 0.5)} fill="#2a3242" stroke={INK} strokeWidth={5} />
 			<g clipPath={`url(#cw_${id})`}>{inside}</g>
 			<path d={wobPoly(win, sd + 11, 0.5)} fill="#dfe8f0" opacity={0.1} />
-			<path d={wobLine(-30, -224, -30, -150, sd + 12, 0.5)} stroke={INK} strokeWidth={6} />
+			<path d={wobLine(-30, -268, -30, -150, sd + 12, 0.5)} stroke={INK} strokeWidth={6} />
 			<path d={wobCircle(296, -104, 12, sd + 13, 0.5, 8)} fill={lights ? '#fff6c8' : '#9a9070'} stroke={INK} strokeWidth={3} />
 			<path d={wobCircle(-306, -104, 9, sd + 15, 0.5, 8)} fill={brake ? '#ff3a2a' : '#a8241c'} stroke={INK} strokeWidth={3} />
 				{brake ? <circle cx={-306} cy={-104} r={40} fill="#ff3a2a" opacity={0.25} /> : null}
 				{door > 0 ? (
 					// the back door swung open toward us: a dark gap in the body and the door panel turned out
 					<g>
-						<path d={wobPoly([[-200, -150], [-30, -150], [-30, -56], [-200, -56]], sd + 16, 0.5)} fill="#07080c" stroke={INK} strokeWidth={4} />
-						<path d={wobPoly([[-200, -150], [-200 - 120 * door, -160], [-200 - 120 * door, -50], [-200, -56]], sd + 17, 0.5)} fill={color} stroke={INK} strokeWidth={5} />
+						<path d={wobPoly([[-235, -150], [-30, -150], [-30, -56], [-235, -56]], sd + 16, 0.5)} fill="#07080c" stroke={INK} strokeWidth={4} />
+						<path d={wobPoly([[-235, -150], [-235 - 120 * door, -160], [-235 - 120 * door, -50], [-235, -56]], sd + 17, 0.5)} fill={color} stroke={INK} strokeWidth={5} />
 					</g>
 				) : null}
 			{wheel(-190, 1)}

@@ -51,7 +51,7 @@ export const Road: React.FC = () => {
 		return (
 			<g>
 				<Glow cx={B.girl[0]} cy={B.girl[1] - 120} r={260} color="#fff4c8" k={0.55 * lit} />
-				<Person is={Mariam} name="mariam" x={B.girl[0]} y={B.girl[1]} s={0.77} frame={f} look={[-1, 0]} eyes="dot" mouth="flat" arms="down" idle overlapOk />
+				<Person is={Mariam} name="mariam" x={B.girl[0]} y={B.girl[1]} s={0.72} frame={f} look={[-1, 0]} eyes="dot" mouth="flat" arms="down" idle overlapOk />
 				{carIn ? (
 					<g>
 						<HeadlightPool x={x} y={B.road - 10} s={0.78} k={1 - 0.6 * ramp(t, tStop, tStop + 0.6)} />

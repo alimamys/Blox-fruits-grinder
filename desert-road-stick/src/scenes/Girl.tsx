@@ -40,7 +40,7 @@ export const Girl: React.FC = () => {
 			return (
 				<g>
 					<Glow cx={B.girl[0]} cy={B.girl[1] - 120} r={260} color="#fff4c8" k={0.3} />
-					{k < 0.98 ? <Person is={Mariam} name="mariam" x={gx} y={B.girl[1]} s={0.77} frame={f} look={[-1, 0.2]} talk={md.talk} viseme={md.viseme} eyes="dot" mouth="flat" arms="down" overlapOk opacity={1 - ramp(t, at('door') + 0.6, at('door') + 0.95)} /> : null}
+					{k < 0.98 ? <Person is={Mariam} name="mariam" x={gx} y={B.girl[1]} s={0.72} frame={f} look={[-1, 0.2]} talk={md.talk} viseme={md.viseme} eyes="dot" mouth="flat" arms="down" overlapOk opacity={1 - ramp(t, at('door') + 0.6, at('door') + 0.95)} /> : null}
 					<Car x={STOP_X} y={B.road} s={0.78} frame={f} lights brake door={door} inside={<CarHeads f={f} driver={{look: [-0.4, -0.2], talk: fd.talk, viseme: fd.viseme}} />} id="g1" />
 				</g>
 			);

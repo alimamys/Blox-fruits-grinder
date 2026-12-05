@@ -50,7 +50,7 @@ export const Memory: React.FC = () => {
 		const x = lerp(-700, 1060, ramp(t, T('faisal_030_january', 0.35), tThump));
 		return (
 			<g>
-				<Person is={Mariam} name="mariam" x={lerp(1180, 1240, ramp(t, s.t, tThump))} y={B.girl[1]} s={0.77} frame={f} pose="walk" turn={0.8} phase={t * 3} look={[1, 0]} eyes="dot" mouth="flat" arms="down" small overlapOk />
+				<Person is={Mariam} name="mariam" x={lerp(1180, 1240, ramp(t, s.t, tThump))} y={B.girl[1]} s={0.72} frame={f} pose="walk" turn={0.8} phase={t * 3} look={[1, 0]} eyes="dot" mouth="flat" arms="down" small overlapOk />
 				<HeadlightPool x={x} y={B.road - 10} s={0.78} />
 				<Car x={x} y={B.road} s={0.78} frame={f} dist={x} lights color={OLD_CAR} inside={<CarHeads f={f} young driver={{mouth: 'grin'}} />} id="m1" />
 			</g>

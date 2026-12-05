@@ -47,7 +47,7 @@ export const Thumb: React.FC<{v: 'A' | 'B' | 'C'}> = ({v}) => {
 					<Stage set="bend_night" z={2.7} f={[B.girl[0] - 40, 700]} t={0}>
 						<Glow cx={B.girl[0]} cy={B.girl[1] - 110} r={260} color="#fff4c8" k={0.7} />
 						<HeadlightPool x={500} y={B.road - 10} s={0.78} />
-						<Mariam x={B.girl[0]} y={B.girl[1]} s={0.77} frame={0} look={[-1, 0.1]} eyes="dot" mouth="flat" arms="down" idle={false} />
+						<Mariam x={B.girl[0]} y={B.girl[1]} s={0.72} frame={0} look={[-1, 0.1]} eyes="dot" mouth="flat" arms="down" idle={false} />
 					</Stage>
 				</AbsoluteFill>
 				<Words x={60} y={60} rot={-3} lines={[{t: "DON'T", c: '#fff', size: 200}, {t: 'STOP.', c: '#ff3b30', size: 230}]} />

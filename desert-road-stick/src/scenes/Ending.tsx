@@ -55,7 +55,7 @@ export const Ending: React.FC = () => {
 		return (
 			<g>
 				<Glow cx={B.girl[0]} cy={B.girl[1] - 120} r={260} color="#fff4c8" k={0.5} />
-				<Person is={Mariam} name="mariam" x={lerp(B.girl[0], STOP_X - 110, toDoor)} y={B.girl[1]} s={0.77} frame={f} look={[-1, 0.1]} eyes="dot" mouth="faint" arms="down" opacity={1 - ramp(t, tLast + 2.1, tLast + 2.5)} overlapOk />
+				<Person is={Mariam} name="mariam" x={lerp(B.girl[0], STOP_X - 110, toDoor)} y={B.girl[1]} s={0.72} frame={f} look={[-1, 0.1]} eyes="dot" mouth="faint" arms="down" opacity={1 - ramp(t, tLast + 2.1, tLast + 2.5)} overlapOk />
 				{x > -800 ? (
 					<g>
 						<HeadlightPool x={x} y={B.road - 10} s={0.78} k={1 - 0.6 * ramp(t, tStop, tStop + 0.6)} />

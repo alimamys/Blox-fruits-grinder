@@ -106,7 +106,7 @@ export const Driver: React.FC<{f: number; young?: boolean; p?: PP; jacket?: bool
 /** Mariam on the back seat, side-on facing forward, feet on the floor, hands in her lap (in his jacket once he has given it) */
 export const BackSeat: React.FC<{f: number; p?: PP; jacket?: boolean}> = ({f, p = {}, jacket = true}) => {
 	const {turn, ...rest} = p;
-	return <Person is={Mariam} name="mariam" x={C.back[0]} y={C.back[1]} s={2.4} pose="sit" seatH={65} reach={[70, 51]} frame={f} turn={0.75} headTurn={turn} look={[0.6, -0.1]} arms="lap" open={jacket ? JACKET : undefined} edge overlapOk {...rest} />;
+	return <Person is={Mariam} name="mariam" x={C.back[0]} y={C.back[1]} s={2.15} pose="sit" seatH={72} reach={[72, 63]} frame={f} turn={0.75} headTurn={turn} look={[0.6, -0.1]} arms="lap" open={jacket ? JACKET : undefined} edge overlapOk {...rest} />;
 };
 
 /** both of them in the car (either can be left out) and the desert sliding past the windows */
@@ -231,11 +231,13 @@ export const CarHeads: React.FC<{f: number; driver?: PP | null; back?: PP | null
 	const D = young ? YoungFaisal : Faisal;
 	return (
 		<g>
-			<rect x={-220} y={-240} width={400} height={100} fill="#0b0d14" />
-			{driver ? <D headOnly x={80} y={-40} s={0.55} frame={f} turn={0.6} look={[1, 0]} {...driver} /> : null}
-			{back ? <Mariam headOnly x={-115} y={-40} s={0.55} frame={f} turn={0.2} look={[0.3, 0]} {...back} /> : null}
+			<rect x={-250} y={-280} width={430} height={140} fill="#0b0d14" />
+			{/* head and shoulders through the side windows, at the same scale as the people standing outside (the window
+			    clips the rest): Faisal at the wheel, Mariam a little smaller in the back */}
+			{driver ? <D x={70} y={62} s={1.05} frame={f} turn={0.6} look={[1, 0]} arms="down" {...driver} /> : null}
+			{back ? <Mariam x={-135} y={36} s={0.92} frame={f} turn={0.2} look={[0.3, 0]} arms="down" {...back} /> : null}
 			{hand > 0 ? (
-				<g opacity={hand} transform="translate(-150 -178)">
+				<g opacity={hand} transform="translate(-175 -200) scale(1.3)">
 					<path d="M-14,14 L-14,-4 L-16,-22 M-6,10 L-6,-14 L-6,-30 M2,10 L2,-14 L3,-32 M10,10 L10,-10 L12,-26 M14,16 L20,4 L26,-6" stroke="#141414" strokeWidth={9} strokeLinecap="round" fill="none" />
 					<path d="M-14,14 L-14,-4 L-16,-22 M-6,10 L-6,-14 L-6,-30 M2,10 L2,-14 L3,-32 M10,10 L10,-10 L12,-26 M14,16 L20,4 L26,-6" stroke="#e3cdb8" strokeWidth={5} strokeLinecap="round" fill="none" />
 					<ellipse cx={-1} cy={18} rx={17} ry={14} fill="#e3cdb8" stroke="#141414" strokeWidth={3} />

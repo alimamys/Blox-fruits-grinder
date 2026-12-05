@@ -46,7 +46,7 @@ export const House: React.FC = () => {
 				<HeadlightPool x={cx} y={CAR_Y - 10} s={0.62} k={out ? 0.5 : 1} />
 				<Car x={cx} y={CAR_Y} s={0.62} frame={f} dist={cx} lights door={out && t < tRun ? 0 : 0} inside={<CarHeads f={f} back={out ? null : {look: [1, -0.1]}} />} id="h1" />
 				{out && gone < 1 ? (
-					<Person is={Mariam} name="mariam" x={w.x} y={CAR_Y + 10} s={0.62} frame={f} pose={w.moving ? 'walk' : 'stand'} turn={w.moving ? 0.8 : -0.3} phase={w.phase} look={w.moving ? [1, 0] : [-1, 0]} open={JACKET} talk={md.talk} viseme={md.viseme} mouth="faint" arms="down" opacity={1 - gone} overlapOk />
+					<Person is={Mariam} name="mariam" x={w.x} y={CAR_Y + 10} s={0.58} frame={f} pose={w.moving ? 'walk' : 'stand'} turn={w.moving ? 0.8 : -0.3} phase={w.phase} look={w.moving ? [1, 0] : [-1, 0]} open={JACKET} talk={md.talk} viseme={md.viseme} mouth="faint" arms="down" opacity={1 - gone} overlapOk />
 				) : null}
 			</g>
 		);
