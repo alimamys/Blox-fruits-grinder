@@ -26,11 +26,12 @@ which one I deserve."
   (`scripts/images/stick_sets.py`) and repainted by `gpt-image-2.5-flare` at medium quality
   (`scripts/images/stick_plates.py`, ledger `logs/image_costs.jsonl`).
 - **Cast in code:** Faisal (now and at nineteen), Mariam, her mother and the attendant
-  (`src/components/characters/Cast.tsx`, on `StickPerson`, which now also draws a beard). The car has an opening
+  (`src/components/characters/Cast.tsx`, on `StickPerson`, which now also draws a beard and sits side-on in a car
+  seat: `pose="sit"` with `turn` >= 0.5, `seatH`, `reach` and `headTurn`). The car has an opening
   back door and brake lights; the folded jacket and the windscreen crack are in `src/stick/props.tsx`.
 - **Scenes:** `src/scenes/*.tsx`, one per chapter, built with the stick kit (`src/stick/kit.tsx`): a shot list per
-  scene cut on the real voice lines. The car interior (front-facing seated figures behind the seat fronts cut from
-  the plate, the desert passing in the windows), the mirror close-ups, the photograph, the gravestone date and the
+  scene cut on the real voice lines. The car interior (both seated side-on facing the windscreen, feet on the floor,
+  the desert passing in the windows), the mirror close-ups, the photograph, the gravestone date and the
   title are in `src/scenes/common.tsx`.
 - **Sound:** the brakes, the car door, the petrol pump, the knock, the impact, the station hum and the desert wind
   are built from CC0 / CC-BY recordings by `scripts/sfx/build_road_sfx.py`; the other sounds are the shared ones from

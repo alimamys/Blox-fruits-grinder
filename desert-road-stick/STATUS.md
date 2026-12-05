@@ -18,5 +18,13 @@
   -18 to -26, the knock -18, the petrol pump -17, the night door closing -26.
 - **Files:** `out/road_1080p_send.mp4` (6.8 Mb/s, 349 MB, the copy to upload), `out/road_1080p_upload.mp4`
   (388 MB), `previews/road_stick_720p.mp4` (23 MB), three thumbnails in `youtube/`.
+- **After review (v2):** in the car, Faisal and Mariam now sit side-on facing the windscreen, on the seat cushions,
+  with their legs down to the floor of the footwell (a new side-on seated pose in `StickPerson`: thighs forward, shins
+  to the floor, arms reaching forward to the wheel or resting on the lap, long robes falling over the knees; `headTurn`
+  lets Faisal look back at her while his body faces the road). The seat-front cut-outs that hid their legs are gone.
+  Everyone is now sized against the car, the pumps and the door: Mariam about 1.2x the car's height (s 1.05 -> 0.77 at
+  the bend, 0.82 -> 0.62 at the house), the attendant about pump height (0.88 -> 0.7), and Faisal and her mother
+  shorter than the doorway in the morning (1.0 -> 0.72, 0.84 -> 0.66). Close shots were re-aimed to keep the faces in
+  frame. Frame QA: 0 findings again.
 - **Costs:** images $0.23 (8 plates with gpt-image-2.5-flare, medium) and Fish voices about $0.09 - about $0.32,
   within the $0.35 estimate.
