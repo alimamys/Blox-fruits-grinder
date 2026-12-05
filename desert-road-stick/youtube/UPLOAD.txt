@@ -3,7 +3,7 @@ THE GIRL ON THE DESERT ROAD - فتاة الطريق الصحراوي (stick-figu
 
 FILE
 out/road_1080p_send.mp4     (1920x1080, 24 fps, 6:38, 350 MB - the copy sent to you; upload this one)
-out/road_1080p_upload.mp4   (same film at a higher bitrate, 395 MB, kept on the build machine)
+out/road_1080p_upload.mp4   (same film at a higher bitrate, 393 MB, kept on the build machine)
 
 TITLE (same pattern as your older videos)
 The Girl on the Desert Road | Animated Horror Story
