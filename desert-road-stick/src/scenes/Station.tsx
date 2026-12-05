@@ -19,13 +19,13 @@ export const Station: React.FC = () => {
 		// the only light for miles; the car pulls in under the canopy
 		shot(tIn, 'station_night', 1.0, 1.05, [960, 560], [940, 580], {tag: 'out'}),
 		// "Fill it up, sir?"
-		shot(T('attendant_001_full'), 'station_night', 2.0, 2.1, [1060, 640], [1060, 640], {tag: 'out'}),
+		shot(T('attendant_001_full'), 'station_night', 2.0, 2.1, [1060, 665], [1060, 665], {tag: 'out'}),
 		// "Fill it up. And a hot tea for the girl in the back, please."
 		shot(T('faisal_014_tea'), 'station_night', 2.3, 2.4, [S.car[0] + 60, 640], [S.car[0] + 60, 640], {tag: 'out'}),
 		// he bends and looks in through the back window, then at Faisal, for a long time
 		shot(T('faisal_015_looked'), 'station_night', 1.7, 1.8, [880, 660], [860, 660], {tag: 'out'}),
 		// "Sir... which girl?"
-		shot(T('attendant_002_which'), 'station_night', 2.7, 2.8, [S.car[0] - 70, 600], [S.car[0] - 70, 600], {tag: 'out'}),
+		shot(T('attendant_002_which'), 'station_night', 2.7, 2.8, [S.car[0] - 60, 655], [S.car[0] - 60, 655], {tag: 'out'}),
 		// "I looked in the mirror..."
 		ui(T('faisal_016_mirror', 0.2), (fl, d) => <MirrorClose f={fl} d={d} kind="empty" />),
 		// "I turned around. She was sitting right there, looking at me."
@@ -62,7 +62,7 @@ export const Station: React.FC = () => {
 						name="attendant"
 						x={ax}
 						y={S.attendant[1]}
-						s={0.88}
+						s={0.7}
 						frame={f}
 						pose={moving ? 'walk' : 'stand'}
 						turn={moving ? -0.8 : lookAtFaisal ? 0.3 : -0.2}

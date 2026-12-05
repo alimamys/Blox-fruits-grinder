@@ -20,14 +20,14 @@ export const Road: React.FC = () => {
 		// headlights on the empty road
 		shot(0, 'desert_road_night', 1.0, 1.05, [960, 600], [980, 610], {tag: 'cross'}),
 		// "Last night, the new highway was closed..." - Faisal at the wheel, alone
-		shot(T('faisal_002_highway', 0.15), 'car_inside_night', 1.55, 1.62, [1250, 560], [1260, 560], {tag: 'inside'}),
+		shot(T('faisal_002_highway', 0.15), 'car_inside_night', 1.25, 1.3, [1290, 640], [1300, 640], {tag: 'inside'}),
 		// "It was a little after midnight. No lights. No other cars..."
 		shot(T('faisal_004_dark'), 'desert_road_night', 1.0, 1.08, [960, 600], [1000, 620], {tag: 'cross'}),
 		// the bend by the broken pylon comes out of the dark - and someone standing by it
 		shot(at('pylon'), 'bend_night', 1.0, 1.1, [900, 560], [1100, 600], {tag: 'bend'}),
-		shot(T('faisal_005_someone', 0.35), 'bend_night', 1.5, 2.0, [1200, 640], [B.girl[0], 640], {tag: 'bend'}),
+		shot(T('faisal_005_someone', 0.35), 'bend_night', 1.5, 2.0, [1200, 680], [B.girl[0], 690], {tag: 'bend'}),
 		// "A girl. Sixteen, maybe. Barefoot, in a thin white dress..."
-		shot(T('faisal_006_white'), 'bend_night', 2.7, 2.9, [B.girl[0], 660], [B.girl[0], 690], {tag: 'bend'}),
+		shot(T('faisal_006_white'), 'bend_night', 2.7, 2.9, [B.girl[0], 695], [B.girl[0], 705], {tag: 'bend'}),
 		// "I should have kept driving. I stopped."
 		shot(tCar - 0.1, 'bend_night', 1.25, 1.3, [1100, 700], [1120, 700], {tag: 'bend'}),
 	];
@@ -51,7 +51,7 @@ export const Road: React.FC = () => {
 		return (
 			<g>
 				<Glow cx={B.girl[0]} cy={B.girl[1] - 120} r={260} color="#fff4c8" k={0.55 * lit} />
-				<Person is={Mariam} name="mariam" x={B.girl[0]} y={B.girl[1]} s={1.05} frame={f} look={[-1, 0]} eyes="dot" mouth="flat" arms="down" idle overlapOk />
+				<Person is={Mariam} name="mariam" x={B.girl[0]} y={B.girl[1]} s={0.77} frame={f} look={[-1, 0]} eyes="dot" mouth="flat" arms="down" idle overlapOk />
 				{carIn ? (
 					<g>
 						<HeadlightPool x={x} y={B.road - 10} s={0.78} k={1 - 0.6 * ramp(t, tStop, tStop + 0.6)} />

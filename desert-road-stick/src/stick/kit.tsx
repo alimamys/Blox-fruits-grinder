@@ -84,7 +84,7 @@ export const GEO = {
 	bend: {roadTop: 815, roadBottom: 905, road: 885, pylon: [1450, 800] as Pt, girl: [1290, 812] as Pt, verge: 965},
 	// inside the car, side cutaway, facing right: the back seat (Mariam), the driver's seat (Faisal), the wheel, the mirror,
 	// the windscreen, the side windows
-	car: {back: [430, 915] as Pt, front: [1290, 915] as Pt, wheel: [1600, 590] as Pt, mirror: [1680, 195, 1822, 278] as const, windscreen: [1520, 150, 1920, 500] as const, backWindow: [60, 220, 630, 500] as const, frontWindow: [690, 220, 1360, 500] as const},
+	car: {back: [510, 960] as Pt, front: [1235, 975] as Pt, wheel: [1600, 590] as Pt, mirror: [1680, 195, 1822, 278] as const, windscreen: [1520, 150, 1920, 500] as const, backWindow: [60, 220, 630, 500] as const, frontWindow: [690, 220, 1360, 500] as const},
 	// the petrol station: the forecourt, the two pumps, the shop window, where the car stops, where the attendant stands
 	station: {ground: 760, pumps: [670, 1025] as const, shopWindow: [1545, 515, 1815, 640] as const, car: [860, 830] as Pt, attendant: [1230, 835] as Pt},
 	// the small old house (night and day plates match): the ground, the door, the two windows

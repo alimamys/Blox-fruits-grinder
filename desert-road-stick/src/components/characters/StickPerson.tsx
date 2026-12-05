@@ -85,6 +85,12 @@ export interface StickProps {
 	tilt?: number;
 	/** -1..1 head/body turn; |turn| >= 0.5 draws the figure side-on (for walking across) */
 	turn?: number;
+	/** the face only turns this way (the body keeps `turn`): looking back over the shoulder while seated side-on */
+	headTurn?: number;
+	/** seated: hip height above the feet (units, default 72) - a car seat over a low floor sits higher above the feet */
+	seatH?: number;
+	/** seated side-on (|turn| >= 0.5): [thigh length, how far the feet are forward of the knees] in units (default [62, 18]) */
+	reach?: [number, number];
 	/** upper body lean over the hips, degrees (+ = toward +x) */
 	lean?: number;
 	/** show the back of the head / body */
@@ -299,9 +305,13 @@ export const StickPerson: React.FC<StickProps> = (p) => {
 	// ---- idle motion
 	const breath = live ? Math.sin((tsec * 2 * Math.PI) / (3.6 + (seed % 5) * 0.25) + ph) : 0;
 	const bob = walking ? -Math.abs(Math.sin(phase)) * (pose === 'run' ? 9 : 5) * k : 0;
-	const hipY = (floor ? -18 : sitting ? -72 : -120) * k + bob;
-	const shY = (floor ? -113 : sitting ? -167 : -219) * k + bob - breath * 1.5 * k;
-	const headY = (floor ? -155 : sitting ? -209 : -262) * k + bob - breath * 1.8 * k;
+	const seatH = p.seatH ?? 72;
+	const hipY = (floor ? -18 : sitting ? -seatH : -120) * k + bob;
+	const shY = (floor ? -113 : sitting ? -seatH - 95 : -219) * k + bob - breath * 1.5 * k;
+	const headY = (floor ? -155 : sitting ? -seatH - 137 : -262) * k + bob - breath * 1.8 * k;
+	// seated side-on (in a car, facing the windscreen): thighs forward, shins down to the floor
+	const sideSit = sitting && side;
+	const [thigh, footFwd] = p.reach ?? [62, 18];
 	const shW = (female ? 29 : 33) * k * (side ? 0.74 : 1);
 	const hipW = 27 * k * (side ? 0.78 : 1);
 	const shx = shiver ? Math.sin(fr * 2.3) * shiver : 0;
@@ -353,6 +363,26 @@ export const StickPerson: React.FC<StickProps> = (p) => {
 	};
 	let L = armPts(-1, la);
 	let R = armPts(1, ra);
+	if (sideSit) {
+		// both arms reach forward (toward `dir`); angles as for the front view: 0 = hanging down, 90 = straight ahead
+		const fwd = (a: [number, number], off: number): Pt[] => {
+			const sx = dir * off;
+			const sy = shY + 8;
+			const a1 = rad(a[0]);
+			const a2 = rad(a[0] + a[1]);
+			const ex = sx + dir * Math.sin(a1) * U;
+			const ey = sy + Math.cos(a1) * U;
+			return [
+				[sx, sy],
+				[ex, ey],
+				[ex + dir * Math.sin(a2) * F, ey + Math.cos(a2) * F],
+			];
+		};
+		const lapSide: [number, number] = [18, 62];
+		const onLap = p.arms === undefined || p.arms === 'lap' || p.arms === 'folded';
+		L = fwd(onLap ? [lapSide[0] - 4, lapSide[1] + 6] : la, -4);
+		R = fwd(onLap ? lapSide : ra, 4);
+	}
 	if (walking && defaultArms) {
 		const amt = pose === 'run' ? 40 : 22;
 		if (side) {
@@ -390,6 +420,15 @@ export const StickPerson: React.FC<StickProps> = (p) => {
 				[sg * 15 * k, hipY],
 				[sg * 36 * k, -98 * k],
 				[sg * 12 * k, -2],
+			]);
+		}
+	} else if (sideSit) {
+		// far leg first (a little behind), then the near leg
+		for (const o of [-5, 4]) {
+			legs.push([
+				[dir * o * 0.6 * k, hipY + 4 * k],
+				[dir * (thigh + o) * k, hipY + 3 * k],
+				[dir * (thigh + footFwd + o) * k, -1],
 			]);
 		}
 	} else if (sitting) {
@@ -467,7 +506,8 @@ export const StickPerson: React.FC<StickProps> = (p) => {
 
 	const hx0 = shx;
 	// painted heads already turn (three-quarter drawing): only a small shift of the features
-	const faceDX = p.paint ? turn * (Math.abs(turn) >= 0.5 ? 3 : 7) : turn * 15;
+	const fturn = p.headTurn ?? turn;
+	const faceDX = p.paint ? fturn * (Math.abs(fturn) >= 0.5 ? 3 : 7) : fturn * 15;
 	const headTransform = `rotate(${tilt} ${hx0} ${headY + headR})`;
 
 	// ---- face pieces
@@ -479,8 +519,8 @@ export const StickPerson: React.FC<StickProps> = (p) => {
 	const eyesEl: React.ReactNode[] = [];
 	if (!back && eyes !== 'none') {
 		for (const sg of [-1, 1]) {
-			const ex = hx0 + sg * (p.paint && Math.abs(turn) >= 0.5 ? 11 : eyeDX) + faceDX + (Math.abs(turn) > 0.6 && Math.sign(turn) !== sg ? -turn * (p.paint ? 2 : 4) : 0);
-			if (Math.abs(turn) > 0.85 && Math.sign(turn) === -sg) continue;
+			const ex = hx0 + sg * (p.paint && Math.abs(fturn) >= 0.5 ? 11 : eyeDX) + faceDX + (Math.abs(fturn) > 0.6 && Math.sign(fturn) !== sg ? -fturn * (p.paint ? 2 : 4) : 0);
+			if (Math.abs(fturn) > 0.85 && Math.sign(fturn) === -sg) continue;
 			if (eyes === 'wide') {
 				eyesEl.push(<path key={`ew${sg}`} d={wobCircle(ex, eyeY, 9.5, sd + sg, 0.6, 8)} fill="#fff" stroke={INK} strokeWidth={3} />);
 				eyesEl.push(<circle key={`ep${sg}`} cx={ex + lx} cy={eyeY + ly} r={4} fill={INK} />);
@@ -904,8 +944,8 @@ export const StickPerson: React.FC<StickProps> = (p) => {
 			<path d={wobCircle(arm[2][0], arm[2][1], 9 * k, sd + 35 + i, 0.6, 7)} fill={far ? mixHex(skin, '#000000', 0.15) : skin} stroke={INK} strokeWidth={3.5} />
 		</g>
 	);
-	const farArm = side && walking;
-	const lapArms = (sitting && !back && (p.arms === undefined || p.arms === 'folded' || p.arms === 'lap')) || (floor && !back);
+	const farArm = side && (walking || sitting);
+	const lapArms = (sitting && !back && (sideSit || p.arms === undefined || p.arms === 'folded' || p.arms === 'lap')) || (floor && !back);
 	if (p.hairCapOnly) hairBack.length = 0;
 	const backArms = p.noArms ? [] : back || farArm ? (farArm ? [armEl(L, 0, true)] : [armEl(L, 0), armEl(R, 1)]) : [];
 	const frontArms = p.noArms || back ? [] : farArm ? [armEl(R, 1)] : [armEl(L, 0), armEl(R, 1)];
@@ -915,7 +955,7 @@ export const StickPerson: React.FC<StickProps> = (p) => {
 	const showLegs = !(sitting && back) && (!coat || sitting);
 	const legCol = robe ? robe.color : palette.pants;
 	const legEls = legs.map((lg, i) => {
-		const shade = side && walking && i === 0;
+		const shade = side && (walking || sitting) && i === 0;
 		return (
 			<g key={`leg${i}`}>
 				<path d={wob(lg, sd + 20 + i, amp * 0.5, false)} stroke={INK} strokeWidth={26 * k} fill="none" strokeLinecap="round" strokeLinejoin="round" />
@@ -943,6 +983,7 @@ export const StickPerson: React.FC<StickProps> = (p) => {
 				</g>
 			);
 		}
+		if (sideSit) return <path key={`sh${i}`} d={wobEllipse(fx + dir * 9 * k, fy - 5 * k, 18 * k, 8 * k, sd + 25 + i, 0.6, 8)} fill={i === 0 ? mixHex(palette.shoes, '#000000', 0.15) : palette.shoes} stroke={INK} strokeWidth={3} />;
 		if (sitting) return <path key={`sh${i}`} d={wobEllipse(fx, fy - 5 * k, 15 * k, 9 * k, sd + 25 + i, 0.6, 8)} fill={palette.shoes} stroke={INK} strokeWidth={3} />;
 		if (side && walking) return <path key={`sh${i}`} d={wobEllipse(fx + dir * 8 * k, fy - 4 * k, 18 * k, 7 * k, sd + 25 + i, 0.6, 8)} fill={palette.shoes} stroke={INK} strokeWidth={3} />;
 		return <path key={`sh${i}`} d={wobEllipse(fx + (i === 0 ? -5 : 5), fy - 2, 16 * k, 8 * k, sd + 25 + i, 0.6, 8)} fill={palette.shoes} stroke={INK} strokeWidth={3} />;
@@ -950,7 +991,7 @@ export const StickPerson: React.FC<StickProps> = (p) => {
 	// seated: the lap (thighs coming toward us, lit from above) + knee caps
 	const lapTop = mixHex(robe ? robe.color : coat ? palette.shirt : palette.pants, '#ffffff', 0.13);
 	const lap =
-		sitting && !back ? (
+		sitting && !back && !sideSit ? (
 			<g key="lap">
 				<path
 					d={wobPoly(
@@ -1199,7 +1240,7 @@ export const StickPerson: React.FC<StickProps> = (p) => {
 				</clipPath>
 			</defs>
 			{/* contact shadow */}
-			{!sitting && !floor ? <ellipse cx={0} cy={2} rx={(walking ? 40 : 46) * k} ry={9 * k} fill="#000" opacity={0.22} /> : <ellipse cx={0} cy={-1} rx={(floor ? 52 : 40) * k} ry={(floor ? 9 : 7) * k} fill="#000" opacity={0.2} />}
+			{!sitting && !floor ? <ellipse cx={0} cy={2} rx={(walking ? 40 : 46) * k} ry={9 * k} fill="#000" opacity={0.22} /> : <ellipse cx={sideSit ? dir * (thigh + footFwd + 6) * k : 0} cy={-1} rx={(floor ? 52 : 40) * k} ry={(floor ? 9 : 7) * k} fill="#000" opacity={0.2} />}
 			{/* legs behind the body when standing/walking; in front of it (over the seat) when sitting */}
 			{!sitting && !floor && showLegs ? legEls : null}
 			{!sitting && !floor ? shoeEls : null}
@@ -1223,7 +1264,42 @@ export const StickPerson: React.FC<StickProps> = (p) => {
 				</>
 			) : null}
 			{sitting ? lap : null}
-			{sitting && showLegs && robe ? (
+			{sideSit && showLegs && !robe ? (
+				<>
+					{legEls}
+					{shoeEls}
+				</>
+			) : null}
+			{sideSit && showLegs && robe ? (
+				// a long robe seated side-on: over the thigh to the knee, then falling to the ankles; the feet peek out
+				<>
+					{shoeEls}
+					<path
+						d={wobPoly(
+							[
+								[-dir * (hipW + 8 * k), hipY - 16 * k],
+								[dir * (thigh + 10) * k, hipY - 15 * k],
+								[dir * (thigh + 17) * k, hipY + 4 * k],
+								[dir * (thigh + footFwd + 13 + (robe.flare ?? 0) * 0.25) * k, -13 * k],
+								[dir * (thigh + footFwd - 22 - (robe.flare ?? 0) * 0.25) * k, -13 * k],
+								[dir * (thigh - 20) * k, hipY + 20 * k],
+								[-dir * (hipW + 8 * k), hipY + 20 * k],
+							],
+							sd + 31,
+							0.5,
+						)}
+						fill={robe.color}
+						stroke={INK}
+						strokeWidth={lw * 0.9}
+						strokeLinejoin="round"
+					/>
+					<path d={`M${dir * (thigh - 30) * k},${hipY - 13 * k} Q${dir * (thigh + 4) * k},${hipY - 18 * k} ${dir * (thigh + 13) * k},${hipY - 6 * k}`} fill="none" stroke="#fff" strokeOpacity={0.18} strokeWidth={6 * k} strokeLinecap="round" />
+					<path d={`M${dir * (thigh + 2) * k},${hipY + 10 * k} L${dir * (thigh + footFwd - 6) * k},${-16 * k}`} stroke={INK} strokeWidth={2.5} opacity={0.3} />
+					{robe.trim ? <path d={`M${dir * (thigh + footFwd - 20) * k},${-19 * k} L${dir * (thigh + footFwd + 11) * k},${-19 * k}`} stroke={robe.trim} strokeWidth={6 * Math.max(0.7, k)} /> : null}
+					{p.open ? <path d={wobPoly([[-dir * (hipW + 8 * k), hipY - 16 * k], [dir * 14 * k, hipY - 16 * k], [dir * 20 * k, hipY + 20 * k], [-dir * (hipW + 8 * k), hipY + 20 * k]], sd + 33, 0.5)} fill={p.open} stroke={INK} strokeWidth={lw * 0.7} strokeLinejoin="round" /> : null}
+				</>
+			) : null}
+			{sitting && !sideSit && showLegs && robe ? (
 				// a long dress seated: it falls from the knees to the ankles in one panel; only the shoes peek out
 				<>
 					{shoeEls}
@@ -1239,7 +1315,7 @@ export const StickPerson: React.FC<StickProps> = (p) => {
 					<path d={`M${-31 * k},${-51 * k} L${31 * k},${-51 * k}`} stroke={INK} strokeWidth={lw * 0.9} strokeLinecap="round" />
 				</>
 			) : null}
-			{sitting && showLegs && !robe ? (
+			{sitting && !sideSit && showLegs && !robe ? (
 				<>
 					{legs.map((lg, i) => (
 						// only the shins - the thighs are the lap shape

@@ -27,7 +27,7 @@ export const Memory: React.FC = () => {
 		// "Something hit the windscreen. A thump. A crack across the glass."
 		shot(T('faisal_031_thump'), 'car_inside_night', 1.7, 1.8, [1500, 430], [1500, 430], {tag: 'in', light: 'dusk'}),
 		// "I told myself it was a dog. I didn't stop."
-		shot(T('faisal_032_dog'), 'car_inside_night', 2.3, 2.4, [1300, 520], [1300, 520], {tag: 'in', light: 'dusk'}),
+		shot(T('faisal_032_dog'), 'car_inside_night', 2.3, 2.4, [1250, 490], [1250, 490], {tag: 'in', light: 'dusk'}),
 		// "I didn't look in the mirror." - the mirror: something white on the road behind, getting smaller
 		ui(tMirror, (fl, d) => <MirrorClose f={fl} d={d} kind="road" />),
 		// "It was the same date."
@@ -50,7 +50,7 @@ export const Memory: React.FC = () => {
 		const x = lerp(-700, 1060, ramp(t, T('faisal_030_january', 0.35), tThump));
 		return (
 			<g>
-				<Person is={Mariam} name="mariam" x={lerp(1180, 1240, ramp(t, s.t, tThump))} y={B.girl[1]} s={0.85} frame={f} pose="walk" turn={0.8} phase={t * 3} look={[1, 0]} eyes="dot" mouth="flat" arms="down" small overlapOk />
+				<Person is={Mariam} name="mariam" x={lerp(1180, 1240, ramp(t, s.t, tThump))} y={B.girl[1]} s={0.77} frame={f} pose="walk" turn={0.8} phase={t * 3} look={[1, 0]} eyes="dot" mouth="flat" arms="down" small overlapOk />
 				<HeadlightPool x={x} y={B.road - 10} s={0.78} />
 				<Car x={x} y={B.road} s={0.78} frame={f} dist={x} lights color={OLD_CAR} inside={<CarHeads f={f} young driver={{mouth: 'grin'}} />} id="m1" />
 			</g>

@@ -91,31 +91,30 @@ export const PlateCut: React.FC<{set: string; light: Light; rects: Array<[number
 	</g>
 );
 
-/** the seat cushions (and everything below them) of the two seats, drawn over the people sitting on them */
-export const SEAT_FRONTS: Array<[number, number, number, number]> = [
-	[0, 805, 770, 1080],
-	[1000, 800, 1560, 1080],
-];
-
-/** Faisal (or young Faisal) at the wheel: seated, facing us a little turned toward the road, hands up on the wheel */
+/** Faisal (or young Faisal) at the wheel, side-on facing the windscreen: on the seat cushion, legs down into the footwell,
+ *  hands on the wheel. A `turn` in `p` turns only his face (looking back at Mariam); the body stays facing the road. */
 export const Driver: React.FC<{f: number; young?: boolean; p?: PP; jacket?: boolean}> = ({f, young = false, p = {}, jacket = true}) => {
 	const Is = young ? YoungFaisal : Faisal;
-	const wheel: ArmSpec = {l: [26, -110], r: [78, -26]};
-	return <Person is={Is} name={young ? 'young' : 'faisal'} x={C.front[0]} y={C.front[1]} s={2.15} pose="sit" frame={f} turn={0.25} look={[1, 0]} arms={wheel} open={!young && jacket ? JACKET : undefined} edge overlapOk {...p} />;
+	const wheel: ArmSpec = {l: [70, 35], r: [78, 22]};
+	const {turn, ...rest} = p;
+	const headTurn = turn === undefined ? undefined : turn < 0.5 ? -0.7 : turn;
+	return (
+		<Person is={Is} name={young ? 'young' : 'faisal'} x={C.front[0]} y={C.front[1]} s={2.6} pose="sit" seatH={67} reach={[75, 60]} frame={f} turn={0.75} headTurn={headTurn} look={[1, 0]} arms={wheel} open={!young && jacket ? JACKET : undefined} edge overlapOk {...rest} />
+	);
 };
 
-/** Mariam on the back seat, seated, in his jacket once he has given it to her */
-export const BackSeat: React.FC<{f: number; p?: PP; jacket?: boolean}> = ({f, p = {}, jacket = true}) => (
-	<Person is={Mariam} name="mariam" x={C.back[0]} y={C.back[1]} s={2.0} pose="sit" frame={f} turn={0.2} look={[0.6, -0.1]} arms="lap" open={jacket ? JACKET : undefined} edge overlapOk {...p} />
-);
+/** Mariam on the back seat, side-on facing forward, feet on the floor, hands in her lap (in his jacket once he has given it) */
+export const BackSeat: React.FC<{f: number; p?: PP; jacket?: boolean}> = ({f, p = {}, jacket = true}) => {
+	const {turn, ...rest} = p;
+	return <Person is={Mariam} name="mariam" x={C.back[0]} y={C.back[1]} s={2.4} pose="sit" seatH={65} reach={[70, 51]} frame={f} turn={0.75} headTurn={turn} look={[0.6, -0.1]} arms="lap" open={jacket ? JACKET : undefined} edge overlapOk {...rest} />;
+};
 
-/** both of them in the car (either can be left out), the desert sliding past, and the seat fronts over their legs */
-export const InCar: React.FC<{f: number; t: number; light?: Light; driver?: PP | null; back?: PP | null; young?: boolean; speed?: number; jacketOn?: 'driver' | 'mariam' | 'none'}> = ({f, t, light = 'night', driver = {}, back = {}, young = false, speed = 1, jacketOn = 'mariam'}) => (
+/** both of them in the car (either can be left out) and the desert sliding past the windows */
+export const InCar: React.FC<{f: number; t: number; light?: Light; driver?: PP | null; back?: PP | null; young?: boolean; speed?: number; jacketOn?: 'driver' | 'mariam' | 'none'}> = ({f, t, driver = {}, back = {}, young = false, speed = 1, jacketOn = 'mariam'}) => (
 	<g>
 		{speed > 0 ? <Passing t={t} speed={speed} /> : null}
 		{back ? <BackSeat f={f} p={back} jacket={jacketOn === 'mariam'} /> : null}
 		{driver ? <Driver f={f} young={young} p={driver} jacket={jacketOn === 'driver'} /> : null}
-		<PlateCut set="car_inside_night" light={light} rects={SEAT_FRONTS} id={`seats${young ? 'y' : ''}`} />
 	</g>
 );
 

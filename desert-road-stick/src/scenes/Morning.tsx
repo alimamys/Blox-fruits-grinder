@@ -22,11 +22,11 @@ export const Morning: React.FC = () => {
 		// "This morning, the house looked older..."
 		shot(at('day'), 'house_day', 1.0, 1.06, [960, 560], [960, 580], {tag: 'out'}),
 		// he knocks; the door opens; an old woman
-		shot(tKnock, 'house_day', 1.9, 2.0, [DOOR_X + 60, 640], [DOOR_X + 60, 640], {tag: 'out'}),
+		shot(tKnock, 'house_day', 1.9, 2.0, [DOOR_X + 60, 660], [DOOR_X + 60, 660], {tag: 'out'}),
 		// "Good morning, mother. Your daughter Mariam borrowed my jacket last night."
-		shot(T('faisal_022_jacket'), 'house_day', 2.6, 2.7, [DOOR_X + 130, 600], [DOOR_X + 130, 600], {tag: 'out'}),
+		shot(T('faisal_022_jacket'), 'house_day', 2.6, 2.7, [DOOR_X + 110, 660], [DOOR_X + 110, 660], {tag: 'out'}),
 		// "She didn't answer. She stepped aside, and pointed at the wall."
-		shot(T('faisal_023_wall'), 'house_day', 2.4, 2.5, [DOOR_X, 620], [DOOR_X, 620], {tag: 'out'}),
+		shot(T('faisal_023_wall'), 'house_day', 2.4, 2.5, [DOOR_X + 20, 665], [DOOR_X + 20, 665], {tag: 'out'}),
 		shot(tIn, 'majlis_old', 1.2, 1.3, [960, 520], [960, 480], {tag: 'in', light: 'warm'}),
 		// "There was a photograph. The same girl. The same white dress."
 		shot(T('faisal_024_photo', 0.2), 'majlis_old', 2.6, 3.6, [(fx0 + fx1) / 2, (fy0 + fy1) / 2], [(fx0 + fx1) / 2, (fy0 + fy1) / 2 - 10], {tag: 'photo', light: 'warm'}),
@@ -58,10 +58,10 @@ export const Morning: React.FC = () => {
 					<g>
 						<rect x={dx0} y={dy0} width={dx1 - dx0} height={dy1 - dy0} fill="#1a1410" />
 						<rect x={dx0} y={dy0} width={(dx1 - dx0) * (1 - 0.82 * open)} height={dy1 - dy0} fill="#6d6356" stroke="#141414" strokeWidth={5} />
-						<Person is={Mother} name="mother" x={DOOR_X + 8 - 50 * aside} y={dy1} s={0.84} frame={f} look={[1, 0]} talk={md.talk} viseme={md.viseme} brows="flat" mouth="flat" arms={aside > 0.5 ? 'pointLeft' : 'down'} overlapOk />
+						<Person is={Mother} name="mother" x={DOOR_X + 8 - 50 * aside} y={dy1} s={0.66} frame={f} look={[1, 0]} talk={md.talk} viseme={md.viseme} brows="flat" mouth="flat" arms={aside > 0.5 ? 'pointLeft' : 'down'} overlapOk />
 					</g>
 				) : null}
-				<Person is={Faisal} name="faisal" x={w.x} y={H.ground + 30} s={1.0} frame={f} pose={w.moving ? 'walk' : 'stand'} turn={w.moving ? -0.8 : -0.4} phase={w.phase} look={[-1, -0.1]} talk={fd.talk} viseme={fd.viseme} arms={t > tKnock && t < tKnock + 0.8 ? {l: [10, 0], r: [100, -60]} : 'down'} mouth="flat" overlapOk />
+				<Person is={Faisal} name="faisal" x={w.x} y={H.ground + 30} s={0.72} frame={f} pose={w.moving ? 'walk' : 'stand'} turn={w.moving ? -0.8 : -0.4} phase={w.phase} look={[-1, -0.1]} talk={fd.talk} viseme={fd.viseme} arms={t > tKnock && t < tKnock + 0.8 ? {l: [10, 0], r: [100, -60]} : 'down'} mouth="flat" overlapOk />
 			</g>
 		);
 	};

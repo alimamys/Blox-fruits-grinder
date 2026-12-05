@@ -29,10 +29,10 @@ export const Thumb: React.FC<{v: 'A' | 'B' | 'C'}> = ({v}) => {
 		return (
 			<AbsoluteFill style={{background: '#000'}}>
 				<AbsoluteFill style={pop}>
-					<Stage set="station_night" z={3.0} f={[800, 690]} t={0}>
+					<Stage set="station_night" z={3.0} f={[810, 705]} t={0}>
 						<Glow cx={760} cy={420} r={520} color="#e8f2ff" k={0.3} />
 						<Car x={S.car[0]} y={S.car[1]} s={0.7} frame={0} lights inside={<CarHeads f={0} driver={{look: [-1, 0], eyes: 'wide', brows: 'raised', mouth: 'o'}} />} id="tA" />
-						<Attendant x={575} y={S.attendant[1]} s={0.88} frame={0} turn={0.3} look={[1, 0.2]} eyes="wide" brows="worried" mouth="frown" arms="down" idle={false} />
+						<Attendant x={590} y={S.attendant[1]} s={0.7} frame={0} turn={0.3} look={[1, 0.2]} eyes="wide" brows="worried" mouth="frown" arms="down" idle={false} />
 					</Stage>
 				</AbsoluteFill>
 				<Words x={50} y={30} rot={2} align="right" lines={[{t: 'SIR...', c: '#fff', size: 150}, {t: 'WHICH GIRL?', c: '#ff3b30', size: 175}]} />
@@ -44,10 +44,10 @@ export const Thumb: React.FC<{v: 'A' | 'B' | 'C'}> = ({v}) => {
 		return (
 			<AbsoluteFill style={{background: '#000'}}>
 				<AbsoluteFill style={pop}>
-					<Stage set="bend_night" z={2.2} f={[B.girl[0] - 40, 650]} t={0}>
-						<Glow cx={B.girl[0]} cy={B.girl[1] - 140} r={320} color="#fff4c8" k={0.7} />
+					<Stage set="bend_night" z={2.7} f={[B.girl[0] - 40, 700]} t={0}>
+						<Glow cx={B.girl[0]} cy={B.girl[1] - 110} r={260} color="#fff4c8" k={0.7} />
 						<HeadlightPool x={500} y={B.road - 10} s={0.78} />
-						<Mariam x={B.girl[0]} y={B.girl[1]} s={1.05} frame={0} look={[-1, 0.1]} eyes="dot" mouth="flat" arms="down" idle={false} />
+						<Mariam x={B.girl[0]} y={B.girl[1]} s={0.77} frame={0} look={[-1, 0.1]} eyes="dot" mouth="flat" arms="down" idle={false} />
 					</Stage>
 				</AbsoluteFill>
 				<Words x={60} y={60} rot={-3} lines={[{t: "DON'T", c: '#fff', size: 200}, {t: 'STOP.', c: '#ff3b30', size: 230}]} />

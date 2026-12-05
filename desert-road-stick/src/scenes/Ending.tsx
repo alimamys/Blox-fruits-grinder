@@ -21,17 +21,17 @@ export const Ending: React.FC = () => {
 		// two winters later: headlights on the old road
 		shot(at('january'), 'desert_road_night', 1.0, 1.05, [960, 600], [980, 610], {tag: 'cross'}),
 		// "That was two winters ago. I haven't gone to the police. Not yet."
-		shot(T('faisal_037_police', 0.2), 'car_inside_night', 1.55, 1.62, [1250, 560], [1260, 560], {tag: 'in'}),
+		shot(T('faisal_037_police', 0.2), 'car_inside_night', 1.25, 1.3, [1290, 640], [1300, 640], {tag: 'in'}),
 		// "But every January, a little after midnight, I drive the old desert road. Slowly."
 		shot(T('faisal_038_every'), 'desert_road_night', 1.0, 1.06, [960, 600], [960, 600], {tag: 'cross'}),
 		// "And at the bend by the pylon, she's always there. Waiting for someone to stop."
-		shot(T('faisal_039_there'), 'bend_night', 1.6, 2.2, [1150, 640], [B.girl[0], 640], {tag: 'bend'}),
+		shot(T('faisal_039_there'), 'bend_night', 1.6, 2.2, [1150, 680], [B.girl[0], 690], {tag: 'bend'}),
 		// the car slows and stops beside her
 		shot(tBend, 'bend_night', 1.2, 1.25, [1050, 680], [1100, 690], {tag: 'bend'}),
 		// "She forgave me on the road. Her mother hasn't."
-		shot(T('faisal_040_forgave'), 'car_inside_night', 2.3, 2.4, [1270, 520], [1270, 520], {tag: 'in'}),
+		shot(T('faisal_040_forgave'), 'car_inside_night', 2.3, 2.4, [1225, 490], [1225, 490], {tag: 'in'}),
 		// "And I still don't know which one I deserve."
-		shot(T('faisal_041_deserve'), 'bend_night', 2.6, 2.9, [B.girl[0], 620], [B.girl[0], 615], {tag: 'bend'}),
+		shot(T('faisal_041_deserve'), 'bend_night', 2.6, 2.9, [B.girl[0], 670], [B.girl[0], 665], {tag: 'bend'}),
 		// the back door opens; black
 		shot(tLast, 'bend_night', 1.3, 1.35, [STOP_X, 690], [STOP_X, 690], {tag: 'bend'}),
 	];
@@ -55,7 +55,7 @@ export const Ending: React.FC = () => {
 		return (
 			<g>
 				<Glow cx={B.girl[0]} cy={B.girl[1] - 120} r={260} color="#fff4c8" k={0.5} />
-				<Person is={Mariam} name="mariam" x={lerp(B.girl[0], STOP_X - 110, toDoor)} y={B.girl[1]} s={1.05} frame={f} look={[-1, 0.1]} eyes="dot" mouth="faint" arms="down" opacity={1 - ramp(t, tLast + 2.1, tLast + 2.5)} overlapOk />
+				<Person is={Mariam} name="mariam" x={lerp(B.girl[0], STOP_X - 110, toDoor)} y={B.girl[1]} s={0.77} frame={f} look={[-1, 0.1]} eyes="dot" mouth="faint" arms="down" opacity={1 - ramp(t, tLast + 2.1, tLast + 2.5)} overlapOk />
 				{x > -800 ? (
 					<g>
 						<HeadlightPool x={x} y={B.road - 10} s={0.78} k={1 - 0.6 * ramp(t, tStop, tStop + 0.6)} />

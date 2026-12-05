@@ -20,7 +20,7 @@ export const House: React.FC = () => {
 		// "She showed me the way. Off the road, down a sand track, to a small old house with one light on."
 		shot(T('faisal_019_track'), 'house_night', 1.0, 1.08, [960, 560], [900, 600], {tag: 'h'}),
 		// "Thank you for stopping."
-		shot(T('mariam_006_thank'), 'house_night', 2.5, 2.6, [CAR_X + 190, 700], [CAR_X + 190, 700], {tag: 'h'}),
+		shot(T('mariam_006_thank'), 'house_night', 2.5, 2.6, [CAR_X + 170, 755], [CAR_X + 170, 755], {tag: 'h'}),
 		// she runs inside, still wearing his jacket
 		shot(tRun, 'house_night', 1.3, 1.35, [860, 680], [900, 670], {tag: 'h'}),
 		shot(at('night_door'), 'house_night', 1.1, 1.15, [960, 600], [960, 600], {tag: 'h'}),
@@ -46,7 +46,7 @@ export const House: React.FC = () => {
 				<HeadlightPool x={cx} y={CAR_Y - 10} s={0.62} k={out ? 0.5 : 1} />
 				<Car x={cx} y={CAR_Y} s={0.62} frame={f} dist={cx} lights door={out && t < tRun ? 0 : 0} inside={<CarHeads f={f} back={out ? null : {look: [1, -0.1]}} />} id="h1" />
 				{out && gone < 1 ? (
-					<Person is={Mariam} name="mariam" x={w.x} y={CAR_Y + 10} s={0.82} frame={f} pose={w.moving ? 'walk' : 'stand'} turn={w.moving ? 0.8 : -0.3} phase={w.phase} look={w.moving ? [1, 0] : [-1, 0]} open={JACKET} talk={md.talk} viseme={md.viseme} mouth="faint" arms="down" opacity={1 - gone} overlapOk />
+					<Person is={Mariam} name="mariam" x={w.x} y={CAR_Y + 10} s={0.62} frame={f} pose={w.moving ? 'walk' : 'stand'} turn={w.moving ? 0.8 : -0.3} phase={w.phase} look={w.moving ? [1, 0] : [-1, 0]} open={JACKET} talk={md.talk} viseme={md.viseme} mouth="faint" arms="down" opacity={1 - gone} overlapOk />
 				) : null}
 			</g>
 		);
