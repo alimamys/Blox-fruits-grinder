@@ -1,0 +1,122 @@
+{
+ "total": 398.625,
+ "scenes": [
+  {
+   "id": "open",
+   "name": "The confession",
+   "start": 0,
+   "duration": 11.417,
+   "narrationText": "I have to tell you something. And when I've finished, you can decide what to do with me.",
+   "dialogueIds": []
+  },
+  {
+   "id": "road",
+   "name": "The old road",
+   "start": 11.417,
+   "duration": 54.042,
+   "narrationText": "Last night, the new highway was closed for repairs, so I took the old desert road home. I hadn't driven that road in twenty years. I told myself there was no reason. I told myself a lot of things. It was a little after midnight. No lights. No other cars. Just the road, and the dark on both sides. Near the bend by the broken pylon, someone was standing at the side of the road. A girl. Sixteen, maybe. Barefoot, in a thin white dress. In the middle of the desert. In January. I should have kept driving. I stopped.",
+   "dialogueIds": []
+  },
+  {
+   "id": "girl",
+   "name": "Mariam",
+   "start": 65.458,
+   "duration": 22.917,
+   "narrationText": "She got into the back seat. She was shaking with cold, so I gave her my jacket. What's your name? What are you doing out here alone, Mariam?",
+   "dialogueIds": [
+    "mariam_001_please",
+    "mariam_002_mariam",
+    "mariam_003_waiting"
+   ]
+  },
+  {
+   "id": "drive",
+   "name": "The bend",
+   "start": 88.375,
+   "duration": 26.583,
+   "narrationText": "She didn't talk much. She watched the road through the window, like she knew every stone of it. I slowed down. As we went around the bend, she put her hand flat against the glass, and she didn't say a word until it was behind us.",
+   "dialogueIds": [
+    "mariam_004_bend"
+   ]
+  },
+  {
+   "id": "station",
+   "name": "The petrol station",
+   "start": 114.958,
+   "duration": 44.625,
+   "narrationText": "I stopped for petrol at the last station before the villages. Fill it up. And a hot tea for the girl in the back, please. She's freezing. He bent down and looked in through the back window. Then he looked at me, for a long time. I looked in the mirror. The back seat was empty. My jacket was lying on it, folded. I turned around. She was sitting right there, looking at me. I didn't wait for the tea.",
+   "dialogueIds": [
+    "attendant_001_full",
+    "attendant_002_which",
+    "mariam_005_waiting"
+   ]
+  },
+  {
+   "id": "house",
+   "name": "The house",
+   "start": 159.583,
+   "duration": 21.5,
+   "narrationText": "She showed me the way. Off the road, down a sand track, to a small old house with one light on. She ran inside. She was still wearing my jacket. I told myself I'd come back for it in the morning.",
+   "dialogueIds": [
+    "mariam_006_thank"
+   ]
+  },
+  {
+   "id": "morning",
+   "name": "The morning",
+   "start": 181.083,
+   "duration": 56.292,
+   "narrationText": "This morning, the house looked older. The paint had peeled. The garden was dead. An old woman in a black abaya opened the door. Good morning, mother. Your daughter Mariam borrowed my jacket last night. She didn't answer. She stepped aside, and pointed at the wall. There was a photograph. The same girl. The same white dress.",
+   "dialogueIds": [
+    "mother_001_died",
+    "mother_002_bend",
+    "mother_003_light"
+   ]
+  },
+  {
+   "id": "grave",
+   "name": "The grave",
+   "start": 237.375,
+   "duration": 24.125,
+   "narrationText": "She told me where Mariam was buried. I don't know why I went. The graves there are just stones in the sand. Hers had a name, and a date. On top of it, folded neatly, was my jacket. I read the date. Then I read it again.",
+   "dialogueIds": []
+  },
+  {
+   "id": "memory",
+   "name": "Twenty years ago",
+   "start": 261.5,
+   "duration": 39.417,
+   "narrationText": "Twenty years ago, I was nineteen. I had a new car, and I drove the way nineteen-year-olds drive. One night in January, coming home on the old road, I took the bend by the pylon too fast. Something hit the windscreen. A thump. A crack across the glass. I told myself it was a dog. I didn't stop. I didn't look in the mirror. And I never drove that road again. It was the same date.",
+   "dialogueIds": []
+  },
+  {
+   "id": "truth",
+   "name": "The truth",
+   "start": 300.917,
+   "duration": 57.625,
+   "narrationText": "She didn't scream at me. She didn't hurt me. She asked me for one thing. To stop, and take her home. Twenty years ago, I didn't stop. Last night, she made sure I did. So that's why I came back to your house. You waited twenty years to know who it was. Now you know.",
+   "dialogueIds": [
+    "mother_004_sat",
+    "mother_005_kind",
+    "mother_006_face",
+    "mother_007_police"
+   ]
+  },
+  {
+   "id": "ending",
+   "name": "Every January",
+   "start": 358.542,
+   "duration": 37.583,
+   "narrationText": "That was two winters ago. I haven't gone to the police. Not yet. But every January, a little after midnight, I drive the old desert road. Slowly. And at the bend by the pylon, she's always there. Waiting for someone to stop. She forgave me on the road. Her mother hasn't. And I still don't know which one I deserve.",
+   "dialogueIds": []
+  },
+  {
+   "id": "end",
+   "name": "Black",
+   "start": 396.125,
+   "duration": 2.5,
+   "narrationText": "",
+   "dialogueIds": []
+  }
+ ]
+}

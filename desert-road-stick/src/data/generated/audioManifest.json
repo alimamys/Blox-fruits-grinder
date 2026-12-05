@@ -1,0 +1,461 @@
+{
+ "generatedAt": "2026-12-05T17:26:26.070Z",
+ "files": {
+  "attendant/attendant_001_full.wav": {
+   "duration": 0.99,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "attendant/attendant_002_which.wav": {
+   "duration": 2.089,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "faisal/faisal_001_tell.wav": {
+   "duration": 5.827,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "faisal/faisal_002_highway.wav": {
+   "duration": 7.399,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "faisal/faisal_003_twenty.wav": {
+   "duration": 8.978,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "faisal/faisal_004_dark.wav": {
+   "duration": 10.179,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "faisal/faisal_005_someone.wav": {
+   "duration": 5.82,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "faisal/faisal_006_white.wav": {
+   "duration": 10.322,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "faisal/faisal_007_stopped.wav": {
+   "duration": 3.946,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "faisal/faisal_008_back.wav": {
+   "duration": 5.82,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "faisal/faisal_009_name.wav": {
+   "duration": 1.315,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "faisal/faisal_010_alone.wav": {
+   "duration": 3.173,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "faisal/faisal_011_quiet.wav": {
+   "duration": 6.888,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "faisal/faisal_012_slowed.wav": {
+   "duration": 9.502,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "faisal/faisal_013_petrol.wav": {
+   "duration": 4.241,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "faisal/faisal_014_tea.wav": {
+   "duration": 5.681,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "faisal/faisal_015_looked.wav": {
+   "duration": 6.935,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "faisal/faisal_016_mirror.wav": {
+   "duration": 7.891,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "faisal/faisal_017_turned.wav": {
+   "duration": 5.555,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "faisal/faisal_018_tea.wav": {
+   "duration": 1.873,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "faisal/faisal_019_track.wav": {
+   "duration": 8.56,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "faisal/faisal_020_ran.wav": {
+   "duration": 7.399,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "faisal/faisal_021_older.wav": {
+   "duration": 11.579,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "faisal/faisal_022_jacket.wav": {
+   "duration": 5.356,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "faisal/faisal_023_wall.wav": {
+   "duration": 5.588,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "faisal/faisal_024_photo.wav": {
+   "duration": 5.752,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "faisal/faisal_025_buried.wav": {
+   "duration": 4.938,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "faisal/faisal_026_stones.wav": {
+   "duration": 6.749,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "faisal/faisal_027_folded.wav": {
+   "duration": 5.023,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "faisal/faisal_028_date.wav": {
+   "duration": 3.822,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "faisal/faisal_029_nineteen.wav": {
+   "duration": 9.396,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "faisal/faisal_030_january.wav": {
+   "duration": 7.538,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "faisal/faisal_031_thump.wav": {
+   "duration": 6.422,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "faisal/faisal_032_dog.wav": {
+   "duration": 9.258,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "faisal/faisal_033_same.wav": {
+   "duration": 2.093,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "faisal/faisal_034_asked.wav": {
+   "duration": 9.509,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "faisal/faisal_035_made.wav": {
+   "duration": 7.578,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "faisal/faisal_036_here.wav": {
+   "duration": 8.026,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "faisal/faisal_037_police.wav": {
+   "duration": 5.681,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "faisal/faisal_038_every.wav": {
+   "duration": 8.505,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "faisal/faisal_039_there.wav": {
+   "duration": 6.765,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "faisal/faisal_040_forgave.wav": {
+   "duration": 4.19,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "faisal/faisal_041_deserve.wav": {
+   "duration": 3.64,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "mariam/mariam_001_please.wav": {
+   "duration": 5.677,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "mariam/mariam_002_mariam.wav": {
+   "duration": 0.944,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "mariam/mariam_003_waiting.wav": {
+   "duration": 2.191,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "mariam/mariam_004_bend.wav": {
+   "duration": 6.588,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "mariam/mariam_005_waiting.wav": {
+   "duration": 2.658,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "mariam/mariam_006_thank.wav": {
+   "duration": 1.522,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "mother/mother_001_died.wav": {
+   "duration": 5.903,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "mother/mother_002_bend.wav": {
+   "duration": 10.319,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "mother/mother_003_light.wav": {
+   "duration": 4.412,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "mother/mother_004_sat.wav": {
+   "duration": 7.193,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "mother/mother_005_kind.wav": {
+   "duration": 2.888,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "mother/mother_006_face.wav": {
+   "duration": 7.569,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "mother/mother_007_police.wav": {
+   "duration": 7.671,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sfx/bass_hit.wav": {
+   "duration": 2,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/boom_hit.wav": {
+   "duration": 3,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/car_brake.wav": {
+   "duration": 2.8,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/car_door.wav": {
+   "duration": 1.4,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/car_impact.wav": {
+   "duration": 3.2,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/car_interior.wav": {
+   "duration": 30.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/coffee_pour.wav": {
+   "duration": 2,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/desert_wind.wav": {
+   "duration": 20.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/door_close.wav": {
+   "duration": 1,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/door_knock.wav": {
+   "duration": 2.6,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/door_open.wav": {
+   "duration": 1.3,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/heartbeat_loop.wav": {
+   "duration": 41.643,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/hill_wind.wav": {
+   "duration": 40.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/low_horror_drone.wav": {
+   "duration": 60.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/mug_set.wav": {
+   "duration": 0.9,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/petrol_pump.wav": {
+   "duration": 4.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/riser_short.wav": {
+   "duration": 2,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/room_tone.wav": {
+   "duration": 40.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/station_hum.wav": {
+   "duration": 16.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/stinger.wav": {
+   "duration": 2.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/sub_drop.wav": {
+   "duration": 2,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/tension_pulse.wav": {
+   "duration": 60.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/whoosh_1.wav": {
+   "duration": 0.7,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/whoosh_2.wav": {
+   "duration": 0.95,
+   "channels": 2,
+   "sampleRate": 48000
+  }
+ }
+}

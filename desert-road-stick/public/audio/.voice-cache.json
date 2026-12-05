@@ -1,0 +1,282 @@
+{
+ "attendant/attendant_001_full.wav": {
+  "hash": "51dc37e84eb0b79faf7ed961427cd1f2",
+  "provider": "fish",
+  "seconds": 0.99
+ },
+ "attendant/attendant_002_which.wav": {
+  "hash": "162363d4081de290821b08dc1f5cc1bc",
+  "provider": "fish",
+  "seconds": 2.089
+ },
+ "faisal/faisal_001_tell.wav": {
+  "hash": "acf760c90aba9ad59d74c1971cd5d244",
+  "provider": "fish",
+  "seconds": 5.827
+ },
+ "faisal/faisal_002_highway.wav": {
+  "hash": "6e1539d6f7c12e3f52e0aaf32fd7ca5a",
+  "provider": "fish",
+  "seconds": 7.399
+ },
+ "faisal/faisal_003_twenty.wav": {
+  "hash": "47c900140f78237c78c3c5be3d82f162",
+  "provider": "fish",
+  "seconds": 8.978
+ },
+ "faisal/faisal_004_dark.wav": {
+  "hash": "bb2963c4e681c6154262f88e27d2473f",
+  "provider": "fish",
+  "seconds": 10.179
+ },
+ "faisal/faisal_005_someone.wav": {
+  "hash": "e5876db480abd9af74359524db3ae9a7",
+  "provider": "fish",
+  "seconds": 5.82
+ },
+ "faisal/faisal_006_white.wav": {
+  "hash": "9762d3de58a5aa2111a757e84021ebe6",
+  "provider": "fish",
+  "seconds": 10.322
+ },
+ "faisal/faisal_007_stopped.wav": {
+  "hash": "8f681472790587e40aed3ba97ee2e85e",
+  "provider": "fish",
+  "seconds": 3.945
+ },
+ "faisal/faisal_008_back.wav": {
+  "hash": "764ef2a5a525dd9b2777bc44941b61f4",
+  "provider": "fish",
+  "seconds": 5.82
+ },
+ "faisal/faisal_009_name.wav": {
+  "hash": "c3b9d1a609bcdd43506a73bfbe01d4d6",
+  "provider": "fish",
+  "seconds": 1.315
+ },
+ "faisal/faisal_010_alone.wav": {
+  "hash": "e14c67adc7548e2757ffa7809e22e16d",
+  "provider": "fish",
+  "seconds": 3.173
+ },
+ "faisal/faisal_011_quiet.wav": {
+  "hash": "76fed230b88406ec53cf9deb835ceded",
+  "provider": "fish",
+  "seconds": 6.888
+ },
+ "faisal/faisal_012_slowed.wav": {
+  "hash": "7a0f31f4568ccab06dff90c98c536477",
+  "provider": "fish",
+  "seconds": 9.502
+ },
+ "faisal/faisal_013_petrol.wav": {
+  "hash": "fe911ae683962cbfd62a7b5a4e7f26c4",
+  "provider": "fish",
+  "seconds": 4.241
+ },
+ "faisal/faisal_014_tea.wav": {
+  "hash": "38e0f4d2eb6e3558b9a8e0a302631d5c",
+  "provider": "fish",
+  "seconds": 5.681
+ },
+ "faisal/faisal_015_looked.wav": {
+  "hash": "c04a027228803cc9e648de7e4b8948b3",
+  "provider": "fish",
+  "seconds": 6.935
+ },
+ "faisal/faisal_016_mirror.wav": {
+  "hash": "a3b58ccfbadd2f2cbcae56de3e5eef29",
+  "provider": "fish",
+  "seconds": 7.891
+ },
+ "faisal/faisal_017_turned.wav": {
+  "hash": "e4fe1690a5ef4d248a00a5ce2040a137",
+  "provider": "fish",
+  "seconds": 5.555
+ },
+ "faisal/faisal_018_tea.wav": {
+  "hash": "88a6df461ecf9f9910893ff5df1b8a46",
+  "provider": "fish",
+  "seconds": 1.873
+ },
+ "faisal/faisal_019_track.wav": {
+  "hash": "fd0630c3bd2b9d209271d2a44dc9b61a",
+  "provider": "fish",
+  "seconds": 8.56
+ },
+ "faisal/faisal_020_ran.wav": {
+  "hash": "cf2d4e2c13c87079c0e79de356b86b64",
+  "provider": "fish",
+  "seconds": 7.399
+ },
+ "faisal/faisal_021_older.wav": {
+  "hash": "73202cf1ec07e8fb0f937b2bb255f938",
+  "provider": "fish",
+  "seconds": 11.579
+ },
+ "faisal/faisal_022_jacket.wav": {
+  "hash": "35bdcfbcaca2a1b65b02b8b1125af2f6",
+  "provider": "fish",
+  "seconds": 5.356
+ },
+ "faisal/faisal_023_wall.wav": {
+  "hash": "a28e973932b998db942996e25aad1f3c",
+  "provider": "fish",
+  "seconds": 5.588
+ },
+ "faisal/faisal_024_photo.wav": {
+  "hash": "e34ff151425c47aabd3d756da2b58ecb",
+  "provider": "fish",
+  "seconds": 5.752
+ },
+ "faisal/faisal_025_buried.wav": {
+  "hash": "2dda8c1d825bd91e695db081fb708a34",
+  "provider": "fish",
+  "seconds": 4.938
+ },
+ "faisal/faisal_026_stones.wav": {
+  "hash": "d1ee7f4bf748c518db433cf6b550f876",
+  "provider": "fish",
+  "seconds": 6.749
+ },
+ "faisal/faisal_027_folded.wav": {
+  "hash": "9cb27836f668c208544c6b2d047152c3",
+  "provider": "fish",
+  "seconds": 5.023
+ },
+ "faisal/faisal_028_date.wav": {
+  "hash": "0100e49f74a0ab9738eba070c38d3519",
+  "provider": "fish",
+  "seconds": 3.822
+ },
+ "faisal/faisal_029_nineteen.wav": {
+  "hash": "e504dd1d1b239191abefa08df94346c5",
+  "provider": "fish",
+  "seconds": 9.396
+ },
+ "faisal/faisal_030_january.wav": {
+  "hash": "b6f804c097087dd0b3753c722c4b235a",
+  "provider": "fish",
+  "seconds": 7.538
+ },
+ "faisal/faisal_031_thump.wav": {
+  "hash": "f4cae03ae1406a685c2afcdbc1f91ae1",
+  "provider": "fish",
+  "seconds": 6.422
+ },
+ "faisal/faisal_032_dog.wav": {
+  "hash": "9de0f9a4360f0ccd81c900787082d9af",
+  "provider": "fish",
+  "seconds": 9.258
+ },
+ "faisal/faisal_033_same.wav": {
+  "hash": "0a0c02659c58649ab7dabfe9204dbd93",
+  "provider": "fish",
+  "seconds": 2.093
+ },
+ "faisal/faisal_034_asked.wav": {
+  "hash": "8262fa3b169205d947cfb5409e15db60",
+  "provider": "fish",
+  "seconds": 9.509
+ },
+ "faisal/faisal_035_made.wav": {
+  "hash": "ee71db94a7ec3d6d01aa02d33ebe78a5",
+  "provider": "fish",
+  "seconds": 7.578
+ },
+ "faisal/faisal_036_here.wav": {
+  "hash": "818223e614849250fcc6919490ac94e5",
+  "provider": "fish",
+  "seconds": 8.026
+ },
+ "faisal/faisal_037_police.wav": {
+  "hash": "dca0e2f1cb3f07b23085f04907823154",
+  "provider": "fish",
+  "seconds": 5.681
+ },
+ "faisal/faisal_038_every.wav": {
+  "hash": "a8bdebd4538ba63f967faa431526d68b",
+  "provider": "fish",
+  "seconds": 8.505
+ },
+ "faisal/faisal_039_there.wav": {
+  "hash": "489d4648c6e8cf0aabdd1903000520a7",
+  "provider": "fish",
+  "seconds": 6.765
+ },
+ "faisal/faisal_040_forgave.wav": {
+  "hash": "e3aca180102f14f3e5db200d90fb2998",
+  "provider": "fish",
+  "seconds": 4.19
+ },
+ "faisal/faisal_041_deserve.wav": {
+  "hash": "ec05f5f6ede5aea65cdcc28debd18987",
+  "provider": "fish",
+  "seconds": 3.639
+ },
+ "mariam/mariam_001_please.wav": {
+  "hash": "0cc6501fb7b370f40596f8e464882858",
+  "provider": "fish",
+  "seconds": 5.677
+ },
+ "mariam/mariam_002_mariam.wav": {
+  "hash": "86b819a104723afc83c1eba21955793a",
+  "provider": "fish",
+  "seconds": 0.944
+ },
+ "mariam/mariam_003_waiting.wav": {
+  "hash": "4bcdfd595fc1cff733e1922c3650fd70",
+  "provider": "fish",
+  "seconds": 2.191
+ },
+ "mariam/mariam_004_bend.wav": {
+  "hash": "d0f6cb20f91cca91d4c159eda9ac00e5",
+  "provider": "fish",
+  "seconds": 6.588
+ },
+ "mariam/mariam_005_waiting.wav": {
+  "hash": "70eb3236d9c333879279e74e738d0979",
+  "provider": "fish",
+  "seconds": 2.658
+ },
+ "mariam/mariam_006_thank.wav": {
+  "hash": "aebbff80cf41a88ded6528360759271f",
+  "provider": "fish",
+  "seconds": 1.522
+ },
+ "mother/mother_001_died.wav": {
+  "hash": "7c7379d3365bfbf3b4c13079c3d2d3a7",
+  "provider": "fish",
+  "seconds": 5.903
+ },
+ "mother/mother_002_bend.wav": {
+  "hash": "42b3cc51dfd128ea49098f7945ffb047",
+  "provider": "fish",
+  "seconds": 10.319
+ },
+ "mother/mother_003_light.wav": {
+  "hash": "c7adcd70f9ed75a713c596416dd1ac75",
+  "provider": "fish",
+  "seconds": 4.412
+ },
+ "mother/mother_004_sat.wav": {
+  "hash": "f9a04309120e1f580b8b9614ef5f129b",
+  "provider": "fish",
+  "seconds": 7.193
+ },
+ "mother/mother_005_kind.wav": {
+  "hash": "cfaf6e2efb2e2df1bc78926b9e19ab65",
+  "provider": "fish",
+  "seconds": 2.888
+ },
+ "mother/mother_006_face.wav": {
+  "hash": "4c9a8a1a50508155ffc67db6760d1037",
+  "provider": "fish",
+  "seconds": 7.569
+ },
+ "mother/mother_007_police.wav": {
+  "hash": "9414a6e6b0fbdc14fc00ed676b5a723d",
+  "provider": "fish",
+  "seconds": 7.671
+ }
+}
