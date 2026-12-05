@@ -1,0 +1,74 @@
+THE GIRL ON THE DESERT ROAD - فتاة الطريق الصحراوي (stick-figure style, same code-drawn look as the stick Mr. Widemouth, Goatman, 3:06, Frame 240, The Rake, The Jinn Wedding)
+=================================================================================================================================================================
+
+FILE
+out/road_1080p_send.mp4     (1920x1080, 24 fps, 6:38, SEND_MB MB - the copy sent to you; upload this one)
+out/road_1080p_upload.mp4   (same film at a higher bitrate, UPLOAD_MB MB, kept on the build machine)
+
+TITLE (same pattern as your older videos)
+The Girl on the Desert Road | Animated Horror Story
+
+ALTERNATIVE TITLES (for Test & Compare)
+- I Gave a Girl a Lift on the Old Desert Road at Midnight | Animated Horror Story
+- Sir... Which Girl? | Animated Horror Story
+
+DESCRIPTION
+------------------------------------------------------------
+"I have to tell you something. And when I've finished, you can decide what to do with me."
+Last night the new highway was closed, so Faisal took the old desert road home - a road he hadn't driven in twenty
+years. Near the bend by the broken pylon, a girl was standing at the side of the road. Barefoot, in a thin white
+dress. In the middle of the desert. In January. She said her mother was waiting. He gave her a lift, and his jacket.
+He should have kept driving.
+
+0:00 Cold open
+0:11 The old road
+1:05 Mariam
+1:28 The bend
+1:54 The petrol station
+2:39 The house
+3:01 The morning
+3:57 The grave
+4:21 Twenty years ago
+5:00 The truth
+5:58 Every January
+
+Would you have stopped?
+
+About the story: the vanishing hitchhiker is one of the oldest urban legends in the world, told on lonely roads
+everywhere. "The Girl on the Desert Road" is our own original story built on it: the characters, the places, the
+events and the ending are invented. It is not a claim about any real person or event.
+
+Credits - animation: original. Voices: Fish Audio. Backgrounds painted with an image model from our own layouts;
+characters drawn and animated in code. Sound effects built from Creative Commons recordings.
+Sound effects used under Creative Commons Attribution (CC BY):
+• "Pulsacions del cor.wav" by flosicalcat59 - https://freesound.org/s/238929/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: heartbeat_loop
+• "Creak_12.wav" by HerbertBoland - https://freesound.org/s/29685/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: door_open
+• "wooden_door_close.wav" by joedeshon - https://freesound.org/s/117415/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: door_close
+• "replacing_gas_nozzle.wav" by joedeshon - https://freesound.org/s/117420/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: petrol_pump
+• "Staircase Impulse-Response long reverb 20m away clap" by jorickhoofd - https://freesound.org/s/160138/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: boom_hit, low_horror_drone, riser_short, stinger, sub_drop, tension_pulse, whoosh_1, whoosh_2
+• "Basement Impulse-Response reverb 6m away medium-pitched clap" by jorickhoofd - https://freesound.org/s/160143/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: bass_hit
+• "Glass Smash 11" by MysteryPancake - https://freesound.org/s/434438/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: car_impact
+• "Volkswagen Golf II 1.6 Diesel Exterior Brake Tyres Friction Medium Mono.wav" by Soundholder - https://freesound.org/s/425861/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: car_brake
+
+#animatedhorror #scarystories #ghoststory
+------------------------------------------------------------
+
+TAGS
+the girl on the desert road, vanishing hitchhiker, hitchhiker horror story, desert road horror story, فتاة الطريق الصحراوي, gulf horror story, khaleeji horror, arab horror story, ghost story, ghost hitchhiker, animated horror story, horror animation, scary story, stick figure horror, urban legend, twist ending horror
+
+THUMBNAILS (youtube/)
+- thumbnail_A_which_girl.jpg   SIR... WHICH GIRL?          (first choice: the attendant at the car, the back seat empty, Faisal staring)
+- thumbnail_B_dont_stop.jpg    DON'T STOP.                 (Mariam waiting at the pylon in the headlights - Test & Compare)
+- thumbnail_C_my_jacket.jpg    MY JACKET WAS ON HER GRAVE  (the folded jacket on her grave, Faisal frozen - spare)
+
+SETTINGS
+- Audience: No, it's not made for kids
+- Category: Film & Animation   |   Language: English
+- Altered or synthetic content: answer honestly. The backgrounds are AI-painted cartoon art and the voices are
+  AI text-to-speech (not realistic footage of real people or places).
+
+PINNED COMMENT
+Watched to the end? Then answer his question: which one does he deserve? (Please keep spoilers out of the first line for people who haven't finished.)
+
+SHORTS
+Hook for a Short: the empty back seat in the mirror (1:54-2:39, "Sir... which girl?"). Ask and I'll cut it.

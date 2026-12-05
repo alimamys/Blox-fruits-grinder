@@ -1,41 +1,42 @@
-# The Jinn Wedding (عرس الجن) - stick-figure film
+# The Girl on the Desert Road (فتاة الطريق الصحراوي) - stick-figure film
 
-A 5:09 horror short in the code-drawn stick-figure style of the stick Mr. Widemouth, Goatman, 3:06, Frame 240 and
-The Rake films. It retells the Kuwaiti urban legend of Noura the taqaqa, told as a legend (`SCRIPT.md`): the names,
-place and year are the legend's own, the wording and the grandmother's frame story are ours.
+A 6:38 horror short in the code-drawn stick-figure style of the stick Mr. Widemouth, Goatman, 3:06, Frame 240, The
+Rake and The Jinn Wedding films. It is an original story built on the vanishing-hitchhiker legend and set in the Gulf
+(`SCRIPT.md`). All the characters, places and events are invented.
 
-A grown woman remembers a winter night in her grandmother's majlis: "Yadda, tell me a scary one. A true one." In
-Sabahiya in 1997, Noura, the most famous wedding singer in Kuwait, is booked by "the mother of the bride" for five
-hundred dinars. A silent driver takes her band past the last houses into the dark, to a house blazing with light that
-nobody has ever seen. The guests clap like one person; when the lights flicker their eyes shine; under their long
-dresses they have hooves. "Keep playing. Whatever you see, do not stop." At dawn they are paid and walk out - and a man
-in the sand asks what they are doing at a house that has been empty for years. Behind them is a burned ruin, and all
-around their footprints, hundreds of small hoofprints. Back in the majlis: "Nobody ever proved it happened. And nobody
-ever proved it didn't." The old phone rings.
+Faisal sits in a dim room with an old woman and says: "I have to tell you something. And when I've finished, you can
+decide what to do with me." Last night the new highway was closed, so he took the old desert road he hadn't driven in
+twenty years. At the bend by the broken pylon, a barefoot girl in a thin white dress asked for a lift home: Mariam.
+He gave her his jacket. At the petrol station the attendant looked into the back seat: "Sir... which girl?" In the
+mirror the seat was empty, the jacket folded on it; when he turned round she was there. He took her to a small old
+house with one light on. In the morning the house is older, and the woman who opens the door points at a photograph:
+her daughter died twenty years ago that night, hit at the bend by a driver who never stopped. On Mariam's grave lies
+his jacket, folded, and a date he knows. Twenty years ago he was nineteen, took that bend too fast, heard a thump,
+saw a crack in the glass, and told himself it was a dog. Only now do we see that the dim room is her mother's majlis
+and the whole film has been his confession. "She forgave me on the road. Her mother hasn't. And I still don't know
+which one I deserve."
 
 ## How it is made
 
-- **Voices:** Fish Audio (Drama 3) with generic Arabic / Khaleeji library voices (no cloned real people), cast in
-  `src/data/voiceConfig.ts`, lines in `src/data/voiceLines.ts`, checked with Whisper
+- **Voices:** Fish Audio with generic library voices (no cloned real people), cast in `src/data/voiceConfig.ts`
+  (Faisal, Mariam, her mother, the attendant), 56 lines in `src/data/voiceLines.ts`, checked with Whisper
   (`scripts/voice/qa_voices.py --provider fish`). Timing comes from the real audio (`speechTiming.json`).
-- **Backgrounds:** eight sets (the majlis, Noura's living room, a happy wedding, the street, the desert road, the
-  mansion, the gold hall, the ruin at dawn) drawn as rough code layouts (`scripts/images/stick_sets.py`) and repainted
-  by gpt-image-1-mini at medium quality (`scripts/images/stick_plates.py`, ledger `logs/image_costs.jsonl`).
-- **Cast in code:** Yadda, the girl, Noura and her band, the mother of the bride, the veiled bride, the driver, the
-  old man and the wedding guests (`src/components/characters/Cast.tsx`, on `StickPerson`, which now dresses people
-  in a daraa / abaya / dishdasha (`robe`), a shayla / ghutra / veil (`headwear`), gold, hooves under a lifted hem,
-  glowing eyes, a seated long dress, and the frame drum (tar), barrel drum (tabl), finjan, dallah and phone receiver).
+- **Backgrounds:** eight sets (the desert road, the bend by the pylon, the car at night from inside, the petrol
+  station, the old house by night and by day, the mother's majlis, the cemetery) drawn as rough code layouts
+  (`scripts/images/stick_sets.py`) and repainted by `gpt-image-2.5-flare` at medium quality
+  (`scripts/images/stick_plates.py`, ledger `logs/image_costs.jsonl`).
+- **Cast in code:** Faisal (now and at nineteen), Mariam, her mother and the attendant
+  (`src/components/characters/Cast.tsx`, on `StickPerson`, which now also draws a beard). The car has an opening
+  back door and brake lights; the folded jacket and the windscreen crack are in `src/stick/props.tsx`.
 - **Scenes:** `src/scenes/*.tsx`, one per chapter, built with the stick kit (`src/stick/kit.tsx`): a shot list per
-  scene (`shot()` on a set, `ui()` for full-screen pages such as the title, the 1997 Kuwaiti newspaper front page and the sand at
-  dawn), cut on the real voice lines. The band, the guests (dance / clap in unison / freeze, hooves, eyes only in the
-  dark), the title and the newspaper page (Arabic, thuluth masthead, Hijri and Gregorian dates, halftone photo, GPL Arabic fonts in `public/fonts/arabic`) are in `src/scenes/common.tsx`; the car, smoke, rings, prints, horned shadows and
-  haze in `src/stick/props.tsx`.
-- **Sound:** the wedding drums (tabl, riq and a hall of clapping women at 100 BPM), the crowd, the hooves on marble,
-  the braying, laughing and singing behind the walls and the coffee are built from CC0 / CC-BY recordings by
-  `scripts/sfx/build_jinn_sfx.py`; the other sounds are the shared ones from the earlier films.
-  `python3 scripts/sfx/jinn_credits.py` writes `public/audio/sfx/CREDITS.md`.
+  scene cut on the real voice lines. The car interior (front-facing seated figures behind the seat fronts cut from
+  the plate, the desert passing in the windows), the mirror close-ups, the photograph, the gravestone date and the
+  title are in `src/scenes/common.tsx`.
+- **Sound:** the brakes, the car door, the petrol pump, the knock, the impact, the station hum and the desert wind
+  are built from CC0 / CC-BY recordings by `scripts/sfx/build_road_sfx.py`; the other sounds are the shared ones from
+  the earlier films. `python3 scripts/sfx/road_credits.py` writes `public/audio/sfx/CREDITS.md`.
 - **Frame QA:** every character registers its box; `node scripts/qa.mjs --every=2` reports heads cut off, bodies cut
-  by the frame edges, people hidden behind each other or too small. Crowd extras may be cut by the frame sides.
+  by the frame edges, people hidden behind each other or too small.
 - **Thumbnails:** compositions `ThumbA/B/C` (`src/dev/Thumbs.tsx`), rendered by `node scripts/thumbs.mjs`.
 
 ## Commands
@@ -45,7 +46,7 @@ npx remotion bundle src/index.ts --out-dir=build/bundle --log=warn   # bundle fo
 ```
 
 ```bash
-node scripts/sheet.mjs majlis,hall --every=30 && python3 scripts/tile.py majlis,hall   # review sheets
+node scripts/sheet.mjs station,grave --every=30 && python3 scripts/tile.py station,grave   # review sheets
 ```
 
 ```bash
