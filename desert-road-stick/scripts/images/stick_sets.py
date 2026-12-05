@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Rough flat layouts of the stick-figure "The Rake" sets (front-on stage views); the image model repaints them.
-Characters are never in the plates: Lily, her family and the thing are drawn and animated in code on top.
+"""Rough flat layouts of the stick-figure "The Girl on the Desert Road" sets (front-on stage views); the image model repaints them.
+Characters are never in the plates: Faisal, Mariam, her mother and the attendant are drawn and animated in code on top.
     .venv/bin/python scripts/images/stick_sets.py [names]  -> build/layouts/<set>.png
 """
 import sys
@@ -385,7 +385,133 @@ def ruin_dawn():
     return im
 
 
-SETS = {f.__name__: f for f in (majlis_night, noura_house, wedding_happy, street_night, desert_road_night, mansion_night, hall_gold, ruin_dawn)}
+def bend_night():
+    """The bend by the broken pylon at night, side view: the road runs across the picture and curves away into the dark
+    on the right; a tall electricity pylon at the bend, broken and leaning, its wires hanging; sand at the road's edge in
+    the foreground, low dunes, stars."""
+    im = Image.new('RGB', (1920, 1080), (14, 18, 36))
+    d = ImageDraw.Draw(im)
+    d.polygon([(0, 700), (600, 650), (1300, 690), (1920, 640), (1920, 1080), (0, 1080)], fill=(70, 56, 44), outline=INK)  # dunes
+    d.polygon([(0, 820), (1500, 820), (1920, 760), (1920, 800), (1560, 900), (0, 900)], fill=(40, 40, 44), outline=INK)  # road, bending away right
+    for x in range(0, 1400, 200):
+        d.rectangle([x + 40, 856, x + 140, 864], fill=(220, 200, 120))
+    d.polygon([(1400, 820), (1440, 260), (1480, 260), (1500, 820)], fill=(90, 90, 96), outline=INK)  # pylon (leaning)
+    d.line([1420, 360, 1560, 330], fill=INK, width=8)
+    d.line([1410, 420, 1250, 380], fill=INK, width=8)
+    d.line([1250, 380, 1150, 600], fill=(60, 60, 60), width=3)  # hanging wire
+    d.rectangle([0, 900, 1920, 1080], fill=(96, 78, 58))  # sand verge in front
+    return im
+
+
+def car_inside_night():
+    """Inside a car at night, cut away from the side like a doll's house: the car faces RIGHT; the dashboard and steering
+    wheel on the right, the front seat in the middle-right, the back seat on the left; dark windows with the desert night
+    outside; a rear-view mirror at the top of the windscreen on the right; the roof along the top."""
+    im = Image.new('RGB', (1920, 1080), (16, 18, 26))
+    d = ImageDraw.Draw(im)
+    d.rectangle([0, 0, 1920, 120], fill=(36, 36, 40), outline=INK, width=6)  # roof lining
+    d.rectangle([0, 120, 1920, 560], fill=(10, 14, 30), outline=INK, width=6)  # windows (night)
+    for x in (640, 1330):
+        d.rectangle([x, 120, x + 40, 560], fill=(40, 40, 44), outline=INK, width=5)  # pillars
+    d.polygon([(1620, 120), (1920, 120), (1920, 560), (1760, 560)], fill=(16, 22, 40), outline=INK)  # windscreen
+    d.rectangle([1600, 150, 1760, 210], fill=(60, 60, 66), outline=INK, width=5)  # rear-view mirror
+    d.rectangle([0, 560, 1920, 1080], fill=(52, 46, 44), outline=INK, width=6)  # doors / body
+    d.rectangle([1560, 560, 1920, 760], fill=(40, 38, 40), outline=INK, width=6)  # dashboard
+    d.ellipse([1560, 520, 1720, 680], outline=INK, width=14)  # steering wheel (side, as an oval)
+    d.rectangle([1120, 520, 1240, 900], fill=(120, 96, 76), outline=INK, width=6)  # front seat back
+    d.rectangle([1120, 820, 1480, 900], fill=(120, 96, 76), outline=INK, width=6)  # front seat
+    d.rectangle([380, 520, 500, 900], fill=(120, 96, 76), outline=INK, width=6)  # back seat back
+    d.rectangle([380, 820, 900, 900], fill=(120, 96, 76), outline=INK, width=6)  # back seat
+    return im
+
+
+def station_night():
+    """A small, lonely petrol station in the desert at night, side view: a flat canopy with bright white strip lights over
+    two old pumps in the middle, a little shop with a lit window on the right, an oil-stained concrete forecourt, the dark
+    desert all around."""
+    im = Image.new('RGB', (1920, 1080), (12, 14, 28))
+    d = ImageDraw.Draw(im)
+    d.rectangle([0, 760, 1920, 1080], fill=(60, 58, 56))  # forecourt
+    d.line([0, 760, 1920, 760], fill=INK, width=6)
+    d.rectangle([300, 300, 1400, 360], fill=(210, 205, 195), outline=INK, width=6)  # canopy
+    for x in (360, 1320):
+        d.rectangle([x, 360, x + 30, 760], fill=(150, 150, 150), outline=INK, width=4)  # canopy posts
+    for x in (640, 1000):
+        d.rectangle([x, 560, x + 90, 770], fill=(190, 60, 50), outline=INK, width=6)  # pumps
+        d.rectangle([x + 15, 590, x + 75, 640], fill=(220, 220, 200), outline=INK, width=3)
+    d.rectangle([1500, 450, 1880, 762], fill=(170, 160, 140), outline=INK, width=6)  # shop
+    d.rectangle([1560, 520, 1820, 640], fill=(255, 235, 170), outline=INK, width=5)  # lit window
+    return im
+
+
+def house(day: bool):
+    im = Image.new('RGB', (1920, 1080), (150, 175, 205) if day else (14, 18, 36))
+    d = ImageDraw.Draw(im)
+    d.rectangle([0, 800, 1920, 1080], fill=(190, 165, 120) if day else (80, 64, 48))  # sand
+    d.polygon([(860, 1080), (1060, 1080), (1000, 800), (920, 800)], fill=(170, 145, 100) if day else (66, 54, 40))  # sand track
+    d.rectangle([560, 420, 1360, 802], fill=(200, 185, 160) if day else (120, 110, 96), outline=INK, width=8)  # house
+    d.rectangle([900, 600, 1020, 802], fill=(110, 80, 56), outline=INK, width=6)  # door
+    d.rectangle([660, 520, 780, 640], fill=(60, 60, 66) if day else (255, 210, 120), outline=INK, width=6)  # window (lit at night)
+    d.rectangle([1140, 520, 1260, 640], fill=(60, 60, 66) if day else (30, 30, 36), outline=INK, width=6)  # window (dark)
+    d.rectangle([300, 700, 560, 800], fill=(180, 165, 140) if day else (100, 90, 78), outline=INK, width=5)  # low wall
+    d.line([380, 700, 340, 560], fill=INK, width=8)  # dead tree
+    d.line([360, 620, 300, 580], fill=INK, width=6)
+    return im
+
+
+def house_night():
+    """A small old one-storey house at the end of a sand track in a desert village at night: one window on the left
+    glowing warm yellow, the other dark, a plain wooden door in the middle, a low wall and a dead tree on the left,
+    stars."""
+    return house(False)
+
+
+def house_day():
+    """The same small old house by day: the paint peeling off in patches, both windows dusty and dark, the wooden door
+    grey and cracked, the garden dead, a dead tree, the low wall crumbling; harsh pale midday light."""
+    return house(True)
+
+
+def majlis_old():
+    """An old family majlis (sitting room) in the afternoon with the curtains drawn, seen straight-on: plain faded floor
+    cushions along the back wall, a worn carpet, a low wooden tray with a brass coffee pot (dallah) and small cups in the
+    middle, an EMPTY picture frame hanging on the wall in the middle (left empty on purpose), heavy curtains closed over
+    a window on the right with a thin line of daylight, one small lamp on the left."""
+    im = Image.new('RGB', (1920, 1080), (120, 96, 76))
+    d = ImageDraw.Draw(im)
+    d.rectangle([0, 880, 1920, 1080], fill=(110, 50, 44))  # carpet
+    d.rectangle([0, 690, 1920, 880], fill=(150, 120, 96), outline=INK, width=5)  # floor cushions
+    for x in range(0, 1920, 320):
+        d.rectangle([x + 10, 600, x + 300, 700], fill=(170, 140, 110), outline=INK, width=4)  # back cushions
+    d.rectangle([820, 230, 1100, 480], fill=(80, 64, 52), outline=INK, width=10)  # empty picture frame
+    d.rectangle([845, 255, 1075, 455], fill=(200, 190, 175))
+    d.rectangle([1440, 120, 1820, 600], fill=(90, 40, 36), outline=INK, width=6)  # curtains closed
+    d.line([1630, 120, 1630, 600], fill=(240, 220, 170), width=6)  # thin line of daylight
+    d.rectangle([140, 380, 220, 600], fill=(90, 70, 50), outline=INK, width=4)  # lamp stand
+    d.polygon([(110, 300), (250, 300), (220, 380), (140, 380)], fill=(240, 220, 160), outline=INK)  # lamp shade
+    d.rectangle([700, 900, 1220, 980], fill=(110, 80, 50), outline=INK, width=6)  # low tray
+    d.rectangle([900, 820, 960, 900], fill=(200, 160, 60), outline=INK, width=4)  # dallah
+    return im
+
+
+def cemetery_day():
+    """A Gulf desert cemetery by day: flat pale sand, rows of small low plain grave stones (two stones per grave, no
+    writing on any of them), a low sand-coloured wall far away, a pale hazy sky, harsh light, empty and quiet; one grave
+    in the front middle, bigger and closer."""
+    im = Image.new('RGB', (1920, 1080), (200, 210, 220))
+    d = ImageDraw.Draw(im)
+    d.rectangle([0, 560, 1920, 1080], fill=(214, 196, 160))  # sand
+    d.rectangle([0, 520, 1920, 562], fill=(196, 176, 140), outline=INK, width=5)  # far wall
+    for row, (y, h, gap) in enumerate([(620, 26, 150), (700, 34, 190), (800, 44, 240)]):
+        for x in range(60 + row * 40, 1920, gap):
+            d.rectangle([x, y - h, x + 14, y], fill=(170, 160, 150), outline=INK, width=3)
+            d.rectangle([x + 70, y - h * 0.7, x + 82, y], fill=(170, 160, 150), outline=INK, width=3)
+    d.polygon([(700, 1000), (1220, 1000), (1180, 930), (740, 930)], fill=(200, 180, 140), outline=INK)  # the front grave mound
+    d.rectangle([920, 800, 1000, 940], fill=(190, 182, 172), outline=INK, width=5)  # its headstone (blank)
+    return im
+
+
+SETS = {f.__name__: f for f in (bend_night, car_inside_night, station_night, house_night, house_day, majlis_old, cemetery_day)}
 
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)

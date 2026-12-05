@@ -96,6 +96,8 @@ export interface StickProps {
 	prop?: Prop;
 	propGlow?: string;
 	mustache?: string;
+	/** a short trimmed beard along the jaw, in this colour */
+	beard?: string;
 	glasses?: boolean;
 	brooch?: boolean;
 	stripe?: string;
@@ -1114,6 +1116,28 @@ export const StickPerson: React.FC<StickProps> = (p) => {
 						<circle cx={cx + eyeDX + faceDX} cy={eyeY} r={9} />
 						<path d={`M${cx - 4 + faceDX},${eyeY} L${cx + 4 + faceDX},${eyeY}`} />
 					</g>
+				) : null}
+				{p.beard && !back ? (
+					<path
+						d={wob(
+							[
+								[cx + faceDX * 0.4 - hr * 0.86, cy + hr * 0.1],
+								[cx + faceDX * 0.4 - hr * 0.7, cy + hr * 0.7],
+								[cx + faceDX * 0.4, cy + hr * 1.06],
+								[cx + faceDX * 0.4 + hr * 0.7, cy + hr * 0.7],
+								[cx + faceDX * 0.4 + hr * 0.86, cy + hr * 0.1],
+								[cx + faceDX * 0.4 + hr * 0.55, cy + hr * 0.42],
+								[cx + faceDX * 0.4, cy + hr * 0.66],
+								[cx + faceDX * 0.4 - hr * 0.55, cy + hr * 0.42],
+							],
+							sd + 91,
+							0.6,
+						)}
+						fill={p.beard}
+						stroke={INK}
+						strokeWidth={2.5}
+						opacity={0.95}
+					/>
 				) : null}
 				{p.mustache && !back ? (
 					<path d={wob([[mx - 18, my - 2], [mx - 8, my - 9], [mx, my - 6], [mx + 8, my - 9], [mx + 18, my - 2], [mx, my - 3]], sd + 90, 0.6)} fill={p.mustache} stroke={INK} strokeWidth={2.5} />

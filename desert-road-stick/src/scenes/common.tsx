@@ -1,337 +1,255 @@
-// Shared set-ups of "The Jinn Wedding": the majlis (Yadda and the girl on the low sofa), Noura's band drumming on the
-// floor, the crowd of wedding guests, the title card, the 1997 newspaper front page and the sand close-up.
+// Shared set-ups of "The Girl on the Desert Road": the title card, the people inside the car (Faisal at the wheel, Mariam
+// on the back seat, the desert sliding past the windows), Mariam's photograph in her mother's frame, the gravestone
+// close-up, and the rear-view mirror close-up.
 import React from 'react';
 import {AbsoluteFill, Img, staticFile} from 'remotion';
-import {Band1, Band2, Drummer, Girl, Guest, Noura, Yadda} from '../components/characters/Cast';
+import {Faisal, JACKET, Mariam, YoungFaisal} from '../components/characters/Cast';
 import type {ArmSpec} from '../components/characters/StickPerson';
 import {Person} from '../stick/goat';
-import {clamp01, GEO} from '../stick/kit';
-import {Smoke} from '../stick/props';
+import {clamp01, GEO, plateFilter, type Light} from '../stick/kit';
+import {Crack, FoldedJacket} from '../stick/props';
 import {FONT} from '../utils/fonts';
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 type PP = Record<string, any>;
 
-/** the wedding groove (matches drums_wedding.wav): 100 BPM, eighths of 0.3 s */
-export const BEAT = 0.3;
-/** 0..1 drum stroke envelope on the band's beat (a sharp hit, quick release) */
-export const stroke = (t: number, off = 0) => {
-	const ph = ((t + off) / BEAT) % 1;
-	return Math.max(0, 1 - ph * 3.2);
-};
-
-/** arms beating a frame drum held up in front of the chest: the left hand holds the rim, the right hand strikes */
-export const tarArms = (t: number, off = 0, play = 1): ArmSpec => {
-	const h = stroke(t, off) * play;
-	return {l: [22, -105], r: [34 + 26 * h, -70 - 40 * h]};
-};
-/** arms on the tabl (barrel drum across the lap): both hands, alternating */
-export const tablArms = (t: number, off = 0, play = 1): ArmSpec => {
-	const a = stroke(t, off) * play;
-	const b = stroke(t, off + BEAT / 2) * play;
-	return {l: [24 + 18 * a, -100 + 20 * a], r: [24 + 18 * b, -100 + 20 * b]};
-};
-/** clapping hands: the hands meet in front of the chest on the clap, part a little in between */
-export const clapArms = (t: number, off = 0): ArmSpec => {
-	const h = Math.max(0, Math.cos(((t + off) / (BEAT * 4)) * Math.PI * 2));
-	const open = 1 - Math.pow(h, 6);
-	return {l: [25 + 20 * open, -141 - 24 * open], r: [25 + 20 * open, -141 - 24 * open]};
-};
-
-// ---------------------------------------------------------------------------------------------------- the majlis
-export const MAJ = {yadda: {x: 470, y: 905, s: 2.0}, girl: {x: 780, y: 880, s: 2.3}};
-
-/** Yadda and the girl on the majlis sofa, incense curling up on the left */
-export const MajlisPeople: React.FC<{f: number; t: number; y?: PP; g?: PP; smoke?: number}> = ({f, t, y = {}, g = {}, smoke = 1}) => (
-	<g>
-		<Smoke x={GEO.majlis.incense[0]} y={GEO.majlis.incense[1]} t={t} k={smoke} h={420} />
-		<Person is={Yadda} name="yadda" x={MAJ.yadda.x} y={MAJ.yadda.y} s={MAJ.yadda.s} pose="sit" frame={f} look={[1, 0]} edge {...y} />
-		<Person is={Girl} name="girl" x={MAJ.girl.x} y={MAJ.girl.y} s={MAJ.girl.s} child pose="sit" frame={f} look={[-1, 0]} edge {...g} />
-	</g>
-);
-
-// ---------------------------------------------------------------------------------------------------- the band
-/** Noura's band sitting on the floor in a row, drumming (play 0..1); `nouraP`/`drummerP` override those two */
-export const Band: React.FC<{f: number; t: number; x0: number; y: number; s: number; gap?: number; play?: number; nouraP?: PP; drummerP?: PP; othersP?: PP}> = ({
-	f,
-	t,
-	x0,
-	y,
-	s,
-	gap = 150,
-	play = 1,
-	nouraP = {},
-	drummerP = {},
-	othersP = {},
-}) => (
-	<g>
-		<Person is={Band1} name="band1" x={x0} y={y} s={s} pose="floor" frame={f} prop="tabl" arms={tablArms(t, 0.0, play)} look={[0.6, 0]} overlapOk {...othersP} />
-		<Person is={Noura} name="noura" x={x0 + gap * s * 0.66} y={y} s={s} pose="floor" frame={f} prop="tar" arms={tarArms(t, 0.05, play)} look={[0.4, 0]} overlapOk {...nouraP} />
-		<Person is={Drummer} name="drummer" x={x0 + 2 * gap * s * 0.66} y={y} s={s} pose="floor" frame={f} prop="tar" arms={tarArms(t, 0.12, play)} look={[-0.3, 0]} overlapOk {...drummerP} />
-		<Person is={Band2} name="band2" x={x0 + 3 * gap * s * 0.66} y={y} s={s} pose="floor" frame={f} prop="tar" arms={tarArms(t, 0.2, play)} look={[-0.5, 0]} overlapOk {...othersP} />
-	</g>
-);
-
-// ---------------------------------------------------------------------------------------------------- the guests
-export type GuestMode = 'stand' | 'dance' | 'clap' | 'freeze';
-/** where the guests stand in the gold hall: three rows getting nearer (and bigger) */
-export const GUEST_SPOTS: Array<{x: number; y: number; s: number}> = [
-	// an aisle is left open down the middle, so the bride on her chair can be seen from the doors
-	...[570, 700, 1150, 1280].map((x) => ({x, y: 900, s: 1.0})),
-	...[540, 700, 1170, 1330].map((x) => ({x, y: 975, s: 1.2})),
-	...[770, 1150, 1400, 1640].map((x) => ({x, y: 1058, s: 1.45})),
-];
-/** the crowd of guests: dancing (swaying, hair swinging, arms up), clapping in perfect unison, or frozen; hooves and
- *  glowing eyes when asked */
-export const Guests: React.FC<{f: number; t: number; mode: GuestMode; hooves?: boolean; hemLift?: number; glow?: boolean; look?: [number, number]; spots?: typeof GUEST_SPOTS; unison?: boolean; eyesOnly?: boolean; bg?: boolean}> = ({
-	f,
-	t,
-	mode,
-	hooves = false,
-	hemLift = 0,
-	glow = false,
-	look,
-	spots = GUEST_SPOTS,
-	unison = true,
-	eyesOnly = false,
-	bg = false,
-}) => (
-	<g>
-		{spots.map((p, n) => {
-			const off = unison ? 0 : n * 0.07;
-			const sway = mode === 'dance' ? Math.sin((t + off) * Math.PI * 2 * 0.83 + (unison ? 0 : n)) : 0;
-			const arms: ArmSpec | 'armsUp' | 'down' =
-				mode === 'clap' ? clapArms(t, off) : mode === 'dance' ? {l: [120 + 30 * sway, 10], r: [120 - 30 * sway, 10]} : 'down';
-			return (
-				<Person
-					key={n}
-					is={Guest}
-					n={n}
-					name={`guest${n}`}
-					x={p.x + sway * 12 * p.s}
-					y={p.y}
-					s={p.s}
-					frame={f}
-					lean={sway * 7}
-					tilt={sway * 8}
-					arms={arms}
-					hooves={hooves}
-					hemLift={hemLift * (0.6 + 0.4 * Math.abs(sway))}
-					eyes={glow ? 'glow' : 'dot'}
-					look={look ?? [0, 0]}
-					mouth="smile"
-					idle={mode !== 'freeze'}
-					overlapOk
-					small={p.s < 1.2}
-					eyesOnly={eyesOnly}
-					noqa={eyesOnly || bg}
-					edge
-				/>
-			);
-		})}
-	</g>
-);
+/** the date on her stone (and of the night he hit her) */
+export const DATE_AR = '١٤ يناير ١٩٩٩';
+export const DATE_EN = '14 JANUARY 1999';
 
 // ---------------------------------------------------------------------------------------------------- title
-/** THE JINN WEDDING - عرس الجن, white on black, the incense smoke drifting through */
+/** THE GIRL ON THE DESERT ROAD - white on black, a pair of headlights far away on the road */
 export const TitleCard: React.FC<{f: number; d: number}> = ({f, d}) => {
 	const o = clamp01((f - 3) / 10) * clamp01((d - f) / 10);
-	const t = f / 24;
+	const k = f / Math.max(1, d);
 	return (
 		<AbsoluteFill style={{background: '#000', alignItems: 'center', justifyContent: 'center'}}>
 			<svg viewBox="0 0 1920 1080" width={1920} height={1080} style={{position: 'absolute', inset: 0, opacity: o}}>
-				<Smoke x={760} y={1080} h={900} t={t} k={0.7} color="#c9c0dc" />
-				<Smoke x={1180} y={1080} h={900} t={t + 3} k={0.6} color="#c9c0dc" />
+				<path d="M0,900 L1920,900" stroke="#1b1d22" strokeWidth={6} />
+				{[0, 1].map((i) => (
+					<circle key={i} cx={940 + i * 40 + k * 30} cy={890} r={5 + k * 4} fill="#fff4c8" opacity={0.85} />
+				))}
+				<ellipse cx={960 + k * 30} cy={890} rx={160 + k * 60} ry={18} fill="#fff4c8" opacity={0.08} />
 			</svg>
 			<div style={{opacity: o, textAlign: 'center', color: '#efe7d6'}}>
-				<div style={{fontFamily: FONT.marker, fontSize: 150, letterSpacing: 8, textShadow: '0 8px 0 #000, 0 0 40px rgba(255,220,150,0.18)'}}>THE JINN WEDDING</div>
-				<div style={{fontFamily: '"DejaVu Sans", "FreeSerif", sans-serif', fontSize: 84, marginTop: 6, color: '#d9b24a', direction: 'rtl'}}>عرس الجن</div>
-				<div style={{fontFamily: FONT.ui, fontSize: 30, letterSpacing: 14, color: '#9a958a', marginTop: 18}}>A KUWAITI LEGEND</div>
+				<div style={{fontFamily: FONT.marker, fontSize: 118, letterSpacing: 6, textShadow: '0 8px 0 #000'}}>THE GIRL ON THE DESERT ROAD</div>
+				<div style={{fontFamily: '"DejaVu Sans", "FreeSerif", sans-serif', fontSize: 62, marginTop: 8, color: '#cfd6e2', direction: 'rtl'}}>فتاة الطريق الصحراوي</div>
 			</div>
 		</AbsoluteFill>
 	);
 };
 
-// ---------------------------------------------------------------------------------------------------- the newspaper
-// An Arabic front page in the style of a 1990s Kuwaiti daily: a thuluth masthead, the issue number, Hijri and
-// Gregorian dates and the price in fils, the "ears" beside the masthead, a red kicker over a heavy headline, a halftone
-// photo, justified columns between thin rules, newsprint gone yellow. The paper ("Sawt Al-Deera") is invented, the
-// story is the legend's, the singer is not named. An English translation strip comes up for the viewer.
-const NP = {ink: '#1d1b18', red: '#9c1c17', rule: '#2a2722', paper: '#ebe4d0'};
-const Rule: React.FC<{w?: number; double?: boolean; m?: string}> = ({w = 2, double = false, m = '6px 0'}) => (
-	<div style={{borderTop: `${w}px solid ${NP.rule}`, borderBottom: double ? `1px solid ${NP.rule}` : undefined, height: double ? 4 : 0, margin: m}} />
-);
-const COL: React.CSSProperties = {fontFamily: FONT.arBody, fontSize: 25, lineHeight: '38px', textAlign: 'justify', color: NP.ink};
-export const NewspaperPage: React.FC<{f: number; d: number}> = ({f, d}) => {
-	const k = Math.min(1, f / Math.max(1, d));
-	const ease = k * k * (3 - 2 * k);
-	const z = 1.0 + 0.16 * ease;
-	const ty = 30 - 250 * ease;
-	const tIn = clamp01((f - 26) / 10);
-	const second = f > d * 0.5;
-	const tSwap = second ? clamp01((f - d * 0.5) / 8) : 1;
-	const tr = second ? '\u201cThe singer has asked us not to print her name.\u201d' : '\u201cA taqaqa and her band played a wedding until dawn... in an abandoned house!\u201d';
+// ---------------------------------------------------------------------------------------------------- in the car
+const C = GEO.car;
+/** the desert sliding past the car's side windows (clipped to them): a dark dune line and a pole now and then */
+export const Passing: React.FC<{t: number; speed?: number}> = ({t, speed = 1}) => {
+	const off = (t * 520 * speed) % 1920;
+	// the window glass only - the headrests that stand in front of the windows are left out
+	const wins: Array<readonly [number, number, number, number]> = [
+		[60, 220, 630, 410],
+		[330, 410, 630, 500],
+		[700, 220, 945, 500],
+		[945, 220, 1075, 365],
+		[1075, 220, 1350, 500],
+	];
 	return (
-		<AbsoluteFill style={{background: '#14110e', overflow: 'hidden'}}>
-			<div
-				dir="rtl"
-				style={{
-					position: 'absolute',
-					left: 960 - 640,
-					top: 0,
-					width: 1280,
-					height: 1900,
-					transform: `translateY(${ty}px) scale(${z}) rotate(-1.6deg)`,
-					transformOrigin: '50% 30%',
-					background: `radial-gradient(ellipse at 50% 40%, #efe9d8 0%, ${NP.paper} 55%, #d9cba6 100%)`,
-					boxShadow: '0 30px 90px rgba(0,0,0,0.75)',
-					padding: '34px 46px',
-					boxSizing: 'border-box',
-					color: NP.ink,
-				}}
-			>
-				{/* the top strip: issue, date (Hijri / Gregorian), pages and price */}
-				<div style={{display: 'flex', justifyContent: 'space-between', fontFamily: FONT.arSmall, fontSize: 22, color: NP.ink}}>
-					<span>العدد ٧٢١٤ - السنة الحادية والعشرون</span>
-					<span>السبت ٦ ذو القعدة ١٤١٧ هـ - ١٥ مارس ١٩٩٧ م</span>
-					<span>٤٨ صفحة - ١٠٠ فلس</span>
-				</div>
-				<Rule w={2} m="8px 0 4px" />
-				{/* masthead between its two ears */}
-				<div style={{display: 'flex', alignItems: 'center', justifyContent: 'space-between', height: 210}}>
-					<div style={{width: 220, border: `2px solid ${NP.rule}`, padding: '10px 12px', fontFamily: FONT.arSmall, fontSize: 21, lineHeight: '32px'}}>
-						<div style={{fontFamily: FONT.arHead, fontSize: 24, color: NP.red}}>في هذا العدد</div>
-						المحليات ص ٦<br />الاقتصاد ص ١١<br />الرياضة ص ٣٨
-					</div>
-					<div style={{textAlign: 'center', flex: 1, whiteSpace: 'nowrap'}}>
-						<div style={{fontFamily: FONT.arMast, fontSize: 124, lineHeight: '150px', color: NP.red, textShadow: '0 0 1px rgba(80,10,8,0.6)'}}>صوت الديرة</div>
-						<div style={{fontFamily: FONT.arSmall, fontSize: 24, letterSpacing: 1, marginTop: 2}}>جريدة كويتية يومية مستقلة</div>
-					</div>
-					<div style={{width: 220, border: `2px solid ${NP.rule}`, padding: '10px 12px', fontFamily: FONT.arSmall, fontSize: 21, lineHeight: '32px'}}>
-						<div style={{fontFamily: FONT.arHead, fontSize: 24, color: NP.red}}>الطقس اليوم</div>
-						صحو إلى غائم جزئياً<br />العظمى ٢٧ - الصغرى ١٤
-					</div>
-				</div>
-				<Rule w={5} double m="6px 0 14px" />
-				{/* the lead story */}
-				<div style={{fontFamily: FONT.arHead, fontSize: 40, color: NP.red, lineHeight: '50px'}}>قصة غريبة يتداولها أهالي الصباحية</div>
-				<div style={{fontFamily: FONT.arHead, fontSize: 68, lineHeight: '92px', marginTop: 4, whiteSpace: 'nowrap'}}>طقاقة وفرقتها أحيوا عرسا حتى الفجر</div>
-				<div style={{fontFamily: FONT.arHead, fontSize: 92, lineHeight: '112px'}}>... في بيت مهجور!</div>
-				<Rule w={2} m="12px 0 14px" />
-				<div style={{display: 'flex', gap: 26}}>
-					{/* right: the decks and the first columns */}
-					<div style={{width: 470}}>
-						{['رجل وجدهم عند الفجر أمام بيت محترق منذ سنوات', 'آثار حوافر صغيرة حول آثار أقدامهم في الرمل', 'المطربة طلبت عدم نشر اسمها'].map((t) => (
-							<div key={t} style={{fontFamily: FONT.arHead, fontSize: 30, lineHeight: '42px', borderBottom: `1px solid ${NP.rule}`, padding: '6px 0'}}>
-								<span style={{color: NP.red}}>■ </span>
-								{t}
-							</div>
-						))}
-						<div style={{...COL, marginTop: 12}}>
-							<b style={{fontFamily: FONT.arHead, fontWeight: 400}}>كتب المحرر المحلي:</b> روت مطربة شعبية معروفة لـ«صوت الديرة» تفاصيل ليلة غريبة عاشتها مع أعضاء فرقتها، بعد
-							أن اتصلت بها امرأة قالت إنها أم العروس، وطلبت منها إحياء حفل زفاف ابنتها في منطقة الصباحية مقابل خمسمئة دينار. وقالت إن سيارة سوداء جاءت لنقل الفرقة، وإن
-							السائق لم ينطق بكلمة واحدة طوال الطريق.
-						</div>
-					</div>
-					{/* left: the halftone photo of the ruin and its caption, more columns under it */}
-					<div style={{flex: 1, borderRight: `1px solid ${NP.rule}`, paddingRight: 24}}>
-						<div style={{position: 'relative', height: 420, overflow: 'hidden', border: `2px solid ${NP.rule}`}}>
-							<Img src={staticFile('plates/ruin_dawn.jpg')} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 60%', filter: 'grayscale(1) contrast(1.35) brightness(1.08)'}} />
-							<div style={{position: 'absolute', inset: 0, backgroundImage: 'radial-gradient(circle, rgba(20,18,15,0.55) 1.1px, transparent 1.7px)', backgroundSize: '5px 5px', mixBlendMode: 'multiply'}} />
-							<div style={{position: 'absolute', inset: 0, background: 'rgba(235,228,208,0.18)', mixBlendMode: 'screen'}} />
-						</div>
-						<div style={{fontFamily: FONT.arSmall, fontSize: 21, marginTop: 6, color: '#3a3630'}}>البيت كما بدا صباح اليوم التالي (تصوير: المحرر)</div>
-						<div style={{display: 'flex', gap: 22, marginTop: 10}}>
-							<div style={{...COL, flex: 1}}>
-								وأضافت أنهم وصلوا إلى بيت كبير تشع منه الأنوار لم يسبق لها أن رأته، رغم أنها غنت في أغلب بيوت الكويت، وأن الضيوف رقصوا وصفقوا طوال الليل على إيقاع واحد ولم
-								يلمسوا الطعام.
-							</div>
-							<div style={{...COL, flex: 1, borderRight: `1px solid ${NP.rule}`, paddingRight: 20}}>
-								وعند الفجر خرجت الفرقة لتجد رجلاً يسألهم عما يفعلونه أمام بيت مهجور منذ سنوات، وحين التفتوا لم يجدوا سوى أطلال بيت محترق. وأكدت المطربة أنها لن تغني في الأعراس بعد اليوم.
-							</div>
-						</div>
-					</div>
-				</div>
-				<Rule w={3} m="18px 0 12px" />
-				{/* the rest of the front page */}
-				<div style={{display: 'flex', gap: 24}}>
-					<div style={{flex: 1}}>
-						<div style={{fontFamily: FONT.arHead, fontSize: 36, lineHeight: '46px'}}>انخفاض ملحوظ في درجات الحرارة نهاية الأسبوع</div>
-						<div style={{...COL, fontSize: 22, lineHeight: '33px'}}>توقعت إدارة الأرصاد أن تشهد البلاد انخفاضاً في درجات الحرارة مع رياح شمالية غربية نشطة مثيرة للغبار على المناطق المكشوفة.</div>
-					</div>
-					<div style={{flex: 1, borderRight: `1px solid ${NP.rule}`, paddingRight: 22}}>
-						<div style={{fontFamily: FONT.arHead, fontSize: 36, lineHeight: '46px'}}>افتتاح سوق شعبي جديد في الجهراء</div>
-						<div style={{...COL, fontSize: 22, lineHeight: '33px'}}>يضم السوق محلات للأقمشة والبخور والعطور الشرقية، ويفتح أبوابه يومياً بعد صلاة العصر.</div>
-					</div>
-					<div style={{width: 260, border: `3px double ${NP.rule}`, padding: 12, textAlign: 'center', fontFamily: FONT.arHead, fontSize: 30, lineHeight: '42px'}}>
-						للبيع
-						<div style={{fontFamily: FONT.arSmall, fontSize: 22, lineHeight: '32px'}}>سيارة صالون موديل ١٩٩٤ بحالة الوكالة</div>
-					</div>
-				</div>
-				{/* newsprint: grain, a fold, foxed edges */}
-				<Img src={staticFile('textures/grain_1.png')} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', opacity: 0.14, mixBlendMode: 'multiply'}} />
-				<div style={{position: 'absolute', left: 0, right: 0, top: 940, height: 26, background: 'linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0.10) 45%, rgba(255,255,255,0.18) 55%, rgba(0,0,0,0) 100%)'}} />
-				<div style={{position: 'absolute', inset: 0, boxShadow: 'inset 0 0 120px rgba(150,110,40,0.35)'}} />
-			</div>
-			{/* translation for the viewer */}
-			<div style={{position: 'absolute', left: 120, right: 120, top: 760, display: 'flex', justifyContent: 'center', opacity: tIn * tSwap}}>
-				<div style={{background: 'rgba(10,9,8,0.82)', padding: '14px 26px', borderRadius: 6, borderLeft: '6px solid #d9b24a', maxWidth: 1300}}>
-					<div style={{fontFamily: FONT.ui, fontSize: 18, letterSpacing: 5, color: '#d9b24a', fontWeight: 700}}>TRANSLATION - KUWAIT, 15 MARCH 1997</div>
-					<div style={{fontFamily: FONT.ui, fontSize: 36, lineHeight: '46px', color: '#f4efe4', fontWeight: 600, marginTop: 4}}>{tr}</div>
-				</div>
-			</div>
-		</AbsoluteFill>
-	);
-};
-
-// ---------------------------------------------------------------------------------------------------- the sand
-/** the sand at dawn, close: the band's four trails of footprints walking away - and, all around them, hundreds of small
- *  cloven hoofprints (k 0..1: how many have been seen so far) */
-export const SandClose: React.FC<{f: number; d: number; k: number}> = ({f, k}) => {
-	const r = (i: number, j: number) => {
-		const v = Math.sin(i * 127.1 + j * 311.7 + 74.7) * 43758.5453;
-		return v - Math.floor(v);
-	};
-	const z = 1 + 0.05 * (f / 240);
-	// four trails from the bottom left toward the top right
-	const steps: Array<{x: number; y: number; a: number; side: number}> = [];
-	for (let w = 0; w < 4; w++) {
-		for (let i = 0; i < 9; i++) {
-			const u = i / 8;
-			const x = 260 + w * 150 + u * 1150 + Math.sin(u * 3 + w) * 30;
-			const y = 1040 - u * 900 + w * 22;
-			steps.push({x: x + (i % 2 ? 18 : -18), y, a: -38, side: i % 2});
-		}
-	}
-	const nH = Math.round(320 * k);
-	return (
-		<AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, #d8c7a2 0%, #c9b690 55%, #8f7f62 100%)', overflow: 'hidden'}}>
-			<svg viewBox="0 0 1920 1080" width={1920} height={1080} style={{transform: `scale(${z})`}}>
-				{Array.from({length: 46}, (_, i) => (
-					<path key={i} d={`M${(i * 211) % 1920},${(i * 97) % 1080} q40,-10 80,0`} stroke="#b9a67f" strokeWidth={3} fill="none" opacity={0.55} />
-				))}
-				{steps.map((p, i) => (
-					<g key={`f${i}`} transform={`translate(${p.x} ${p.y}) rotate(${p.a})`}>
-						<ellipse cx={0} cy={-14} rx={17} ry={22} fill="#9a8664" />
-						<ellipse cx={0} cy={22} rx={13} ry={14} fill="#9a8664" />
-						<ellipse cx={-2} cy={-16} rx={14} ry={18} fill="#8a7656" />
-						<ellipse cx={-2} cy={20} rx={10} ry={11} fill="#8a7656" />
-					</g>
-				))}
-				{Array.from({length: nH}, (_, i) => {
-					const x = 60 + 1800 * r(i, 1);
-					const y = 50 + 980 * r(i, 2);
-					const a = -60 + 120 * r(i, 3);
-					const sc = 0.8 + 0.5 * r(i, 4);
+		<g>
+			<defs>
+				<clipPath id="carwins">
+					{wins.map(([x0, y0, x1, y1], i) => (
+						<rect key={i} x={x0} y={y0} width={x1 - x0} height={y1 - y0} />
+					))}
+				</clipPath>
+			</defs>
+			<g clipPath="url(#carwins)">
+				{[-1920, 0, 1920].map((dx) => {
+					const x = dx + off;
 					return (
-						<g key={`h${i}`} transform={`translate(${x} ${y}) rotate(${a}) scale(${sc})`}>
-							{[-1, 1].map((sg) => (
-								<path key={sg} d={`M${sg * 3},10 C${sg * 3},-4 ${sg * 6},-14 ${sg * 11},-15 C${sg * 17},-12 ${sg * 16},4 ${sg * 13},11 Z`} fill="#4e3d2a" stroke="#c9b58c" strokeWidth={2} />
-							))}
+						<g key={dx}>
+							<path d={`M${x - 1920},470 Q${x - 1500},420 ${x - 1100},460 T${x - 300},450 T${x + 400},465 L${x + 400},520 L${x - 1920},520 Z`} fill="#0a0d18" opacity={0.85} />
+							<rect x={x - 700} y={330} width={10} height={160} fill="#0a0d18" opacity={0.8} />
 						</g>
 					);
 				})}
+			</g>
+		</g>
+	);
+};
+
+/** a cut-out of a plate drawn OVER the characters (in world coordinates), with the plate's own light: the seat cushions
+ *  and the door panels in front of the people sitting in the car */
+export const PlateCut: React.FC<{set: string; light: Light; rects: Array<[number, number, number, number]>; id: string}> = ({set, light, rects, id}) => (
+	<g>
+		<defs>
+			<clipPath id={`pc_${id}`}>
+				{rects.map(([x0, y0, x1, y1], i) => (
+					<rect key={i} x={x0} y={y0} width={x1 - x0} height={y1 - y0} />
+				))}
+			</clipPath>
+		</defs>
+		<image href={staticFile(`plates/${set}.jpg`)} x={0} y={0} width={1920} height={1080} clipPath={`url(#pc_${id})`} filter={plateFilter(light)} />
+	</g>
+);
+
+/** the seat cushions (and everything below them) of the two seats, drawn over the people sitting on them */
+export const SEAT_FRONTS: Array<[number, number, number, number]> = [
+	[0, 805, 770, 1080],
+	[1000, 800, 1560, 1080],
+];
+
+/** Faisal (or young Faisal) at the wheel: seated, facing us a little turned toward the road, hands up on the wheel */
+export const Driver: React.FC<{f: number; young?: boolean; p?: PP; jacket?: boolean}> = ({f, young = false, p = {}, jacket = true}) => {
+	const Is = young ? YoungFaisal : Faisal;
+	const wheel: ArmSpec = {l: [26, -110], r: [78, -26]};
+	return <Person is={Is} name={young ? 'young' : 'faisal'} x={C.front[0]} y={C.front[1]} s={2.15} pose="sit" frame={f} turn={0.25} look={[1, 0]} arms={wheel} open={!young && jacket ? JACKET : undefined} edge overlapOk {...p} />;
+};
+
+/** Mariam on the back seat, seated, in his jacket once he has given it to her */
+export const BackSeat: React.FC<{f: number; p?: PP; jacket?: boolean}> = ({f, p = {}, jacket = true}) => (
+	<Person is={Mariam} name="mariam" x={C.back[0]} y={C.back[1]} s={2.0} pose="sit" frame={f} turn={0.2} look={[0.6, -0.1]} arms="lap" open={jacket ? JACKET : undefined} edge overlapOk {...p} />
+);
+
+/** both of them in the car (either can be left out), the desert sliding past, and the seat fronts over their legs */
+export const InCar: React.FC<{f: number; t: number; light?: Light; driver?: PP | null; back?: PP | null; young?: boolean; speed?: number; jacketOn?: 'driver' | 'mariam' | 'none'}> = ({f, t, light = 'night', driver = {}, back = {}, young = false, speed = 1, jacketOn = 'mariam'}) => (
+	<g>
+		{speed > 0 ? <Passing t={t} speed={speed} /> : null}
+		{back ? <BackSeat f={f} p={back} jacket={jacketOn === 'mariam'} /> : null}
+		{driver ? <Driver f={f} young={young} p={driver} jacket={jacketOn === 'driver'} /> : null}
+		<PlateCut set="car_inside_night" light={light} rects={SEAT_FRONTS} id={`seats${young ? 'y' : ''}`} />
+	</g>
+);
+
+/** the crack across the windscreen of the old car (flashback), k 0..1 */
+export const WindscreenCrack: React.FC<{k: number}> = ({k}) => (k > 0 ? <Crack x={1760} y={330} s={1.1} k={k} /> : null);
+
+// ---------------------------------------------------------------------------------------------------- the photograph
+/** Mariam's photograph in her mother's frame: head and shoulders, white dress, faded to sepia */
+export const Photo: React.FC<{f: number; k?: number}> = ({f, k = 1}) => {
+	const [x0, y0, x1, y1] = GEO.majlis.frame;
+	const w = x1 - x0;
+	const h = y1 - y0;
+	return (
+		<g opacity={k}>
+			<defs>
+				<clipPath id="photoclip">
+					<rect x={x0} y={y0} width={w} height={h} />
+				</clipPath>
+				<filter id="sepia" x="0" y="0" width="1" height="1">
+					<feColorMatrix type="matrix" values="0.39 0.77 0.19 0 0  0.35 0.69 0.17 0 0  0.27 0.53 0.13 0 0  0 0 0 1 0" />
+				</filter>
+			</defs>
+			<rect x={x0} y={y0} width={w} height={h} fill="#c9b79a" />
+			<g clipPath="url(#photoclip)">
+				<g filter="url(#sepia)">
+					<rect x={x0} y={y0} width={w} height={h} fill="#b8b2a6" />
+					<Person is={Mariam} name="photo" x={(x0 + x1) / 2} y={y0 + 500} s={1.6} frame={f} idle={false} arms="down" mouth="faint" noqa />
+				</g>
+			</g>
+			<rect x={x0} y={y0} width={w} height={h} fill="#e8d9b8" opacity={0.18} />
+		</g>
+	);
+};
+
+// ---------------------------------------------------------------------------------------------------- the stone
+/** her gravestone, close: a plain stone in the sand, "مريم" and the date cut into it; his jacket folded on the grave;
+ *  `zoom` 0..1 pushes in on the date; an English strip translates it */
+export const GraveClose: React.FC<{f: number; d: number; zoom?: number; jacket?: boolean}> = ({f, d, zoom = 0, jacket = true}) => {
+	const z = 1 + 0.9 * zoom;
+	const tr = clamp01((f - 20) / 10) * clamp01((d - f) / 8);
+	return (
+		<AbsoluteFill style={{background: 'linear-gradient(180deg, #d9c9a4 0%, #d2bf96 60%, #c8b38a 100%)', overflow: 'hidden'}}>
+			<div style={{position: 'absolute', inset: 0, transform: `scale(${z})`, transformOrigin: '50% 58%'}}>
+				<svg viewBox="0 0 1920 1080" width={1920} height={1080}>
+					{Array.from({length: 40}, (_, i) => (
+						<path key={i} d={`M${(i * 233) % 1920},${(i * 131) % 1080} q40,-8 80,0`} stroke="#bba67c" strokeWidth={3} fill="none" opacity={0.55} />
+					))}
+					<ellipse cx={960} cy={1000} rx={700} ry={60} fill="#b9a47a" opacity={0.6} />
+					<path d="M720,980 L720,300 Q720,250 770,250 L1150,250 Q1200,250 1200,300 L1200,980 Z" fill="#cbc3b4" stroke="#141414" strokeWidth={8} />
+					<path d="M740,960 L740,310 Q740,272 776,272 L1144,272 Q1180,272 1180,310 L1180,960" fill="none" stroke="#b5ac9c" strokeWidth={6} />
+					<text x={960} y={520} textAnchor="middle" style={{fontFamily: FONT.arBody, fontSize: 150, fill: '#6b6356'}} direction="rtl">
+						مريم
+					</text>
+					<text x={960} y={700} textAnchor="middle" style={{fontFamily: FONT.arBody, fontSize: 74, fill: '#6b6356'}} direction="rtl">
+						{DATE_AR}
+					</text>
+					{jacket ? <FoldedJacket x={960} y={1040} s={2.2} /> : null}
+				</svg>
+			</div>
+			<div style={{position: 'absolute', left: 0, right: 0, top: 70, display: 'flex', justifyContent: 'center', opacity: tr}}>
+				<div style={{background: 'rgba(10,9,8,0.78)', padding: '10px 24px', borderRadius: 6, borderLeft: '6px solid #d9b24a'}}>
+					<div style={{fontFamily: FONT.ui, fontSize: 36, color: '#f4efe4', fontWeight: 700, letterSpacing: 4}}>MARIAM · {DATE_EN}</div>
+				</div>
+			</div>
+		</AbsoluteFill>
+	);
+};
+
+// ---------------------------------------------------------------------------------------------------- the mirror
+/** the rear-view mirror, close: 'empty' - the back seat with his jacket folded on it and nobody there; 'road' - the
+ *  dark road behind the speeding car, and something white lying on it, getting smaller */
+export const MirrorClose: React.FC<{f: number; d: number; kind: 'empty' | 'road'}> = ({f, d, kind}) => {
+	const k = f / Math.max(1, d);
+	return (
+		<AbsoluteFill style={{background: '#06070c', overflow: 'hidden'}}>
+			<Img src={staticFile('plates/car_inside_night.jpg')} style={{position: 'absolute', left: -1700, top: -300, width: 3840, height: 2160, filter: 'blur(8px) brightness(0.45)'}} />
+			<svg viewBox="0 0 1920 1080" width={1920} height={1080} style={{position: 'absolute', inset: 0}}>
+				<defs>
+					<clipPath id="mirrorclip">
+						<rect x={410} y={300} width={1100} height={420} rx={70} />
+					</clipPath>
+				</defs>
+				<rect x={940} y={0} width={40} height={310} fill="#26282e" stroke="#141414" strokeWidth={6} />
+				<rect x={390} y={280} width={1140} height={460} rx={86} fill="#1c1d22" stroke="#141414" strokeWidth={10} />
+				<g clipPath="url(#mirrorclip)">
+					{kind === 'empty' ? (
+						<g>
+							{/* the back seat, mirrored: plate region around (380, 665) scaled 0.9 into the middle of the mirror */}
+							<g transform="translate(960 510) scale(-0.9 0.9) translate(-380 -665)">
+								<image href={staticFile('plates/car_inside_night.jpg')} x={0} y={0} width={1920} height={1080} />
+							</g>
+							<FoldedJacket x={924} y={640} s={1.15} />
+							<rect x={410} y={300} width={1100} height={420} fill="#9fb2d0" opacity={0.08} />
+						</g>
+					) : (
+						<g>
+							<rect x={410} y={300} width={1100} height={420} fill="#05060a" />
+							<path d={`M960,${520 - 20 * k} L560,720 L1360,720 Z`} fill="#15161b" />
+							<ellipse cx={960} cy={700} rx={480} ry={60} fill="#ff2a1a" opacity={0.18} />
+							<ellipse cx={960 - 6 * k} cy={540 + 40 * (1 - k)} rx={36 * (1 - 0.6 * k)} ry={10 * (1 - 0.6 * k)} fill="#efeae0" opacity={0.85 - 0.3 * k} />
+						</g>
+					)}
+					<path d="M420,310 L640,310 L520,720 L420,720 Z" fill="#ffffff" opacity={0.05} />
+				</g>
 			</svg>
 		</AbsoluteFill>
 	);
 };
+
+// ---------------------------------------------------------------------------------------------------- the car, outside
+/** what shows in the car's side windows from outside (car-local coordinates of props.Car): Faisal's head at the wheel,
+ *  Mariam's pale face on the back seat, and her hand pressed flat on the glass */
+export const CarHeads: React.FC<{f: number; driver?: PP | null; back?: PP | null; young?: boolean; hand?: number}> = ({f, driver = {}, back = null, young = false, hand = 0}) => {
+	const D = young ? YoungFaisal : Faisal;
+	return (
+		<g>
+			<rect x={-220} y={-240} width={400} height={100} fill="#0b0d14" />
+			{driver ? <D headOnly x={80} y={-40} s={0.55} frame={f} turn={0.6} look={[1, 0]} {...driver} /> : null}
+			{back ? <Mariam headOnly x={-115} y={-40} s={0.55} frame={f} turn={0.2} look={[0.3, 0]} {...back} /> : null}
+			{hand > 0 ? (
+				<g opacity={hand} transform="translate(-150 -178)">
+					<path d="M-14,14 L-14,-4 L-16,-22 M-6,10 L-6,-14 L-6,-30 M2,10 L2,-14 L3,-32 M10,10 L10,-10 L12,-26 M14,16 L20,4 L26,-6" stroke="#141414" strokeWidth={9} strokeLinecap="round" fill="none" />
+					<path d="M-14,14 L-14,-4 L-16,-22 M-6,10 L-6,-14 L-6,-30 M2,10 L2,-14 L3,-32 M10,10 L10,-10 L12,-26 M14,16 L20,4 L26,-6" stroke="#e3cdb8" strokeWidth={5} strokeLinecap="round" fill="none" />
+					<ellipse cx={-1} cy={18} rx={17} ry={14} fill="#e3cdb8" stroke="#141414" strokeWidth={3} />
+				</g>
+			) : null}
+		</g>
+	);
+};
+
+/** headlight light on the ground ahead of a car facing right at (x, y): a long pale wedge and a pool */
+export const HeadlightPool: React.FC<{x: number; y: number; s?: number; k?: number}> = ({x, y, s = 1, k = 1}) => (
+	<g opacity={k} transform={`translate(${x} ${y}) scale(${s})`}>
+		<path d="M290,-100 L1250,-40 L1250,40 L290,-60 Z" fill="#fff4c8" opacity={0.12} />
+		<ellipse cx={760} cy={10} rx={520} ry={40} fill="#fff4c8" opacity={0.14} />
+	</g>
+);

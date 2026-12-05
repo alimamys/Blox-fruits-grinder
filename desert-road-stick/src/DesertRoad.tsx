@@ -17,7 +17,7 @@ loadAllFonts();
 /** Scene entrance: a short camera punch-in and a faint flash, so every new chapter hits. */
 const SceneIn: React.FC<{id: string; children: React.ReactNode}> = ({id, children}) => {
 	const f = useCurrentFrame();
-	if (id === 'majlis' || id === 'end') return <>{children}</>;
+	if (id === 'open' || id === 'end') return <>{children}</>;
 	const t = Math.min(1, f / 10);
 	const k = 1 + 0.06 * (1 - t) * (1 - t);
 	return (

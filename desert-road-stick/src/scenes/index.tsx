@@ -1,25 +1,31 @@
 // Scene id (src/data/timeline.ts) -> component.
 import React from 'react';
 import {AbsoluteFill} from 'remotion';
-import {Call} from './Call';
-import {Dawn} from './Dawn';
 import {Drive} from './Drive';
 import {Ending} from './Ending';
-import {Feet} from './Feet';
-import {Hall} from './Hall';
-import {Majlis} from './Majlis';
-import {Outside} from './Outside';
+import {Girl} from './Girl';
+import {Grave} from './Grave';
+import {House} from './House';
+import {Memory} from './Memory';
+import {Morning} from './Morning';
+import {Open} from './Open';
+import {Road} from './Road';
+import {Station} from './Station';
+import {Truth} from './Truth';
 
 const Black: React.FC = () => <AbsoluteFill style={{background: '#000'}} />;
 
 export const SCENE_COMPONENTS: Record<string, React.FC> = {
-	majlis: Majlis,
-	call: Call,
+	open: Open,
+	road: Road,
+	girl: Girl,
 	drive: Drive,
-	hall: Hall,
-	feet: Feet,
-	dawn: Dawn,
-	outside: Outside,
+	station: Station,
+	house: House,
+	morning: Morning,
+	grave: Grave,
+	memory: Memory,
+	truth: Truth,
 	ending: Ending,
 	end: Black,
 };

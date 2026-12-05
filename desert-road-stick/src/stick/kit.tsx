@@ -64,7 +64,7 @@ export const useStick = () => {
 };
 
 // ---------------------------------------------------------------- sets (measured on the repainted plates)
-export type SetId = 'majlis_night' | 'noura_house' | 'wedding_happy' | 'street_night' | 'desert_road_night' | 'mansion_night' | 'hall_gold' | 'ruin_dawn' | 'black' | 'paper';
+export type SetId = 'bend_night' | 'car_inside_night' | 'station_night' | 'house_night' | 'house_day' | 'majlis_old' | 'cemetery_day' | 'desert_road_night' | 'black' | 'paper';
 
 /** sets that have an "unfinished drawing" version for the wash (none in this film) */
 const WHITE_SETS = new Set<SetId>([]);
@@ -78,22 +78,21 @@ export type BedGeo = {x0: number; x1: number; pillow: [number, number]; pillowY:
 
 /** measured on the painted plates (1920x1080) */
 export const GEO = {
-	// Yadda's majlis: the long low sofa along the back wall, the coffee table in front, the old phone on the right
-	majlis: {sofaFront: 905, seatY: 745, table: [560, 890, 1240, 1080] as const, dallah: [1020, 800] as Pt, phone: [1660, 600] as Pt, phoneTable: [1500, 660, 1860, 900] as const, incense: [52, 700] as Pt, window: [560, 0, 1250, 430] as const},
-	// Noura's living room: sofa left, the phone on its table right
-	house: {floor: 1010, sofaFront: 990, phone: [1300, 712] as Pt, phoneTable: [1170, 760, 1470, 1010] as const},
-	// the happy wedding: stage and bride's chair at the back, floor in front
-	happy: {floor: 1050, stageTop: 630, chair: [880, 470] as Pt},
-	// outside Noura's house: the wall, the gate, the road
-	street: {road: 1055, gate: [100, 550, 410, 1010] as const, lamp: [1430, 300] as Pt},
-	// the desert road at night
+	// the desert road at night (the car crossing, side view)
 	road: {road: 1010},
-	// the house blazing with light, alone in the sand
-	mansion: {ground: 1010, door: [780, 600, 980, 930] as const, house: [350, 200, 1400, 930] as const},
-	// the gold hall: the bride's chair on the stage, the marble floor, food tables both sides
-	hall: {floor: 1060, chair: [925, 640] as Pt, chairSeat: 715, stageFront: 870, tableL: [0, 770, 490, 1000] as const, tableR: [1350, 770, 1920, 1000] as const, wallY: 600},
-	// the same house at dawn, a burned ruin
-	ruin: {ground: 1060, door: [800, 680, 960, 1030] as const, house: [300, 130, 1460, 1030] as const},
+	// the bend by the broken pylon: the road band, the pylon's foot, where she stands (the far edge, by the pylon), the near verge
+	bend: {roadTop: 815, roadBottom: 905, road: 885, pylon: [1450, 800] as Pt, girl: [1290, 812] as Pt, verge: 965},
+	// inside the car, side cutaway, facing right: the back seat (Mariam), the driver's seat (Faisal), the wheel, the mirror,
+	// the windscreen, the side windows
+	car: {back: [430, 915] as Pt, front: [1290, 915] as Pt, wheel: [1600, 590] as Pt, mirror: [1680, 195, 1822, 278] as const, windscreen: [1520, 150, 1920, 500] as const, backWindow: [60, 220, 630, 500] as const, frontWindow: [690, 220, 1360, 500] as const},
+	// the petrol station: the forecourt, the two pumps, the shop window, where the car stops, where the attendant stands
+	station: {ground: 760, pumps: [670, 1025] as const, shopWindow: [1545, 515, 1815, 640] as const, car: [860, 830] as Pt, attendant: [1230, 835] as Pt},
+	// the small old house (night and day plates match): the ground, the door, the two windows
+	house: {ground: 800, door: [900, 565, 1025, 800] as const, winL: [640, 490, 770, 628] as const, winR: [1153, 490, 1285, 628] as const},
+	// her mother's majlis: the seat cushions' top, the floor, the empty picture frame's inside, the tray, the dallah
+	majlis: {seat: 690, floor: 830, frame: [840, 230, 1075, 420] as const, tray: [700, 840, 1200, 950] as const, dallah: [905, 790] as Pt, mother: [520, 832] as Pt, faisal: [1390, 832] as Pt},
+	// the cemetery: the front grave's headstone and mound, the ground in front
+	cemetery: {stone: [915, 790, 1002, 935] as const, mound: [690, 920, 1230, 995] as const, ground: 1010},
 };
 
 // ---------------------------------------------------------------- camera
@@ -258,6 +257,9 @@ const QAReport: React.FC<{scene: string}> = ({scene}) => {
 
 /** One shot: the plate (an <Img>, so the render waits for it to load) and the drawing on top, under one camera.
  *  wash 0..1: the colours drain (0..0.5), then the plate becomes its pencil-outline "unfinished drawing" (0.4..1). */
+/** the CSS/SVG filter the Stage puts on a plate under this light (so a cut-out of the plate drawn over the characters matches) */
+export const plateFilter = (lt: Light) => (MATS[lt][0] ? `url(#pl_${lt})` : undefined);
+
 export const Stage: React.FC<{set: SetId; z: number; f: Pt; t: number; light?: Light; shake?: number; wash?: number; children?: React.ReactNode; over?: React.ReactNode; qaScene?: string}> = ({set, z, f, t, light, shake = 0, wash = 0, children, over, qaScene = ''}) => {
 	const lt: Light = light ?? (set.endsWith('_night') ? 'night' : 'day');
 	const pf = MATS[lt][0];

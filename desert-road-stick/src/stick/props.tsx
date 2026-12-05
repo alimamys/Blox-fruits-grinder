@@ -1,5 +1,5 @@
-// "The Jinn Wedding" props in the stick look: glow pools, the lights going out, the black car, incense smoke, the
-// old phone ringing, footprints and hoofprints in the sand, horned shadows on the walls, incense haze.
+// "The Girl on the Desert Road" props in the stick look: glow pools, darkness, the car (side view, headlights, an opening
+// back door, brake lights), the folded jacket, the crack across the windscreen, incense smoke.
 import React from 'react';
 import {boilOf, wobCircle, wobEllipse, wobLine, wobPoly, type Pt} from '../utils/rough';
 import {INK} from './kit';
@@ -29,7 +29,7 @@ export const Dark: React.FC<{k: number; f?: number; stutter?: boolean}> = ({k, f
 
 /** the long black car (side view, facing right); `dist` turns the wheels; `inside` is drawn in the windows;
  *  `lights` adds headlights shining ahead */
-export const Car: React.FC<{x: number; y: number; s?: number; frame: number; dist?: number; inside?: React.ReactNode; lights?: boolean; id?: string}> = ({x, y, s = 1, frame, dist = 0, inside, lights = false, id = 'car'}) => {
+export const Car: React.FC<{x: number; y: number; s?: number; frame: number; dist?: number; inside?: React.ReactNode; lights?: boolean; id?: string; color?: string; door?: number; brake?: boolean}> = ({x, y, s = 1, frame, dist = 0, inside, lights = false, id = 'car', color = '#17181c', door = 0, brake = false}) => {
 	const sd = 860 + boilOf(frame, 4) * 7;
 	const rot = (dist / 40) * (180 / Math.PI);
 	const wheel = (wx: number, k: number) => (
@@ -51,7 +51,7 @@ export const Car: React.FC<{x: number; y: number; s?: number; frame: number; dis
 				</g>
 			) : null}
 			<ellipse cx={0} cy={-2} rx={320} ry={13} fill="#000" opacity={0.35} />
-			<path d={wobPoly([[-320, -60], [-310, -150], [-170, -244], [180, -244], [270, -150], [310, -70], [300, -50], [-310, -50]], sd + 10, 1)} fill="#17181c" stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+			<path d={wobPoly([[-320, -60], [-310, -150], [-170, -244], [180, -244], [270, -150], [310, -70], [300, -50], [-310, -50]], sd + 10, 1)} fill={color} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
 			<path d={wobLine(-300, -112, 300, -112, sd + 14, 0.6)} stroke="#3a3c44" strokeWidth={4} />
 			<defs>
 				<clipPath id={`cw_${id}`}>
@@ -63,7 +63,15 @@ export const Car: React.FC<{x: number; y: number; s?: number; frame: number; dis
 			<path d={wobPoly(win, sd + 11, 0.5)} fill="#dfe8f0" opacity={0.1} />
 			<path d={wobLine(-30, -224, -30, -150, sd + 12, 0.5)} stroke={INK} strokeWidth={6} />
 			<path d={wobCircle(296, -104, 12, sd + 13, 0.5, 8)} fill={lights ? '#fff6c8' : '#9a9070'} stroke={INK} strokeWidth={3} />
-			<path d={wobCircle(-306, -104, 9, sd + 15, 0.5, 8)} fill="#a8241c" stroke={INK} strokeWidth={3} />
+			<path d={wobCircle(-306, -104, 9, sd + 15, 0.5, 8)} fill={brake ? '#ff3a2a' : '#a8241c'} stroke={INK} strokeWidth={3} />
+				{brake ? <circle cx={-306} cy={-104} r={40} fill="#ff3a2a" opacity={0.25} /> : null}
+				{door > 0 ? (
+					// the back door swung open toward us: a dark gap in the body and the door panel turned out
+					<g>
+						<path d={wobPoly([[-200, -150], [-30, -150], [-30, -56], [-200, -56]], sd + 16, 0.5)} fill="#07080c" stroke={INK} strokeWidth={4} />
+						<path d={wobPoly([[-200, -150], [-200 - 120 * door, -160], [-200 - 120 * door, -50], [-200, -56]], sd + 17, 0.5)} fill={color} stroke={INK} strokeWidth={5} />
+					</g>
+				) : null}
 			{wheel(-190, 1)}
 			{wheel(190, 2)}
 		</g>
@@ -161,5 +169,38 @@ export const BloodDots: React.FC<{pts: Pt[]}> = ({pts}) => (
 		))}
 	</g>
 );
+
+/** his jacket, folded neatly (grey wool: the folded body, the collar on top, a row of buttons), lying on a seat or a grave */
+export const FoldedJacket: React.FC<{x: number; y: number; s?: number; color?: string}> = ({x, y, s = 1, color = '#5b6172'}) => (
+	<g transform={`translate(${x} ${y}) scale(${s})`}>
+		<ellipse cx={0} cy={2} rx={70} ry={9} fill="#000" opacity={0.25} />
+		<path d={wobPoly([[-64, 0], [64, 0], [60, -30], [-60, -30]], 9301, 0.5)} fill={color} stroke={INK} strokeWidth={4} strokeLinejoin="round" />
+		<path d="M-60,-14 H60" stroke="#474c5a" strokeWidth={3} />
+		<path d={wobPoly([[-36, -30], [36, -30], [26, -46], [-26, -46]], 9302, 0.5)} fill="#6c7284" stroke={INK} strokeWidth={4} strokeLinejoin="round" />
+		<path d="M-26,-46 L0,-30 L26,-46" fill="#3a3f4a" stroke={INK} strokeWidth={3} strokeLinejoin="round" />
+		{[-24, -10, 4].map((bx, i) => (
+			<circle key={i} cx={bx + 30} cy={-20 + i * 0} r={3.2} fill="#2a2a2a" />
+		))}
+	</g>
+);
+
+/** a crack across a windscreen: a star at the impact and jagged lines running out from it (k 0..1 how far it has run) */
+export const Crack: React.FC<{x: number; y: number; s?: number; k?: number}> = ({x, y, s = 1, k = 1}) => {
+	const arms: Array<[number, number]> = [[-160, -60], [-120, 70], [40, -110], [150, -20], [110, 90], [-30, 120]];
+	return (
+		<g transform={`translate(${x} ${y}) scale(${s})`} stroke="#e6eef6" strokeLinecap="round" fill="none" opacity={0.9}>
+			{arms.map(([ax, ay], i) => {
+				const pts: string[] = ['M0,0'];
+				for (let j = 1; j <= 4; j++) {
+					const u = Math.min(1, k) * (j / 4);
+					const jig = (j % 2 ? 1 : -1) * 12;
+					pts.push(`L${(ax * u + jig * (ay / 150)).toFixed(1)},${(ay * u - jig * (ax / 150)).toFixed(1)}`);
+				}
+				return <path key={i} d={pts.join(' ')} strokeWidth={3.5 - i * 0.3} />;
+			})}
+			<circle cx={0} cy={0} r={10} fill="#e6eef6" opacity={0.7} stroke="none" />
+		</g>
+	);
+};
 
 export {wobLine};

@@ -8,11 +8,9 @@ import {FPS, type Timeline} from '../../data/timeline';
 import {FONT} from '../../utils/fonts';
 
 const SPEAKER: Record<string, {name: string; color: string}> = {
-	girl: {name: 'ME, AGE 7', color: '#ffb27a'},
-	noura: {name: 'NOURA', color: '#ffd35c'},
-	mother: {name: 'MOTHER OF THE BRIDE', color: '#e7a6c8'},
-	drummer: {name: 'THE YOUNGEST DRUMMER', color: '#9fd3ff'},
-	man: {name: 'A MAN', color: '#c8d0a0'},
+	mariam: {name: 'MARIAM', color: '#dfe7ef'},
+	mother: {name: 'HER MOTHER', color: '#e7a6c8'},
+	attendant: {name: 'THE ATTENDANT', color: '#9fd3ff'},
 };
 
 /** Lines whose words are already shown big on screen. */
