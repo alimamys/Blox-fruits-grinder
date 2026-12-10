@@ -28,11 +28,11 @@ SHORTS = [
     # opens on the girl in white by the road at midnight, lit by his headlights: "Please, uncle. My mother is waiting
     # for me." - she gets in - then the petrol station: "a hot tea for the girl in the back", the attendant looks in,
     # "Sir... which girl?", the empty seat in the mirror, she is sitting right there: "Please, uncle. She's waiting."
-    ('road_1_which_girl', [(65.3, 72.75), (121.85, 159.45)], 'He gave a girl a ride at midnight.', '"Sir... which girl?"', 100),
+    ('road_1_which_girl', [(65.5, 72.75), (121.85, 159.45)], 'He gave a girl a ride at midnight.', '"Sir... which girl?"', 100),
     # opens on her at the door of the lonely house: "Thank you for stopping." - she runs inside in his jacket - the next
     # morning he knocks, an old woman opens the door, the photograph on the wall, "My daughter died twenty years ago.
     # Last night was twenty years exactly." ... "The driver never stopped." ... "I leave the light on."
-    ('road_2_jacket', [(169.7, 180.95), (194.3, 237.3)], 'He went back for his jacket.', 'She died 20 years ago.', 100),
+    ('road_2_jacket', [(169.96, 180.95), (194.3, 237.3)], 'He went back for his jacket.', 'She died 20 years ago.', 100),
 ]
 
 
@@ -101,7 +101,7 @@ def main() -> None:
             f"drawtext=fontfile={SEMI}:textfile={cta}:fontsize={fit(CTA, 44, 1000, SEMI)}:fontcolor=white:borderw=4:bordercolor=black@0.8:x=(w-text_w)/2:y=1480:"
             f"alpha='min(1,max(0,(t-{dur - 3.0:.2f})/0.4))':enable='gte(t,{dur - 3.0:.2f})',"
             f"drawtext=fontfile={SEMI}:text='{CHANNEL}':fontsize=36:fontcolor=white@0.75:x=(w-text_w)/2:y=1580[out];"
-            f'[ca]loudnorm=I=-14:TP=-1.5:LRA=11,afade=t=in:d=0.12,afade=t=out:st={dur - 0.5:.2f}:d=0.5[aout]'
+            f'[ca]loudnorm=I=-14:TP=-1.5:LRA=11,afade=t=in:d=0.01,afade=t=out:st={dur - 0.5:.2f}:d=0.5[aout]'
         )
         out = OUT / f'short_{name}.mp4'
         subprocess.run(['ffmpeg', '-v', 'error', '-y', *args, '-filter_complex', fc, '-map', '[out]', '-map', '[aout]',
