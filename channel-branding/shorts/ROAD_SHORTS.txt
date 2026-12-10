@@ -1,0 +1,43 @@
+THE GIRL ON THE DESERT ROAD - 2 SHORTS FOR DADDY TALES (vertical 1080x1920, under 60 s, "DADDY TALES" at the bottom)
+=====================================================================================================================
+
+ORDER (at most one Short a day; never two Shorts on the same day)
+1. short_road_1_which_girl.mp4 - the day the long video goes up, or the day after
+2. short_road_2_jacket.mp4     - two days later (it gives away the first twist, so it goes second)
+Time of day: as in UPLOAD_PLAN.txt (start of your viewers' darkest block, or 6 PM New York time with Schedule).
+
+Neither Short gives away the last two twists (who the driver was, and who he is talking to) - those stay in the film.
+
+FOR EACH SHORT
+- Upload as a Short on Daddy Tales. "Related video": The Girl on the Desert Road (the long film) - a tappable link to
+  it on the Short.
+- Audience: "No, it's not made for kids".
+- "Full story: The Girl on the Desert Road" shows over the last 3 seconds.
+
+1  short_road_1_which_girl.mp4  (45 s)
+   Opens on: the girl in white by the road at midnight, lit by his headlights - "Please, uncle. My mother is waiting
+   for me." - she gets into the back.
+   Then: the petrol station - "And a hot tea for the girl in the back" - the attendant looks in through the back window
+   - "Sir... which girl?" - the back seat empty in the mirror, the jacket folded - he turns: she is sitting right there.
+   "Please, uncle. She's waiting."
+   Title:        He Gave a Girl a Ride at Midnight. The Attendant Couldn't See Her.
+   Description:  The old desert road, January, a little after midnight. A barefoot girl in a white dress asked for a
+                 ride home. Full story: the related video below. #horror #scarystories #shorts
+   Hook on screen: "He gave a girl a ride at midnight. / "Sir... which girl?""
+
+2  short_road_2_jacket.mp4  (54 s)
+   Opens on: the girl at the door of a lonely house at night - "Thank you for stopping." - she runs inside, still
+   wearing his jacket.
+   Then: the next morning he knocks - an old woman in a black abaya - "Your daughter Mariam borrowed my jacket last
+   night." - the photograph on the wall - "My daughter died twenty years ago. Last night was twenty years exactly." -
+   "The driver never stopped. They never found him." - "Every year, on that night, I leave the light on."
+   Title:        He Went Back for His Jacket. She Died 20 Years Ago.
+   Description:  He dropped her off at a small old house with one light on. In the morning, her mother opened the door.
+                 Full story: the related video below. #ghoststory #horror #shorts
+   Hook on screen: "He went back for his jacket. / She died 20 years ago."
+
+TIKTOK / REELS: the same two files work as they are (vertical, under 60 s, subtitles burned in).
+Remade with: python3 make_road_shorts.py (from desert-road-stick/out/road_1080p_upload.mp4).
+
+CHECK AFTER 48 HOURS: "Viewed vs swiped away" above 70 % is good. If most people swipe in the first second,
+tell me which one and I'll re-cut it to open on a stronger frame.
