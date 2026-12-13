@@ -1,0 +1,124 @@
+{
+ "total": 443.5833333333333,
+ "scenes": [
+  {
+   "id": "open",
+   "name": "The letter",
+   "start": 0,
+   "duration": 28.375,
+   "narrationText": "My grandfather wrote this letter twenty years ago, the winter after my last summer in his village. He wrote it to my father. My father locked it in a drawer, and he never let me read it. Dad died last month. Tonight, I opened the drawer. Before I read it to you, you should know what happened that summer.",
+   "dialogueIds": []
+  },
+  {
+   "id": "village",
+   "name": "The village",
+   "start": 28.375,
+   "duration": 24.125,
+   "narrationText": "I was twelve. Every summer, my parents sent me to my grandparents' village in the mountains. Rice fields, one bus a day, and on every road into the village, a little stone statue in a red bib. Grandma said they kept the village safe. I never asked from what.",
+   "dialogueIds": []
+  },
+  {
+   "id": "river",
+   "name": "The river",
+   "start": 52.5,
+   "duration": 25.75,
+   "narrationText": "Grandpa and I went fishing every morning. That Tuesday, I caught a carp with a split tail. The biggest fish of my life. On the far bank, above the reeds, there was a white hat. I thought it was a scarecrow.",
+   "dialogueIds": [
+    "grandpa_001_split"
+   ]
+  },
+  {
+   "id": "hedge",
+   "name": "The hedge",
+   "start": 78.25,
+   "duration": 45,
+   "narrationText": "That afternoon I was alone in the yard, and I heard it. A deep voice, like a man trying to say a word he'd forgotten. It came from the other side of the hedge, and the hedge was taller than Grandpa. Above it, a wide white hat was moving. Slowly. As if someone very, very tall was walking along the hedge, looking for the gap. I found the gap first. I wanted to see her face. It felt like a minute.",
+   "dialogueIds": [
+    "her_001_po",
+    "grandma_001_where"
+   ]
+  },
+  {
+   "id": "dinner",
+   "name": "Dinner",
+   "start": 123.25,
+   "duration": 56.042,
+   "narrationText": "I had to duck to get through the kitchen door. I must have grown that summer. The dog wouldn't come out from under the porch. At dinner, I told them about the lady in the hat. Grandpa put his chopsticks down. Grandma dropped her bowl. I don't know why I lied.",
+   "dialogueIds": [
+    "grandpa_002_how",
+    "boy_001_taller",
+    "grandpa_003_see",
+    "boy_002_no",
+    "grandpa_004_woman",
+    "grandpa_005_statues",
+    "grandpa_006_tonight"
+   ]
+  },
+  {
+   "id": "room",
+   "name": "The room",
+   "start": 179.292,
+   "duration": 97.958,
+   "narrationText": "Grandma put a bowl of salt in each corner of the room. Grandpa pasted a paper charm on the door, and put a little wooden Buddha in my hands. I sat in the middle of the room with the Buddha in my lap, and I watched the salt. At one o'clock, the salt started to turn black. All four bowls. At the same time. I knew what it meant. She was very close. At two o'clock, someone knocked. It sounded exactly like him. That's how I knew it wasn't. I didn't answer. You don't talk to her. That's the rule. Then the footsteps went away. A little later, I heard Grandpa crying in the kitchen. Or something that sounded like him.",
+   "dialogueIds": [
+    "grandpa_007_bar",
+    "grandpa_008_voices",
+    "grandpa_009_open",
+    "grandpa_010_river",
+    "grandpa_011_please"
+   ]
+  },
+  {
+   "id": "convoy",
+   "name": "Seven o'clock",
+   "start": 277.25,
+   "duration": 50.958,
+   "narrationText": "At seven, Grandma opened the door. She didn't look at me. She put a blanket over my head. The neighbours had come in their cars. They put me in the back of Grandpa's van, with an uncle on each side, and we drove out in a line, cars in front, cars behind, everyone praying. As we passed the stone statue at the edge of the village, I heard it. Right outside my window. The uncles prayed louder. Nobody looked. Behind us, somebody shouted that the statue had cracked in half. I kept my eyes shut all the way to the station.",
+   "dialogueIds": [
+    "grandma_002_look",
+    "her_002_po"
+   ]
+  },
+  {
+   "id": "after",
+   "name": "After",
+   "start": 328.208,
+   "duration": 21.875,
+   "narrationText": "My father met me at the station. Grandpa didn't hug me goodbye. He didn't look at me at all. I never went back. That winter, Grandpa died, and left this letter. After Dad read it, he never once let me hold my baby sister.",
+   "dialogueIds": []
+  },
+  {
+   "id": "letter",
+   "name": "The letter",
+   "start": 350.083,
+   "duration": 60.333,
+   "narrationText": "Tonight, I read it.",
+   "dialogueIds": [
+    "grandpa_012_son",
+    "grandpa_013_black",
+    "grandpa_014_carp",
+    "grandpa_015_blanket",
+    "grandpa_016_hedge",
+    "grandpa_017_baby"
+   ]
+  },
+  {
+   "id": "rule",
+   "name": "The rule",
+   "start": 410.417,
+   "duration": 30.667,
+   "narrationText": "My grandfather was wrong about one thing. I knew about the carp. A split tail. I watched him catch it, from the reeds. I just didn't want to talk. A good boy doesn't answer the door. That's the rule.",
+   "dialogueIds": [
+    "boy_003_po"
+   ]
+  },
+  {
+   "id": "end",
+   "name": "Black",
+   "start": 441.083,
+   "duration": 2.5,
+   "narrationText": "",
+   "dialogueIds": []
+  }
+ ]
+}

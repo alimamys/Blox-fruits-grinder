@@ -1,0 +1,515 @@
+{
+ "generatedAt": "2026-12-13T17:10:26.203Z",
+ "files": {
+  "boy/boy_001_taller.wav": {
+   "duration": 3.962,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "boy/boy_002_no.wav": {
+   "duration": 1.521,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "boy/boy_003_po.wav": {
+   "duration": 2.924,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "grandma/grandma_001_where.wav": {
+   "duration": 3.591,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "grandma/grandma_002_look.wav": {
+   "duration": 4.531,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "grandpa/grandpa_001_split.wav": {
+   "duration": 4.566,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "grandpa/grandpa_002_how.wav": {
+   "duration": 1.776,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "grandpa/grandpa_003_see.wav": {
+   "duration": 3.034,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "grandpa/grandpa_004_woman.wav": {
+   "duration": 10.911,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "grandpa/grandpa_005_statues.wav": {
+   "duration": 5.781,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "grandpa/grandpa_006_tonight.wav": {
+   "duration": 5.681,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "grandpa/grandpa_007_bar.wav": {
+   "duration": 8.699,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "grandpa/grandpa_008_voices.wav": {
+   "duration": 4.891,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "grandpa/grandpa_009_open.wav": {
+   "duration": 8.54,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "grandpa/grandpa_010_river.wav": {
+   "duration": 10.334,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "grandpa/grandpa_011_please.wav": {
+   "duration": 2.235,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "grandpa/grandpa_012_son.wav": {
+   "duration": 3.426,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "grandpa/grandpa_013_black.wav": {
+   "duration": 13.097,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "grandpa/grandpa_014_carp.wav": {
+   "duration": 9.918,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "grandpa/grandpa_015_blanket.wav": {
+   "duration": 11.939,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "grandpa/grandpa_016_hedge.wav": {
+   "duration": 11.525,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "grandpa/grandpa_017_baby.wav": {
+   "duration": 2.649,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "her/her_001_po.wav": {
+   "duration": 3.275,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "her/her_002_po.wav": {
+   "duration": 2.874,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "kenta/kenta_001_letter.wav": {
+   "duration": 6.284,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "kenta/kenta_002_father.wav": {
+   "duration": 5.866,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "kenta/kenta_003_drawer.wav": {
+   "duration": 5.02,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "kenta/kenta_004_before.wav": {
+   "duration": 4.213,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "kenta/kenta_005_twelve.wav": {
+   "duration": 6.702,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "kenta/kenta_006_statues.wav": {
+   "duration": 8.049,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "kenta/kenta_007_safe.wav": {
+   "duration": 4.566,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "kenta/kenta_008_fishing.wav": {
+   "duration": 8.56,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "kenta/kenta_009_hat.wav": {
+   "duration": 6.744,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "kenta/kenta_010_alone.wav": {
+   "duration": 4.195,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "kenta/kenta_011_deep.wav": {
+   "duration": 4.768,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "kenta/kenta_012_hedge.wav": {
+   "duration": 4.288,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "kenta/kenta_013_hat.wav": {
+   "duration": 10.874,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "kenta/kenta_014_gap.wav": {
+   "duration": 3.893,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "kenta/kenta_015_minute.wav": {
+   "duration": 1.923,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "kenta/kenta_016_duck.wav": {
+   "duration": 4.613,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "kenta/kenta_017_dog.wav": {
+   "duration": 2.662,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "kenta/kenta_018_told.wav": {
+   "duration": 5.866,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "kenta/kenta_019_bowl.wav": {
+   "duration": 1.78,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "kenta/kenta_020_lied.wav": {
+   "duration": 1.937,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "kenta/kenta_021_salt.wav": {
+   "duration": 9.303,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "kenta/kenta_022_watched.wav": {
+   "duration": 5.541,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "kenta/kenta_023_one.wav": {
+   "duration": 7.49,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "kenta/kenta_024_close.wav": {
+   "duration": 3.788,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "kenta/kenta_025_two.wav": {
+   "duration": 3.224,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "kenta/kenta_026_exactly.wav": {
+   "duration": 4.669,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "kenta/kenta_027_rule.wav": {
+   "duration": 5.184,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "kenta/kenta_028_crying.wav": {
+   "duration": 9.264,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "kenta/kenta_029_seven.wav": {
+   "duration": 6.888,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "kenta/kenta_030_cars.wav": {
+   "duration": 6.795,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "kenta/kenta_031_line.wav": {
+   "duration": 5.727,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "kenta/kenta_032_statue.wav": {
+   "duration": 5.112,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "kenta/kenta_033_window.wav": {
+   "duration": 5.655,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "kenta/kenta_034_cracked.wav": {
+   "duration": 7.631,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "kenta/kenta_035_station.wav": {
+   "duration": 8.096,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "kenta/kenta_036_never.wav": {
+   "duration": 6.052,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "kenta/kenta_037_sister.wav": {
+   "duration": 4.713,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "kenta/kenta_038_tonight.wav": {
+   "duration": 1.983,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "kenta/kenta_039_wrong.wav": {
+   "duration": 9.981,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "kenta/kenta_040_rule.wav": {
+   "duration": 7.146,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sfx/bass_hit.wav": {
+   "duration": 2,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/boom_hit.wav": {
+   "duration": 3,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/car_brake.wav": {
+   "duration": 2.8,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/car_door.wav": {
+   "duration": 1.4,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/car_impact.wav": {
+   "duration": 3.2,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/car_interior.wav": {
+   "duration": 30.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/coffee_pour.wav": {
+   "duration": 2,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/desert_wind.wav": {
+   "duration": 20.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/door_close.wav": {
+   "duration": 1,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/door_knock.wav": {
+   "duration": 2.6,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/door_open.wav": {
+   "duration": 1.3,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/heartbeat_loop.wav": {
+   "duration": 41.643,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/hill_wind.wav": {
+   "duration": 40.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/low_horror_drone.wav": {
+   "duration": 60.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/mug_set.wav": {
+   "duration": 0.9,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/petrol_pump.wav": {
+   "duration": 4.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/riser_short.wav": {
+   "duration": 2,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/room_tone.wav": {
+   "duration": 40.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/station_hum.wav": {
+   "duration": 16.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/stinger.wav": {
+   "duration": 2.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/sub_drop.wav": {
+   "duration": 2,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/tension_pulse.wav": {
+   "duration": 60.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/whoosh_1.wav": {
+   "duration": 0.7,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/whoosh_2.wav": {
+   "duration": 0.95,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "uncle/uncle_001_namu.wav": {
+   "duration": 4.478,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  }
+ }
+}
