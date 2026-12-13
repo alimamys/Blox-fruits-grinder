@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// npm run render                 -> out/road.mp4   (render + loudness master)
+// npm run render                 -> out/eight.mp4  (render + loudness master)
 // npm run render -- --full       -> out/eight_full.mp4 (every line at its written pacing)
 // npm run audio-preview          -> out/eight_audio_preview.wav (audio only, mastered)
 // npm run render -- --segments=1 -> one single Remotion pass (needs ~15 GB of temp space)

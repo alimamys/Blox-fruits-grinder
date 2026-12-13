@@ -24,7 +24,7 @@ const {TIMELINE, TIMELINE_FULL, SCENES, FPS} = require(path.join(out, 'timeline.
 const {VOICE_LINES} = require(path.join(out, 'voiceLines.cjs'));
 
 const fmt = (s) => `${Math.floor(s / 60)}:${(s % 60).toFixed(1).padStart(4, '0')}`;
-console.log('\nTHE RAKE - timeline report\n');
+console.log('\nEIGHT FEET TALL - timeline report\n');
 console.log('  #  scene              start    length  lines  missing');
 let warnings = 0;
 for (const s of TIMELINE.scenes) {
@@ -70,12 +70,12 @@ if (unlisted.length) {
 	warnings++;
 	console.log(`\n! SFX files not in the audio manifest (silent until \`npm run retime\`): ${unlisted.join(', ')}`);
 }
-const nar = TIMELINE.lines.filter((l) => !l.overlay && l.line.character === 'narrator');
+const nar = TIMELINE.lines.filter((l) => !l.overlay && l.line.character === 'kenta');
 const chapters = TIMELINE.scenes.filter((s) => s.id !== 'end').map((s) => `${fmt(Math.max(0, s.start)).replace(/\.\d$/, '').padStart(5, '0')} ${s.name}`);
 console.log('\nChapters (YouTube):\n' + chapters.map((c) => '  ' + c.replace(/^0(\d:)/, '$1')).join('\n'));
 const words = nar.reduce((a, l) => a + (l.line.spokenText ?? l.line.text).split(/\s+/).length, 0);
 const secs = nar.reduce((a, l) => a + (l.end - l.start), 0);
-console.log(`\nNarrator: ${nar.length} lines, ${words} words, ${(secs / 60).toFixed(1)} min of voice -> ${((words / secs) * 60).toFixed(0)} wpm while speaking.`);
+console.log(`\nNarrator (Kenta): ${nar.length} lines, ${words} words, ${(secs / 60).toFixed(1)} min of voice -> ${((words / secs) * 60).toFixed(0)} wpm while speaking.`);
 const last = TIMELINE.scenes[TIMELINE.scenes.length - 1];
 console.log(`Final scene "${last.id}" (${last.duration.toFixed(1)}s) ends the video.`);
 console.log(`Scenes defined: ${SCENES.length}. Warnings: ${warnings}.\n`);

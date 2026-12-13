@@ -1,0 +1,77 @@
+EIGHT FEET TALL (stick-figure style, same code-drawn look as The Girl on the Desert Road, The Rake, Goatman, 3:06)
+=================================================================================================================
+
+FILE
+out/eight_1080p_send.mp4     (1920x1080, 24 fps, 7:23 - the copy sent to you; upload this one)
+out/eight_1080p_upload.mp4   (same film at a higher bitrate, kept on the build machine)
+
+TITLE (same pattern as your older videos)
+Eight Feet Tall | Animated Horror Story
+
+ALTERNATIVE TITLES (for Test & Compare)
+- Something Was Walking Behind My Grandpa's Hedge | Animated Horror Story
+- Don't Open the Door Until Seven | Animated Horror Story
+
+DESCRIPTION
+------------------------------------------------------------
+"My grandfather wrote this letter twenty years ago. My father locked it in a drawer, and he never let me read it."
+Every summer, Kenta was sent to his grandparents' village in the mountains: rice fields, one bus a day, and a little
+stone statue on every road in. The summer he was twelve, he heard a voice from the other side of the hedge - "po...
+po... po..." - and above the hedge, a wide white hat was moving. Slowly. As if someone very, very tall was walking
+along behind it. That night his grandparents shut him in a room with four bowls of salt, and told him not to open the
+door until seven. Not even if it sounded like Grandpa.
+
+0:00 The letter
+0:28 The village
+0:52 The river
+1:18 The hedge
+2:03 Dinner
+2:59 The room
+4:37 Seven o'clock
+5:28 After
+5:50 Grandpa's letter
+6:50 The rule
+
+Watch it twice. Everything was there from the first minute.
+
+About the story: Hachishakusama ("eight-feet-tall") is a Japanese internet legend, first posted anonymously on a
+Japanese forum in 2008. "Eight Feet Tall" is our own original story built on it: the characters, the places, the
+events and the ending are invented. It is not a claim about any real person or event.
+
+Credits - animation: original. Voices: Fish Audio. Backgrounds painted with an image model from our own layouts;
+characters drawn and animated in code. Sound effects built from Creative Commons recordings.
+Sound effects used under Creative Commons Attribution (CC BY):
+• "Cup on Table" by dersuperanton - https://freesound.org/s/435557/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: bowl_drop
+• "20070408.vineyard.night.wav" by dobroide - https://freesound.org/s/33794/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: summer_night
+• "Plate-2.wav" by edwar64896 - https://freesound.org/s/381261/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: stone_crack
+• "Pulsacions del cor.wav" by flosicalcat59 - https://freesound.org/s/238929/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: heartbeat_loop
+• "Creak_12.wav" by HerbertBoland - https://freesound.org/s/29685/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: door_open
+• "Staircase Impulse-Response long reverb 20m away clap" by jorickhoofd - https://freesound.org/s/160138/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: boom_hit, low_horror_drone, riser_short, stinger, sub_drop, tension_pulse, whoosh_1
+• "Basement Impulse-Response reverb 6m away medium-pitched clap" by jorickhoofd - https://freesound.org/s/160143/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: bass_hit
+• "Cicada solo close.wav" by Satoration - https://freesound.org/s/58498/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: cicadas
+• "door_three knocks_light.wav" by sjturia - https://freesound.org/s/370920/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: knock_soft
+• "Stick breaking.m4a" by TheScarlettWitch89 - https://freesound.org/s/415289/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: stone_crack
+
+#animatedhorror #scarystories #hachishakusama
+------------------------------------------------------------
+
+TAGS
+eight feet tall, hachishakusama, 8 feet tall woman, hachishaku-sama, japanese urban legend, japanese horror story, po po po, white hat woman, creepypasta, animated horror story, horror animation, scary story, stick figure horror, urban legend, twist ending horror
+
+THUMBNAILS (youtube/)
+- thumbnail_A_po_po_po.jpg          PO... PO... PO...   (first choice: the white hat on the hedge, the boy staring up at it)
+- thumbnail_B_came_back_wrong.jpg   HE CAME BACK WRONG  (the end: he stands up and doesn't stop; the shadow wears the hat - Test & Compare)
+- thumbnail_C_dont_look.jpg         DON'T LOOK          (the van, the uncles praying, the hat outside the window - spare)
+
+SETTINGS
+- Audience: No, it's not made for kids
+- Category: Film & Animation   |   Language: English
+- Altered or synthetic content: answer honestly. The backgrounds are AI-painted cartoon art and the voices are
+  AI text-to-speech (not realistic footage of real people or places).
+
+PINNED COMMENT
+When did you realise who was telling the story? (No spoilers in the first line, please, for people who haven't finished.)
+
+SHORTS (channel-branding/shorts/)
+- short_eight_1_hedge.mp4   "He heard a voice behind the hedge." / "Po... po... po..."   (1:18-2:03)
+- short_eight_2_door.mp4    "Don't open the door until seven." / "Even if it sounds like Grandpa."   (3:39-4:36)

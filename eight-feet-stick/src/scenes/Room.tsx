@@ -29,7 +29,7 @@ export const Room: React.FC = () => {
 		// "Grandma put a bowl of salt in each corner of the room."
 		shot(0, 'backroom_night', 1.0, 1.04, [960, 560], [960, 560], {tag: 'set'}),
 		// "Grandpa pasted a paper charm on the door"
-		shot(tCharm - 0.3, 'backroom_night', 1.8, 1.9, [SH[0] + 200, 480], [SH[0] + 200, 470], {tag: 'set'}),
+		shot(tCharm - 0.3, 'backroom_night', 1.8, 1.9, [SH[0] + 200, 370], [SH[0] + 200, 365], {tag: 'set'}),
 		// "...and put a little wooden Buddha in my hands."
 		shot(tBuddha, 'backroom_night', 2.2, 2.3, [B.x, 820], [B.x, 820], {tag: 'set'}),
 		// "Bar the door from the inside. Don't open it until seven..."
@@ -49,19 +49,19 @@ export const Room: React.FC = () => {
 		shot(at('kenta_024_close'), 'backroom_night', 2.3, 2.7, [B.x, 800], [B.x, 790], {tag: 'night'}),
 		// "At two o'clock, someone knocked."
 		shot(at('kenta_025_two'), 'backroom_night', 3.6, 3.8, [R.clock[0], R.clock[1]], [R.clock[0], R.clock[1]], {tag: 'night'}),
-		shot(tKnock, 'backroom_night', 1.6, 1.7, [(SH[0] + SH[2]) / 2, 520], [(SH[0] + SH[2]) / 2, 520], {tag: 'night'}),
+		shot(tKnock, 'backroom_night', 1.5, 1.55, [1240, 660], [1240, 655], {tag: 'night'}),
 		// "Kenta. It's Grandpa. Open the door..."
 		shot(T('grandpa_009_open', 0.5), 'backroom_night', 2.4, 2.5, [B.x, 810], [B.x, 810], {tag: 'night'}),
 		// "It sounded exactly like him. That's how I knew it wasn't."
 		shot(at('kenta_026_exactly'), 'backroom_night', 1.25, 1.35, [1100, 640], [1100, 640], {tag: 'night'}),
 		// "...What did we catch at the river on Tuesday?"
-		shot(at('grandpa_010_river'), 'backroom_night', 1.6, 1.9, [(SH[0] + SH[2]) / 2, 520], [(SH[0] + SH[2]) / 2, 500], {tag: 'night'}),
+		shot(at('grandpa_010_river'), 'backroom_night', 1.5, 1.65, [1240, 660], [1260, 640], {tag: 'night'}),
 		// "I didn't answer. You don't talk to her. That's the rule."
 		shot(at('kenta_027_rule'), 'backroom_night', 2.6, 2.8, [B.x, 810], [B.x, 810], {tag: 'night'}),
 		// the long silence at the door
 		shot(tSil, 'backroom_night', 1.1, 1.15, [1060, 600], [1060, 600], {tag: 'night'}),
 		// "...Please, Kenta."
-		shot(tPlease, 'backroom_night', 1.8, 1.9, [(SH[0] + SH[2]) / 2, 500], [(SH[0] + SH[2]) / 2, 500], {tag: 'night'}),
+		shot(tPlease, 'backroom_night', 1.6, 1.65, [1260, 645], [1260, 640], {tag: 'night'}),
 		// "Then the footsteps went away..."
 		shot(at('kenta_028_crying'), 'backroom_night', 1.0, 1.1, [960, 560], [B.x, 640], {tag: 'night'}),
 	];
@@ -84,14 +84,13 @@ export const Room: React.FC = () => {
 		const mx = lerp(R.corners[0][0] + 60, R.corners[1][0] - 60, ramp(t, 0.2, T('kenta_021_salt', 0.45)));
 		return (
 			<g>
-				<BackRoom f={f} salt={salt} bowls={nBowls} clock={setUp ? undefined : clock} charm={setUp ? charm : 1} buddha={!setUp || t > tBuddha + 0.3} boy={{look: t > tKnock ? [0.7, -0.1] : [0, 0.35], eyes: t > tSalt && t < tSalt + 3 ? 'wide' : 'dot', ...grip}} />
-				<DoorShadow f={f} k={shadowK} knock={knock} bow={bow} />
-				{setUp ? (
+				<BackRoom f={f} salt={salt} bowls={nBowls} clock={setUp ? undefined : clock} charm={setUp ? charm : 1} buddha={!setUp || t > tBuddha + 0.3} boy={{look: t > tKnock ? [0.7, -0.1] : [0, 0.35], eyes: t > tSalt && t < tSalt + 3 ? 'wide' : 'dot', ...grip}} behind={setUp ? (
 					<g>
-						{t < T('kenta_021_salt', 0.5) ? <Person is={Grandma} name="grandma" x={mx} y={R.wall[3] + 40} s={1.5} frame={f} turn={0.6} look={[1, 0.6]} lean={18} arms="handsForward" talk={md.talk} viseme={md.viseme} mouth="flat" /> : null}
+						{t < T('kenta_021_salt', 0.5) ? <Person is={Grandma} name="grandma" overlapOk x={mx} y={R.wall[3] + 40} s={1.5} frame={f} turn={0.6} look={[1, 0.6]} lean={18} arms="handsForward" talk={md.talk} viseme={md.viseme} mouth="flat" /> : null}
 						<Person is={Grandpa} name="grandpa" x={gw.moving ? gw.x : gpx} y={R.wall[3] + 150} s={1.7} frame={f} turn={t < tBuddha - 0.4 ? 0.2 : -0.3} back={t < tCharm + 0.6 && t > tCharm - 0.4} look={[-0.8, 0.4]} arms={t > tCharm - 0.2 && t < tCharm + 0.6 ? 'oneArmUp' : t > tBuddha - 0.3 && t < tBuddha + 0.6 ? {l: [8, 4], r: [60, -20]} : 'down'} talk={gd.talk} viseme={gd.viseme} brows="worried" mouth="flat" pose={gw.moving ? 'walk' : 'stand'} phase={gw.phase} />
 					</g>
-				) : null}
+				) : null} />
+				<DoorShadow f={f} k={shadowK} knock={knock} bow={bow} />
 				{void Charm}
 				{void SaltBowl}
 			</g>

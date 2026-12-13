@@ -170,7 +170,7 @@ export const BOY_ROOM = {x: R.middle[0], y: R.middle[1], s: 2.0};
  * door, the boy in the middle with the Buddha (and his shadow on the back wall from the lamp; shadowHat 0..1 puts a
  * hat on it). Leave the boy out with boy={null}.
  */
-export const BackRoom: React.FC<{f: number; salt?: number; bowls?: number; clock?: [number, number]; charm?: number; buddha?: boolean; boy?: PP | null; shadowHat?: number; shadowGrow?: number; lampK?: number}> = ({f, salt = 0, bowls = 4, clock, charm = 1, buddha = true, boy = {}, shadowHat = 0, shadowGrow = 0, lampK = 1}) => {
+export const BackRoom: React.FC<{f: number; salt?: number; bowls?: number; clock?: [number, number]; charm?: number; buddha?: boolean; boy?: PP | null; shadowHat?: number; shadowGrow?: number; lampK?: number; behind?: React.ReactNode}> = ({f, salt = 0, bowls = 4, clock, charm = 1, buddha = true, boy = {}, shadowHat = 0, shadowGrow = 0, lampK = 1, behind = null}) => {
 	const B = BOY_ROOM;
 	// his shadow from the floor lamp, on the bare back wall between the alcove and the paper door (never on the door)
 	const SX = 905;
@@ -200,8 +200,13 @@ export const BackRoom: React.FC<{f: number; salt?: number; bowls?: number; clock
 			) : null}
 			{clock ? <Clock x={R.clock[0]} y={R.clock[1]} h={clock[0]} m={clock[1]} frame={f} r={46} /> : null}
 			{charm > 0 ? <Charm x={1306} y={300} s={1.3} frame={f} k={charm} /> : null}
-			{R.corners.slice(0, bowls).map(([x, y], i) => (
-				<SaltBowl key={i} x={x} y={y} s={i < 2 ? 1.0 : 1.55} k={salt} frame={f} />
+			{R.corners.slice(0, Math.min(2, bowls)).map(([x, y], i) => (
+				<SaltBowl key={i} x={x} y={y} s={1.0} k={salt} frame={f} />
+			))}
+			{/* people standing further back than the boy */}
+			{behind}
+			{R.corners.slice(2, Math.max(2, bowls)).map(([x, y], i) => (
+				<SaltBowl key={i + 2} x={x} y={y} s={1.55} k={salt} frame={f} />
 			))}
 			{boy ? (
 				<g>

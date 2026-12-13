@@ -31,9 +31,9 @@ export const Convoy: React.FC = () => {
 		// seven o'clock: the paper door slides open
 		shot(tDawn, 'backroom_night', 1.0, 1.04, [960, 560], [960, 560], {tag: 'room', light: 'dawn'}),
 		// "She didn't look at me. She put a blanket over my head."
-		shot(T('kenta_029_seven', 0.5), 'backroom_night', 1.7, 1.8, [B0x(), 760], [B0x(), 760], {tag: 'room', light: 'dawn'}),
+		shot(T('kenta_029_seven', 0.5), 'backroom_night', 1.35, 1.42, [1020, 650], [1020, 650], {tag: 'room', light: 'dawn'}),
 		// "Don't look at anything. And don't let anything look at you."
-		shot(at('grandma_002_look'), 'backroom_night', 2.0, 2.1, [B0x() + 220, 600], [B0x() + 220, 600], {tag: 'room', light: 'dawn'}),
+		shot(at('grandma_002_look'), 'backroom_night', 1.9, 2.0, [B0x() + 220, 575], [B0x() + 220, 575], {tag: 'room', light: 'dawn'}),
 		// "The neighbours had come in their cars..."
 		shot(tCars, 'village_day', 1.0, 1.04, [960, 600], [960, 600], {tag: 'road', light: 'dawn'}),
 		// "...with an uncle on each side,"

@@ -59,12 +59,14 @@ export const Dinner: React.FC = () => {
 		const bd = talk('boy');
 		const drop = ramp(t, tBowl, tBowl + 0.45);
 		const down = t > sticksDown;
+		// a close-up on the boy between them: the grandparents are framed off at the sides on purpose
+		const close = s.f0[0] === TX && s.z0 >= 2.3;
 		const lean = ramp(t, at('grandpa_003_see'), at('grandpa_003_see') + 0.6) * (1 - ramp(t, at('grandpa_004_woman') + 1, at('grandpa_004_woman') + 2));
 		return (
 			<g>
 				<Person is={Boy} name="boy" x={TX} y={BY} s={1.6} pose="sit" seatH={30} frame={f} look={t > at('kenta_020_lied') ? [-0.7, 0.4] : t > at('grandpa_003_see') ? [-0.8, 0] : [0, 0]} arms="lap" talk={bd.talk} viseme={bd.viseme} mouth="flat" child overlapOk />
-				<Person is={Grandpa} name="grandpa" x={GX} y={TY} s={1.6} pose="sit" seatH={28} reach={[60, 26]} frame={f} turn={0.75} look={[1, -0.1]} lean={10 * lean} arms={down ? 'lap' : {l: [8, 4], r: [55, -50]}} talk={gd.talk} viseme={gd.viseme} brows={t > tTold + 2 ? 'worried' : 'flat'} mouth="flat" glasses />
-				<Person is={Grandma} name="grandma" x={MX} y={TY} s={1.55} pose="sit" seatH={28} reach={[60, 26]} frame={f} turn={-0.75} look={[-1, -0.1]} arms={drop < 1 ? {l: [8, 4], r: [lerp(60, 20, drop), lerp(-60, 0, drop)]} : 'lap'} brows={t > tBowl ? 'worried' : 'flat'} mouth={t > tBowl ? 'o' : 'faint'} />
+				<Person is={Grandpa} name="grandpa" edge={close} x={GX} y={TY} s={1.6} pose="sit" seatH={28} reach={[60, 26]} frame={f} turn={0.75} look={[1, -0.1]} lean={10 * lean} arms={down ? 'lap' : {l: [8, 4], r: [55, -50]}} talk={gd.talk} viseme={gd.viseme} brows={t > tTold + 2 ? 'worried' : 'flat'} mouth="flat" glasses />
+				<Person is={Grandma} name="grandma" edge={close} x={MX} y={TY} s={1.55} pose="sit" seatH={28} reach={[60, 26]} frame={f} turn={-0.75} look={[-1, -0.1]} arms={drop < 1 ? {l: [8, 4], r: [lerp(60, 20, drop), lerp(-60, 0, drop)]} : 'lap'} brows={t > tBowl ? 'worried' : 'flat'} mouth={t > tBowl ? 'o' : 'faint'} />
 				<LowTable x={TX} y={TY} w={560} frame={f}>
 					<RiceBowl x={TX - 150} y={TY - 72} s={1.1} frame={f} />
 					<RiceBowl x={TX} y={TY - 74} s={1.1} frame={f} />

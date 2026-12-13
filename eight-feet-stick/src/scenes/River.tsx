@@ -20,7 +20,7 @@ export const River: React.FC = () => {
 		// "That Tuesday, I caught a carp with a split tail."
 		shot(T('kenta_008_fishing', 0.45), 'river_day', 1.45, 1.55, [1000, 720], [1020, 720], {tag: 'two'}),
 		// the carp comes out of the water
-		shot(tBite, 'river_day', 1.9, 2.1, [1180, 720], [1160, 700], {tag: 'bite'}),
+		shot(tBite, 'river_day', 1.9, 2.1, [1240, 720], [1200, 700], {tag: 'bite'}),
 		// "A split tail! That one's been waiting for you, Kenta."
 		shot(tHold, 'river_day', 1.75, 1.8, [860, 700], [860, 700], {tag: 'two'}),
 		// "On the far bank, above the reeds, there was a white hat."
