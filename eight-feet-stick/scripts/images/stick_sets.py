@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""Rough flat layouts of the stick-figure "The Girl on the Desert Road" sets (front-on stage views); the image model repaints them.
-Characters are never in the plates: Faisal, Mariam, her mother and the attendant are drawn and animated in code on top.
+"""Rough flat layouts of the stick-figure "Eight Feet Tall" sets (front-on stage views); the image model repaints them.
+Characters are never in the plates: Kenta, Grandpa, Grandma, the uncles and the tall woman are drawn in code on top,
+and so are the things that change (the salt bowls, the stone statue, the hat, the cars).
     .venv/bin/python scripts/images/stick_sets.py [names]  -> build/layouts/<set>.png
 """
 import sys
@@ -12,506 +13,202 @@ OUT = ROOT / 'build' / 'layouts'
 INK = (20, 20, 20)
 
 
-def side_bed(d, x0, x1, top, floor, quilt=(70, 60, 110)):
-    """a bed seen from the side: headboard at x0 (left), footboard at x1 (right), quilt, skirt to the floor"""
-    d.rectangle([x0 - 30, top - 230, x0, floor], fill=(110, 80, 60), outline=INK, width=6)  # headboard
-    d.rectangle([x1 - 10, top - 90, x1 + 20, floor], fill=(110, 80, 60), outline=INK, width=6)  # footboard
-    d.rectangle([x0, top, x1 - 10, top + 70], fill=quilt, outline=INK, width=6)  # mattress + quilt
-    d.rectangle([x0, top + 70, x1 - 10, floor - 18], fill=(225, 220, 205), outline=INK, width=4)  # bed skirt
-    d.ellipse([x0 + 10, top - 34, x0 + 170, top + 14], fill=(235, 235, 240), outline=INK, width=4)  # pillow
-
-
-def bedroom_night():
-    """Lily's little bedroom (it used to be her dad's), side stage view: the bed along the floor, a nightstand, a window, the door."""
-    im = Image.new('RGB', (1920, 1080), (52, 62, 96))
+def apartment_night():
+    """A small city apartment at night, front-on: a LOW ceiling along the top (a plain ceiling and a ceiling edge at
+    y=150), a bare pale back wall across the left and middle, a window on the right with the city at night, a plain
+    wooden desk in the middle with a desk lamp, a wooden chair on the left of the desk, a wooden floor."""
+    im = Image.new('RGB', (1920, 1080), (150, 140, 120))
     d = ImageDraw.Draw(im)
-    d.rectangle([0, 880, 1920, 1080], fill=(80, 60, 46))
-    d.line([0, 880, 1920, 880], fill=INK, width=6)
-    d.rectangle([520, 150, 860, 460], fill=(20, 28, 54), outline=INK, width=8)  # window
-    d.line([690, 150, 690, 460], fill=INK, width=6)
-    d.ellipse([560, 190, 640, 270], fill=(230, 230, 210))  # moon
-    d.rectangle([480, 130, 900, 150], fill=(90, 70, 60), outline=INK, width=3)  # curtain rod
-    for x in (480, 860):
-        d.rectangle([x, 150, x + 40, 520], fill=(120, 90, 130), outline=INK, width=3)  # curtains
-    side_bed(d, 260, 1100, 600, 880)
-    d.rectangle([90, 660, 230, 880], fill=(110, 80, 60), outline=INK, width=5)  # nightstand
-    d.rectangle([115, 610, 205, 660], fill=(40, 40, 46), outline=INK, width=4)  # alarm clock, blank face
-    d.rectangle([1420, 230, 1700, 882], fill=(130, 100, 76), outline=INK, width=6)  # door (closed)
-    d.ellipse([1440, 560, 1462, 582], fill=(200, 180, 90), outline=INK)
-    d.rectangle([1260, 700, 1380, 880], fill=(150, 110, 80), outline=INK, width=4)  # toy chest
-    return im
-
-
-def bedroom_pov_night():
-    """Looking down the bed from the pillow: the quilt fills the bottom of the frame and runs away to the footboard;
-    beyond it the dark room, the closed door, a window with moonlight."""
-    im = Image.new('RGB', (1920, 1080), (40, 48, 78))
-    d = ImageDraw.Draw(im)
-    d.rectangle([0, 640, 1920, 1080], fill=(70, 52, 40))  # floor beyond the bed
-    d.polygon([(-200, 1080), (2120, 1080), (1320, 640), (600, 640)], fill=(70, 60, 110), outline=INK)  # quilt in perspective
-    for t in (0.25, 0.5, 0.75):
-        y = 640 + (1080 - 640) * t
-        xl = 600 + (-200 - 600) * t
-        xr = 1320 + (2120 - 1320) * t
-        d.line([xl, y, xr, y], fill=(50, 44, 86), width=4)
-    d.rectangle([560, 560, 1360, 650], fill=(110, 80, 60), outline=INK, width=6)  # footboard
-    d.rectangle([840, 180, 1080, 560], fill=(120, 92, 70), outline=INK, width=6)  # door far away
-    d.rectangle([140, 160, 460, 440], fill=(20, 28, 54), outline=INK, width=8)  # window, left
-    d.ellipse([200, 200, 270, 270], fill=(230, 230, 210))
-    return im
-
-
-def master_night():
-    """Her parents' bedroom at night, side stage view: a double bed, nightstands, a window; the right-hand wall is the one
-    her little bedroom is behind."""
-    im = Image.new('RGB', (1920, 1080), (50, 58, 88))
-    d = ImageDraw.Draw(im)
-    d.rectangle([0, 885, 1920, 1080], fill=(84, 62, 48))
-    d.line([0, 885, 1920, 885], fill=INK, width=6)
-    d.rectangle([1250, 150, 1580, 450], fill=(20, 28, 54), outline=INK, width=8)  # window
-    d.line([1415, 150, 1415, 450], fill=INK, width=6)
-    side_bed(d, 380, 1150, 610, 885, quilt=(140, 120, 90))
-    d.ellipse([400, 576, 560, 624], fill=(235, 235, 240), outline=INK, width=4)  # second pillow
-    d.rectangle([200, 670, 350, 885], fill=(110, 80, 60), outline=INK, width=5)  # nightstand + lamp
-    d.rectangle([255, 600, 295, 670], fill=(90, 90, 96), outline=INK, width=3)
-    d.polygon([(235, 600), (315, 600), (300, 550), (250, 550)], fill=(210, 190, 140), outline=INK)
-    d.rectangle([1700, 260, 1840, 420], fill=(150, 130, 100), outline=INK, width=4)  # picture on the wall
-    return im
-
-
-def kitchen_day():
-    """The kitchen's back wall in the morning (the table and the family are drawn in code in front of it)."""
-    im = Image.new('RGB', (1920, 1080), (238, 226, 190))
-    d = ImageDraw.Draw(im)
-    d.rectangle([0, 900, 1920, 1080], fill=(150, 120, 90))
+    d.rectangle([0, 0, 1920, 150], fill=(118, 112, 100), outline=INK, width=6)  # ceiling
+    d.rectangle([0, 150, 1920, 900], fill=(170, 162, 140), outline=INK, width=6)  # back wall
+    d.rectangle([1360, 260, 1780, 640], fill=(18, 22, 44), outline=INK, width=10)  # window
+    for x in (1400, 1470, 1560, 1640, 1700):
+        d.rectangle([x, 470 - (x % 7) * 20, x + 50, 640], fill=(40, 44, 70))
+        d.rectangle([x + 14, 500, x + 24, 512], fill=(255, 220, 140))
+    d.line([1570, 260, 1570, 640], fill=INK, width=8)
+    d.rectangle([0, 900, 1920, 1080], fill=(120, 86, 56))  # floor
     d.line([0, 900, 1920, 900], fill=INK, width=6)
-    d.rectangle([700, 140, 1160, 470], fill=(170, 210, 240), outline=INK, width=8)  # window over the sink
-    d.line([930, 140, 930, 470], fill=INK, width=6)
-    d.rectangle([560, 520, 1320, 620], fill=(200, 200, 205), outline=INK, width=5)  # counter
-    d.rectangle([560, 620, 1320, 900], fill=(170, 130, 90), outline=INK, width=5)  # cabinets
-    for x in (560, 750, 940, 1130):
-        d.rectangle([x + 10, 640, x + 180, 880], outline=INK, width=3)
-    d.rectangle([60, 100, 520, 330], fill=(170, 130, 90), outline=INK, width=5)  # wall cabinets
-    d.rectangle([1440, 240, 1720, 900], fill=(230, 232, 236), outline=INK, width=6)  # fridge
-    d.ellipse([1480, 60, 1600, 180], fill=(250, 250, 250), outline=INK, width=5)  # wall clock, blank face
-    d.rectangle([160, 400, 420, 900], fill=(150, 120, 90), outline=INK, width=6)  # doorway to the hall
+    d.rectangle([760, 690, 1160, 720], fill=(140, 100, 64), outline=INK, width=6)  # desk top
+    for x in (775, 1120):
+        d.rectangle([x, 720, x + 26, 905], fill=(120, 84, 52), outline=INK, width=4)  # desk legs
+    d.rectangle([990, 720, 1130, 800], fill=(130, 92, 58), outline=INK, width=4)  # drawer
+    d.line([1080, 690, 1050, 590], fill=INK, width=8)  # lamp arm
+    d.polygon([(1010, 560), (1080, 560), (1100, 600), (990, 600)], fill=(60, 64, 60), outline=INK)  # lamp shade
+    d.rectangle([520, 760, 680, 790], fill=(120, 84, 52), outline=INK, width=5)  # chair seat
+    d.rectangle([520, 600, 545, 905], fill=(120, 84, 52), outline=INK, width=4)  # chair back post
+    for x in (530, 660):
+        d.rectangle([x, 790, x + 18, 905], fill=(120, 84, 52), outline=INK, width=3)
     return im
 
 
-def attic_day():
-    """The attic under the sloping roof: a small round window with a dusty beam of light, boxes, an old trunk, a box fan."""
-    im = Image.new('RGB', (1920, 1080), (120, 96, 74))
+def village_day():
+    """A small mountain village in Japan in summer, front-on: green rice paddies in the foreground and middle, a narrow
+    country road crossing the picture from left to right, a few old wooden farmhouses with dark tiled roofs in the
+    middle distance, a wooden electricity pole, forested mountains behind, a bright summer sky with big clouds."""
+    im = Image.new('RGB', (1920, 1080), (150, 200, 240))
     d = ImageDraw.Draw(im)
-    d.polygon([(0, 0), (960, 0), (0, 700)], fill=(90, 70, 54), outline=INK)  # sloped roof left
-    d.polygon([(1920, 0), (960, 0), (1920, 700)], fill=(90, 70, 54), outline=INK)  # sloped roof right
-    d.rectangle([0, 880, 1920, 1080], fill=(140, 110, 80))
-    d.line([0, 880, 1920, 880], fill=INK, width=6)
-    d.ellipse([880, 160, 1040, 320], fill=(230, 220, 170), outline=INK, width=8)  # round window
-    d.polygon([(900, 300), (1020, 300), (1300, 880), (700, 880)], fill=(200, 180, 130))  # light beam
-    for x, y, w, h in ((140, 700, 220, 180), (180, 560, 160, 140), (380, 740, 180, 140), (1500, 720, 260, 160)):
-        d.rectangle([x, y, x + w, y + h], fill=(170, 130, 90), outline=INK, width=5)  # boxes
-    d.rectangle([1280, 760, 1480, 880], fill=(100, 70, 50), outline=INK, width=6)  # trunk
-    d.ellipse([1600, 520, 1740, 660], fill=(200, 200, 205), outline=INK, width=5)  # box fan
-    d.rectangle([620, 940, 860, 1000], fill=(60, 44, 34), outline=INK, width=4)  # hatch
+    d.polygon([(0, 520), (300, 330), (620, 470), (980, 300), (1380, 480), (1700, 340), (1920, 450), (1920, 640), (0, 640)], fill=(60, 110, 70), outline=INK)  # mountains
+    d.rectangle([0, 600, 1920, 1080], fill=(110, 170, 80))  # paddies
+    for y in (680, 760):
+        d.line([0, y, 1920, y], fill=(80, 130, 60), width=5)  # paddy banks
+    for x0 in (300, 640, 1180):
+        d.rectangle([x0, 520, x0 + 220, 620], fill=(150, 120, 90), outline=INK, width=5)  # farmhouse
+        d.polygon([(x0 - 30, 520), (x0 + 110, 450), (x0 + 250, 520)], fill=(50, 52, 60), outline=INK)  # tiled roof
+    d.rectangle([0, 840, 1920, 925], fill=(170, 150, 120), outline=INK, width=5)  # the road
+    d.rectangle([0, 925, 1920, 1080], fill=(100, 160, 74))  # paddy in front
+    d.rectangle([1640, 420, 1662, 842], fill=(110, 84, 60), outline=INK, width=4)  # pole
+    d.line([1600, 450, 1700, 450], fill=INK, width=6)
     return im
 
 
-def hallway_night():
-    """The upstairs hallway at night, side stage view: her parents' door on the left, a little table and photos, the
-    door of the little bedroom at the far right end."""
-    im = Image.new('RGB', (1920, 1080), (60, 66, 92))
+def river_day():
+    """A shallow mountain river on a summer morning, front-on: the near bank of grass and round stones across the
+    bottom, the river across the middle, the FAR bank with a thick band of tall reeds and grasses, green trees and a
+    mountain behind, a soft morning sky."""
+    im = Image.new('RGB', (1920, 1080), (190, 215, 235))
     d = ImageDraw.Draw(im)
-    d.rectangle([0, 890, 1920, 1080], fill=(90, 66, 50))
-    d.rectangle([0, 920, 1920, 1000], fill=(120, 60, 60))  # runner carpet
-    d.line([0, 890, 1920, 890], fill=INK, width=6)
-    d.rectangle([180, 260, 440, 892], fill=(140, 108, 80), outline=INK, width=6)  # parents' door
-    d.rectangle([760, 700, 1000, 720], fill=(110, 80, 60), outline=INK, width=4)  # hall table
-    for x in (775, 980):
-        d.rectangle([x, 720, x + 12, 890], fill=(110, 80, 60), outline=INK, width=3)
-    d.rectangle([820, 600, 860, 700], fill=(200, 190, 150), outline=INK, width=3)  # lamp (off)
-    for x, y in ((640, 380), (860, 340), (1080, 400)):
-        d.rectangle([x, y, x + 120, y + 150], fill=(170, 150, 120), outline=INK, width=4)  # photos
-    d.rectangle([1500, 280, 1760, 892], fill=(140, 108, 80), outline=INK, width=6)  # the little bedroom's door
-    d.ellipse([1520, 580, 1542, 602], fill=(200, 180, 90), outline=INK)
+    d.polygon([(0, 380), (500, 220), (1000, 340), (1500, 200), (1920, 330), (1920, 560), (0, 560)], fill=(70, 120, 80), outline=INK)  # hills / trees
+    d.rectangle([0, 470, 1920, 640], fill=(120, 150, 80), outline=INK, width=5)  # far bank
+    for x in range(0, 1920, 36):
+        d.line([x, 640, x + 8, 470 + (x % 5) * 6], fill=(150, 160, 90), width=10)  # reeds
+    d.rectangle([0, 640, 1920, 860], fill=(110, 160, 190), outline=INK, width=5)  # river
+    for x in range(80, 1900, 260):
+        d.line([x, 720 + (x % 3) * 30, x + 120, 720 + (x % 3) * 30], fill=(200, 225, 240), width=5)
+    d.rectangle([0, 860, 1920, 1080], fill=(130, 150, 90))  # near bank
+    for x in range(60, 1920, 210):
+        d.ellipse([x, 880 + (x % 4) * 25, x + 90, 930 + (x % 4) * 25], fill=(150, 150, 140), outline=INK, width=4)  # stones
     return im
 
 
-def exterior(day: bool):
-    """Grandma's old two-storey wooden house: a porch, one small upstairs window on the right (the little bedroom)."""
-    im = Image.new('RGB', (1920, 1080), (160, 200, 240) if day else (20, 26, 50))
+def yard(day: bool):
+    im = Image.new('RGB', (1920, 1080), (160, 205, 240) if day else (16, 20, 40))
     d = ImageDraw.Draw(im)
-    d.rectangle([0, 900, 1920, 1080], fill=(90, 150, 70) if day else (30, 44, 34))
-    d.ellipse([1600, 80, 1720, 200], fill=(255, 240, 170) if day else (230, 230, 210))
-    d.rectangle([560, 300, 1360, 902], fill=(190, 175, 150) if day else (120, 110, 100), outline=INK, width=8)
-    d.polygon([(500, 310), (1420, 310), (960, 80)], fill=(110, 70, 60) if day else (70, 50, 46), outline=INK)
-    d.ellipse([920, 170, 1000, 250], fill=(30, 30, 40), outline=INK, width=4)  # attic window
-    for x, y in ((640, 380), (860, 380), (1170, 380), (640, 640), (1170, 640)):
-        d.rectangle([x, y, x + 120, y + 150], fill=(150, 190, 220) if day else (30, 34, 50), outline=INK, width=5)
-    d.rectangle([900, 680, 1020, 902], fill=(80, 60, 50), outline=INK, width=5)
-    d.rectangle([600, 860, 1320, 902], fill=(140, 120, 100), outline=INK, width=4)
-    for x in (150, 1700):
-        d.ellipse([x - 130, 560, x + 130, 860], fill=(60, 120, 50) if day else (22, 34, 30), outline=INK, width=4)
+    d.rectangle([0, 860, 1920, 1080], fill=(190, 160, 120) if day else (60, 52, 46))  # packed earth yard
+    d.line([0, 860, 1920, 860], fill=INK, width=5)
+    # the old farmhouse on the left: wall, a tiled roof edge, paper doors and a raised wooden porch with a dark gap below
+    d.rectangle([0, 300, 640, 860], fill=(140, 110, 80) if day else (50, 40, 34), outline=INK, width=8)
+    d.polygon([(0, 300), (0, 200), (700, 270), (700, 330)], fill=(50, 52, 60) if day else (24, 24, 30), outline=INK)
+    for x in range(40, 600, 140):
+        d.rectangle([x, 420, x + 120, 720], fill=(236, 228, 205) if day else (255, 214, 140), outline=INK, width=6)  # shoji
+    d.rectangle([0, 720, 700, 760], fill=(160, 120, 80) if day else (70, 56, 44), outline=INK, width=6)  # porch boards
+    d.rectangle([0, 760, 700, 860], fill=(26, 22, 20), outline=INK, width=6)  # dark space under the porch
+    for x in (60, 330, 640):
+        d.rectangle([x, 760, x + 22, 860], fill=(120, 90, 60) if day else (50, 40, 30), outline=INK, width=4)
+    # the tall hedge along the back, right of the house, with one dark gap in it
+    d.rectangle([760, 380, 1920, 862], fill=(50, 110, 50) if day else (18, 36, 26), outline=INK, width=8)
+    d.rectangle([1440, 400, 1540, 862], fill=(14, 30, 16) if day else (6, 10, 8), outline=INK, width=6)  # the gap
     return im
 
 
-def exterior_night():
-    return exterior(False)
+def yard_day():
+    """The grandparents' yard on a hot summer afternoon, front-on: an old wooden Japanese farmhouse on the LEFT with a
+    dark tiled roof, paper sliding doors and a raised wooden porch with a dark low space underneath it; a packed-earth
+    yard across the bottom; a very TALL, thick green hedge along the back on the right, much taller than a man, with
+    one narrow dark gap in it; bright sky above the hedge."""
+    return yard(True)
 
 
-def exterior_day():
-    return exterior(True)
+def yard_night():
+    """The same yard at night: the paper doors of the house glowing warm from inside, the hedge black-green against a
+    deep blue sky with stars, the narrow gap in the hedge pitch black."""
+    return yard(False)
 
 
-# ---- the present day: Lily's home 800 miles from that house (Sam's room, the kitchen, the house)
-def sonroom(day: bool):
-    """Sam's bedroom in their new home, side stage view, laid out like the little bedroom (bed headboard left in the same
-    place, nightstand with a clock) but a different room: blinds, a bookshelf, space posters, a door on the right."""
-    wall = (150, 190, 170) if day else (40, 62, 70)
-    im = Image.new('RGB', (1920, 1080), wall)
+def kitchen_evening():
+    """The grandparents' old kitchen and dining room in the evening, front-on: tatami mats on the floor, wooden posts and
+    beams, a LOW wooden doorway on the left into a dark corridor, a sink and shelves of bowls at the back, glass sliding
+    doors on the right open onto the porch and an orange dusk sky, a paper lamp hanging over the middle."""
+    im = Image.new('RGB', (1920, 1080), (150, 120, 90))
     d = ImageDraw.Draw(im)
-    d.rectangle([0, 880, 1920, 1080], fill=(170, 140, 110) if day else (70, 56, 46))
-    d.line([0, 880, 1920, 880], fill=INK, width=6)
-    d.rectangle([540, 140, 900, 450], fill=(200, 230, 250) if day else (16, 24, 46), outline=INK, width=8)  # window
-    for y in range(160, 450, 34):
-        d.line([548, y, 892, y], fill=(230, 230, 225) if day else (60, 66, 80), width=5)  # blinds, half open
-    for x, y in ((980, 220), (1160, 260)):
-        d.rectangle([x, y, x + 130, y + 170], fill=(60, 70, 120), outline=INK, width=4)  # posters (blank)
-    side_bed(d, 260, 1100, 600, 880, quilt=(60, 110, 80))
-    d.rectangle([90, 660, 230, 880], fill=(230, 230, 225), outline=INK, width=5)  # white nightstand
-    d.rectangle([115, 610, 205, 660], fill=(40, 40, 46), outline=INK, width=4)  # alarm clock, blank face
-    d.rectangle([1440, 230, 1720, 882], fill=(235, 235, 230), outline=INK, width=6)  # white door (closed)
-    d.ellipse([1462, 560, 1484, 582], fill=(160, 160, 160), outline=INK)
-    d.rectangle([1200, 560, 1400, 880], fill=(200, 170, 130), outline=INK, width=5)  # bookshelf
-    for y in (640, 720, 800):
-        d.line([1200, y, 1400, y], fill=INK, width=4)
-    return im
-
-
-def sonroom_night():
-    return sonroom(False)
-
-
-def sonroom_day():
-    return sonroom(True)
-
-
-def kitchen2_day():
-    """Their kitchen today, back wall in the morning: bright modern white cabinets, a big window, the fridge on the LEFT."""
-    im = Image.new('RGB', (1920, 1080), (190, 225, 215))
-    d = ImageDraw.Draw(im)
-    d.rectangle([0, 900, 1920, 1080], fill=(200, 190, 175))
-    d.line([0, 900, 1920, 900], fill=INK, width=6)
-    d.rectangle([660, 120, 1260, 470], fill=(180, 220, 245), outline=INK, width=8)  # wide window
-    d.line([960, 120, 960, 470], fill=INK, width=6)
-    d.rectangle([520, 520, 1500, 610], fill=(225, 225, 225), outline=INK, width=5)  # counter
-    d.rectangle([520, 610, 1500, 900], fill=(245, 245, 240), outline=INK, width=5)  # white cabinets
-    for x in (520, 765, 1010, 1255):
-        d.rectangle([x + 10, 630, x + 235, 880], outline=INK, width=3)
-    d.rectangle([140, 220, 420, 900], fill=(200, 205, 210), outline=INK, width=6)  # fridge, LEFT
-    d.rectangle([1560, 90, 1880, 330], fill=(245, 245, 240), outline=INK, width=5)  # wall cupboards, RIGHT
-    d.ellipse([1640, 400, 1760, 520], fill=(250, 250, 250), outline=INK, width=5)  # wall clock, blank face
-    return im
-
-
-def newhouse_day():
-    """Their house today: a small single-storey light-blue bungalow far from the old house, a carport, palm and lawn."""
-    im = Image.new('RGB', (1920, 1080), (170, 210, 240))
-    d = ImageDraw.Draw(im)
-    d.rectangle([0, 860, 1920, 1080], fill=(120, 170, 80))
-    d.rectangle([420, 470, 1440, 862], fill=(150, 190, 215), outline=INK, width=8)  # walls
-    d.polygon([(380, 480), (1480, 480), (1300, 360), (560, 360)], fill=(120, 110, 110), outline=INK)  # low roof
-    d.rectangle([860, 640, 980, 862], fill=(230, 230, 225), outline=INK, width=5)  # door
-    for x in (520, 680, 1100, 1260):
-        d.rectangle([x, 560, x + 120, 700], fill=(200, 230, 250), outline=INK, width=5)  # windows (the right one is Sam's)
-    d.rectangle([1440, 560, 1760, 862], fill=(170, 170, 170), outline=INK, width=5)  # carport
-    d.ellipse([1600, 80, 1720, 200], fill=(255, 240, 170))
-    d.rectangle([180, 420, 210, 862], fill=(120, 90, 60), outline=INK, width=4)  # palm trunk
-    d.ellipse([90, 330, 300, 470], fill=(70, 140, 60), outline=INK, width=4)
-    return im
-
-
-def master_night_covered():
-    """Her parents' room at night, laid out like master_night, but the double bed is made up as if two people were
-    asleep in it: the quilt pulled up to the pillows, rising in two long humps (a grown-up behind, a child in front).
-    The pillows stay empty - the faces are drawn in code."""
-    im = Image.new('RGB', (1920, 1080), (50, 58, 88))
-    d = ImageDraw.Draw(im)
-    d.rectangle([0, 885, 1920, 1080], fill=(84, 62, 48))
-    d.line([0, 885, 1920, 885], fill=INK, width=6)
-    d.rectangle([1250, 150, 1580, 450], fill=(20, 28, 54), outline=INK, width=8)  # window
-    d.line([1415, 150, 1415, 450], fill=INK, width=6)
-    d.rectangle([350, 380, 380, 885], fill=(110, 80, 60), outline=INK, width=6)  # headboard
-    d.rectangle([1140, 520, 1170, 885], fill=(110, 80, 60), outline=INK, width=6)  # footboard
-    d.ellipse([390, 540, 560, 610], fill=(235, 235, 240), outline=INK, width=4)  # back pillow
-    d.ellipse([430, 566, 600, 640], fill=(235, 235, 240), outline=INK, width=4)  # front pillow
-    quilt = (140, 120, 90)
-    # the quilt pulled up over the pillows' lower edge, two long humps where the bodies lie
-    d.polygon([(470, 600), (560, 570), (760, 560), (980, 572), (1120, 590), (1140, 610), (1140, 885 - 18), (380, 885 - 18), (380, 640)], fill=quilt, outline=INK)
-    d.polygon([(500, 640), (600, 612), (800, 606), (960, 622), (1130, 640), (1130, 700), (500, 700)], fill=(150, 130, 98), outline=INK)
-    d.rectangle([380, 700, 1140, 885 - 18], fill=(130, 110, 84), outline=INK, width=4)  # quilt front, falling to the skirt
-    d.rectangle([200, 670, 350, 885], fill=(110, 80, 60), outline=INK, width=5)  # nightstand + lamp
-    d.rectangle([255, 600, 295, 670], fill=(90, 90, 96), outline=INK, width=3)
-    d.polygon([(235, 600), (315, 600), (300, 550), (250, 550)], fill=(210, 190, 140), outline=INK)
-    d.rectangle([1700, 260, 1840, 420], fill=(150, 130, 100), outline=INK, width=4)  # picture on the wall
-    return im
-
-
-
-# ---- The Jinn Wedding (Kuwait, 1997; the majlis today) ---------------------------------------------------------
-def majlis_night():
-    """Yadda's majlis on a winter evening, front stage view: floor cushions along the back wall, a red carpet, a low tray
-    with the dallah and cups in the middle, an incense burner, a window with the night, a side table with an old phone."""
-    im = Image.new('RGB', (1920, 1080), (196, 160, 120))
-    d = ImageDraw.Draw(im)
-    d.rectangle([0, 820, 1920, 1080], fill=(150, 40, 40))  # carpet
-    d.line([0, 820, 1920, 820], fill=INK, width=6)
-    d.rectangle([0, 700, 1920, 822], fill=(120, 30, 40), outline=INK, width=5)  # long floor cushions (sadu) along the wall
-    for x in range(0, 1920, 160):
-        d.rectangle([x + 10, 600, x + 140, 700], fill=(170, 60, 50), outline=INK, width=4)  # back cushions
-    d.rectangle([760, 120, 1160, 420], fill=(20, 26, 50), outline=INK, width=8)  # window, night
-    d.line([960, 120, 960, 420], fill=INK, width=6)
-    d.rectangle([700, 880, 1220, 940], fill=(120, 80, 40), outline=INK, width=5)  # low tray
-    d.polygon([(860, 880), (900, 800), (940, 880)], fill=(210, 170, 60), outline=INK)  # dallah
-    d.rectangle([1400, 700, 1600, 880], fill=(110, 70, 40), outline=INK, width=5)  # side table
-    d.rectangle([1440, 650, 1560, 700], fill=(220, 210, 190), outline=INK, width=4)  # old phone
-    d.rectangle([380, 840, 470, 900], fill=(90, 60, 30), outline=INK, width=4)  # mabkhara
-    return im
-
-
-def noura_house():
-    """Noura's living room in 1997, front stage view: a sofa, two frame drums hanging on the wall, a side table with a
-    phone, curtains, a lamp. Warm evening light."""
-    im = Image.new('RGB', (1920, 1080), (214, 196, 160))
-    d = ImageDraw.Draw(im)
-    d.rectangle([0, 860, 1920, 1080], fill=(150, 120, 90))
-    d.line([0, 860, 1920, 860], fill=INK, width=6)
-    d.rectangle([200, 600, 1000, 860], fill=(110, 60, 60), outline=INK, width=6)  # sofa
-    for cx in (480, 720):
-        d.ellipse([cx - 90, 180, cx + 90, 360], fill=(230, 210, 170), outline=INK, width=8)  # frame drums on the wall
-    d.rectangle([1300, 680, 1500, 860], fill=(110, 70, 40), outline=INK, width=5)  # side table
-    d.rectangle([1340, 630, 1460, 680], fill=(230, 225, 210), outline=INK, width=4)  # phone
-    d.rectangle([1560, 100, 1880, 600], fill=(140, 60, 60), outline=INK, width=5)  # curtains
-    return im
-
-
-def wedding_happy():
-    """An ordinary, happy Kuwaiti wedding hall in the 1990s, front view: a flower-covered stage with the bride's chair
-    in the middle, strings of lights, round tables; bright and festive."""
-    im = Image.new('RGB', (1920, 1080), (240, 220, 200))
-    d = ImageDraw.Draw(im)
-    d.rectangle([0, 860, 1920, 1080], fill=(220, 200, 180))
-    d.rectangle([560, 360, 1360, 640], fill=(250, 240, 230), outline=INK, width=6)  # stage
-    d.rectangle([860, 300, 1060, 560], fill=(250, 200, 210), outline=INK, width=6)  # bride's chair
-    for x in range(100, 1900, 120):
-        d.ellipse([x, 120, x + 30, 150], fill=(255, 230, 120))
-    for x in (200, 1600):
-        d.ellipse([x, 760, x + 200, 840], fill=(250, 250, 250), outline=INK, width=4)
-    return im
-
-
-def street_night():
-    """A quiet street outside a Kuwaiti house at night: a high wall with a gate, a palm tree, a street lamp, an empty road."""
-    im = Image.new('RGB', (1920, 1080), (20, 26, 50))
-    d = ImageDraw.Draw(im)
-    d.rectangle([0, 860, 1920, 1080], fill=(60, 60, 66))
-    d.rectangle([0, 420, 1920, 860], fill=(196, 176, 140), outline=INK, width=6)  # wall
-    d.rectangle([300, 520, 560, 860], fill=(110, 80, 50), outline=INK, width=6)  # gate
-    d.rectangle([1500, 200, 1530, 860], fill=(60, 60, 60), outline=INK, width=4)  # lamp post
-    d.ellipse([1470, 170, 1560, 230], fill=(255, 220, 140))
-    d.rectangle([900, 200, 940, 520], fill=(110, 80, 50), outline=INK, width=4)  # palm
-    d.ellipse([800, 120, 1040, 260], fill=(40, 80, 40), outline=INK, width=4)
-    return im
-
-
-def desert_road_night():
-    """An empty two-lane desert road at night running across the picture, sand dunes, a few tiny lights of the last
-    houses far away on the left, a sky full of stars, no moon."""
-    im = Image.new('RGB', (1920, 1080), (14, 18, 36))
-    d = ImageDraw.Draw(im)
-    d.polygon([(0, 640), (500, 560), (1100, 610), (1920, 560), (1920, 1080), (0, 1080)], fill=(70, 56, 44), outline=INK)  # dunes
-    d.rectangle([0, 800, 1920, 900], fill=(40, 40, 44), outline=INK, width=5)  # road
-    for x in range(0, 1920, 200):
-        d.rectangle([x + 40, 846, x + 140, 854], fill=(220, 200, 120))
-    for x in (80, 140, 190):
-        d.ellipse([x, 600, x + 10, 610], fill=(255, 220, 140))
-    return im
-
-
-def mansion_night():
-    """A huge white house alone in the desert at night, every window blazing with warm light, lanterns along the wall,
-    sand all around, a black sky."""
-    im = Image.new('RGB', (1920, 1080), (10, 12, 26))
-    d = ImageDraw.Draw(im)
-    d.rectangle([0, 820, 1920, 1080], fill=(90, 72, 54))
-    d.rectangle([360, 300, 1560, 822], fill=(230, 220, 200), outline=INK, width=8)  # house
-    d.polygon([(330, 310), (1590, 310), (1500, 250), (420, 250)], fill=(200, 190, 170), outline=INK)
-    for y in (380, 600):
-        for x in range(440, 1500, 160):
-            d.rectangle([x, y, x + 90, y + 130], fill=(255, 210, 120), outline=INK, width=5)  # lit windows
-    d.rectangle([880, 600, 1040, 822], fill=(255, 190, 90), outline=INK, width=6)  # lit doorway
-    return im
-
-
-def hall_gold():
-    """The women's wedding hall: gold walls and pillars from floor to ceiling, crystal chandeliers, a shining marble
-    floor, a stage at the far end with an ornate gold bride's chair in the middle, tables of food along the sides,
-    blue incense haze."""
-    im = Image.new('RGB', (1920, 1080), (190, 150, 60))
-    d = ImageDraw.Draw(im)
-    d.rectangle([0, 700, 1920, 1080], fill=(230, 225, 215), outline=INK, width=6)  # marble floor
-    d.rectangle([620, 380, 1300, 700], fill=(200, 160, 70), outline=INK, width=6)  # stage
-    d.rectangle([880, 300, 1040, 560], fill=(230, 200, 90), outline=INK, width=6)  # bride's chair
-    for x in (200, 500, 1420, 1720):
-        d.rectangle([x, 80, x + 60, 700], fill=(210, 170, 70), outline=INK, width=5)  # pillars
-    for x in (400, 960, 1520):
-        d.ellipse([x - 90, 40, x + 90, 160], fill=(250, 240, 200), outline=INK, width=5)  # chandeliers
-    d.rectangle([40, 740, 380, 800], fill=(250, 250, 250), outline=INK, width=4)  # food table left
-    d.rectangle([1540, 740, 1880, 800], fill=(250, 250, 250), outline=INK, width=4)  # food table right
-    return im
-
-
-def ruin_dawn():
-    """The same big house at grey dawn, but a burned ruin: broken black windows, walls scorched black by an old fire,
-    sand drifting through the empty doorway, no lights; flat sand in the foreground."""
-    im = Image.new('RGB', (1920, 1080), (150, 150, 160))
-    d = ImageDraw.Draw(im)
-    d.rectangle([0, 820, 1920, 1080], fill=(170, 150, 120))
-    d.rectangle([360, 300, 1560, 822], fill=(120, 110, 100), outline=INK, width=8)
-    for y in (380, 600):
-        for x in range(440, 1500, 160):
-            d.rectangle([x, y, x + 90, y + 130], fill=(20, 20, 20), outline=INK, width=5)
-    d.rectangle([880, 600, 1040, 822], fill=(30, 26, 22), outline=INK, width=6)
-    d.polygon([(860, 822), (1060, 822), (1120, 880), (800, 880)], fill=(190, 170, 130))  # sand drift
-    return im
-
-
-def bend_night():
-    """The bend by the broken pylon at night, side view: the road runs across the picture and curves away into the dark
-    on the right; a tall electricity pylon at the bend, broken and leaning, its wires hanging; sand at the road's edge in
-    the foreground, low dunes, stars."""
-    im = Image.new('RGB', (1920, 1080), (14, 18, 36))
-    d = ImageDraw.Draw(im)
-    d.polygon([(0, 700), (600, 650), (1300, 690), (1920, 640), (1920, 1080), (0, 1080)], fill=(70, 56, 44), outline=INK)  # dunes
-    d.polygon([(0, 820), (1500, 820), (1920, 760), (1920, 800), (1560, 900), (0, 900)], fill=(40, 40, 44), outline=INK)  # road, bending away right
-    for x in range(0, 1400, 200):
-        d.rectangle([x + 40, 856, x + 140, 864], fill=(220, 200, 120))
-    d.polygon([(1400, 820), (1440, 260), (1480, 260), (1500, 820)], fill=(90, 90, 96), outline=INK)  # pylon (leaning)
-    d.line([1420, 360, 1560, 330], fill=INK, width=8)
-    d.line([1410, 420, 1250, 380], fill=INK, width=8)
-    d.line([1250, 380, 1150, 600], fill=(60, 60, 60), width=3)  # hanging wire
-    d.rectangle([0, 900, 1920, 1080], fill=(96, 78, 58))  # sand verge in front
-    return im
-
-
-def car_inside_night():
-    """Inside a car at night, cut away from the side like a doll's house: the car faces RIGHT; the dashboard and steering
-    wheel on the right, the front seat in the middle-right, the back seat on the left; dark windows with the desert night
-    outside; a rear-view mirror at the top of the windscreen on the right; the roof along the top."""
-    im = Image.new('RGB', (1920, 1080), (16, 18, 26))
-    d = ImageDraw.Draw(im)
-    d.rectangle([0, 0, 1920, 120], fill=(36, 36, 40), outline=INK, width=6)  # roof lining
-    d.rectangle([0, 120, 1920, 560], fill=(10, 14, 30), outline=INK, width=6)  # windows (night)
-    for x in (640, 1330):
-        d.rectangle([x, 120, x + 40, 560], fill=(40, 40, 44), outline=INK, width=5)  # pillars
-    d.polygon([(1620, 120), (1920, 120), (1920, 560), (1760, 560)], fill=(16, 22, 40), outline=INK)  # windscreen
-    d.rectangle([1600, 150, 1760, 210], fill=(60, 60, 66), outline=INK, width=5)  # rear-view mirror
-    d.rectangle([0, 560, 1920, 1080], fill=(52, 46, 44), outline=INK, width=6)  # doors / body
-    d.rectangle([1560, 560, 1920, 760], fill=(40, 38, 40), outline=INK, width=6)  # dashboard
-    d.ellipse([1560, 520, 1720, 680], outline=INK, width=14)  # steering wheel (side, as an oval)
-    d.rectangle([1120, 520, 1240, 900], fill=(120, 96, 76), outline=INK, width=6)  # front seat back
-    d.rectangle([1120, 820, 1480, 900], fill=(120, 96, 76), outline=INK, width=6)  # front seat
-    d.rectangle([380, 520, 500, 900], fill=(120, 96, 76), outline=INK, width=6)  # back seat back
-    d.rectangle([380, 820, 900, 900], fill=(120, 96, 76), outline=INK, width=6)  # back seat
-    return im
-
-
-def station_night():
-    """A small, lonely petrol station in the desert at night, side view: a flat canopy with bright white strip lights over
-    two old pumps in the middle, a little shop with a lit window on the right, an oil-stained concrete forecourt, the dark
-    desert all around."""
-    im = Image.new('RGB', (1920, 1080), (12, 14, 28))
-    d = ImageDraw.Draw(im)
-    d.rectangle([0, 760, 1920, 1080], fill=(60, 58, 56))  # forecourt
-    d.line([0, 760, 1920, 760], fill=INK, width=6)
-    d.rectangle([300, 300, 1400, 360], fill=(210, 205, 195), outline=INK, width=6)  # canopy
-    for x in (360, 1320):
-        d.rectangle([x, 360, x + 30, 760], fill=(150, 150, 150), outline=INK, width=4)  # canopy posts
-    for x in (640, 1000):
-        d.rectangle([x, 560, x + 90, 770], fill=(190, 60, 50), outline=INK, width=6)  # pumps
-        d.rectangle([x + 15, 590, x + 75, 640], fill=(220, 220, 200), outline=INK, width=3)
-    d.rectangle([1500, 450, 1880, 762], fill=(170, 160, 140), outline=INK, width=6)  # shop
-    d.rectangle([1560, 520, 1820, 640], fill=(255, 235, 170), outline=INK, width=5)  # lit window
-    return im
-
-
-def house(day: bool):
-    im = Image.new('RGB', (1920, 1080), (150, 175, 205) if day else (14, 18, 36))
-    d = ImageDraw.Draw(im)
-    d.rectangle([0, 800, 1920, 1080], fill=(190, 165, 120) if day else (80, 64, 48))  # sand
-    d.polygon([(860, 1080), (1060, 1080), (1000, 800), (920, 800)], fill=(170, 145, 100) if day else (66, 54, 40))  # sand track
-    d.rectangle([560, 420, 1360, 802], fill=(200, 185, 160) if day else (120, 110, 96), outline=INK, width=8)  # house
-    d.rectangle([900, 600, 1020, 802], fill=(110, 80, 56), outline=INK, width=6)  # door
-    d.rectangle([660, 520, 780, 640], fill=(60, 60, 66) if day else (255, 210, 120), outline=INK, width=6)  # window (lit at night)
-    d.rectangle([1140, 520, 1260, 640], fill=(60, 60, 66) if day else (30, 30, 36), outline=INK, width=6)  # window (dark)
-    d.rectangle([300, 700, 560, 800], fill=(180, 165, 140) if day else (100, 90, 78), outline=INK, width=5)  # low wall
-    d.line([380, 700, 340, 560], fill=INK, width=8)  # dead tree
-    d.line([360, 620, 300, 580], fill=INK, width=6)
-    return im
-
-
-def house_night():
-    """A small old one-storey house at the end of a sand track in a desert village at night: one window on the left
-    glowing warm yellow, the other dark, a plain wooden door in the middle, a low wall and a dead tree on the left,
-    stars."""
-    return house(False)
-
-
-def house_day():
-    """The same small old house by day: the paint peeling off in patches, both windows dusty and dark, the wooden door
-    grey and cracked, the garden dead, a dead tree, the low wall crumbling; harsh pale midday light."""
-    return house(True)
-
-
-def majlis_old():
-    """An old family majlis (sitting room) in the afternoon with the curtains drawn, seen straight-on: plain faded floor
-    cushions along the back wall, a worn carpet, a low wooden tray with a brass coffee pot (dallah) and small cups in the
-    middle, an EMPTY picture frame hanging on the wall in the middle (left empty on purpose), heavy curtains closed over
-    a window on the right with a thin line of daylight, one small lamp on the left."""
-    im = Image.new('RGB', (1920, 1080), (120, 96, 76))
-    d = ImageDraw.Draw(im)
-    d.rectangle([0, 880, 1920, 1080], fill=(110, 50, 44))  # carpet
-    d.rectangle([0, 690, 1920, 880], fill=(150, 120, 96), outline=INK, width=5)  # floor cushions
+    d.rectangle([0, 0, 1920, 120], fill=(90, 66, 44), outline=INK, width=6)  # ceiling beams
+    d.rectangle([0, 120, 1920, 860], fill=(196, 170, 130), outline=INK, width=6)  # back wall
+    d.rectangle([150, 380, 400, 862], fill=(16, 14, 14), outline=INK, width=10)  # the low doorway (dark corridor)
+    d.rectangle([130, 360, 420, 385], fill=(110, 76, 48), outline=INK, width=5)  # lintel
+    d.rectangle([620, 520, 1100, 640], fill=(150, 150, 150), outline=INK, width=6)  # sink counter
+    for y in (330, 420):
+        d.rectangle([620, y, 1100, y + 16], fill=(110, 76, 48), outline=INK, width=4)  # shelves
+        for x in range(640, 1080, 80):
+            d.ellipse([x, y - 40, x + 60, y], fill=(220, 215, 205), outline=INK, width=4)  # bowls
+    d.rectangle([1340, 260, 1860, 862], fill=(230, 140, 70), outline=INK, width=8)  # glass doors to the dusk
+    d.line([1600, 260, 1600, 862], fill=INK, width=8)
+    d.line([960, 120, 960, 230], fill=INK, width=5)
+    d.ellipse([890, 230, 1030, 330], fill=(250, 230, 180), outline=INK, width=5)  # paper lamp
+    d.rectangle([0, 860, 1920, 1080], fill=(190, 180, 120))  # tatami
     for x in range(0, 1920, 320):
-        d.rectangle([x + 10, 600, x + 300, 700], fill=(170, 140, 110), outline=INK, width=4)  # back cushions
-    d.rectangle([820, 230, 1100, 480], fill=(80, 64, 52), outline=INK, width=10)  # empty picture frame
-    d.rectangle([845, 255, 1075, 455], fill=(200, 190, 175))
-    d.rectangle([1440, 120, 1820, 600], fill=(90, 40, 36), outline=INK, width=6)  # curtains closed
-    d.line([1630, 120, 1630, 600], fill=(240, 220, 170), width=6)  # thin line of daylight
-    d.rectangle([140, 380, 220, 600], fill=(90, 70, 50), outline=INK, width=4)  # lamp stand
-    d.polygon([(110, 300), (250, 300), (220, 380), (140, 380)], fill=(240, 220, 160), outline=INK)  # lamp shade
-    d.rectangle([700, 900, 1220, 980], fill=(110, 80, 50), outline=INK, width=6)  # low tray
-    d.rectangle([900, 820, 960, 900], fill=(200, 160, 60), outline=INK, width=4)  # dallah
+        d.line([x, 860, x, 1080], fill=(120, 100, 60), width=5)
     return im
 
 
-def cemetery_day():
-    """A Gulf desert cemetery by day: flat pale sand, rows of small low plain grave stones (two stones per grave, no
-    writing on any of them), a low sand-coloured wall far away, a pale hazy sky, harsh light, empty and quiet; one grave
-    in the front middle, bigger and closer."""
-    im = Image.new('RGB', (1920, 1080), (200, 210, 220))
+def backroom_night():
+    """The back room at night, a small empty tatami room seen straight-on like a box: the back wall in the middle,
+    the side walls slanting in at left and right, tatami floor, a paper sliding door (shoji) in the RIGHT part of the
+    back wall, faintly lit from the corridor behind it, a small alcove with a hanging scroll (blank) on the left of
+    the back wall, a dim paper lamp on the floor; the room is empty."""
+    im = Image.new('RGB', (1920, 1080), (60, 52, 44))
     d = ImageDraw.Draw(im)
-    d.rectangle([0, 560, 1920, 1080], fill=(214, 196, 160))  # sand
-    d.rectangle([0, 520, 1920, 562], fill=(196, 176, 140), outline=INK, width=5)  # far wall
-    for row, (y, h, gap) in enumerate([(620, 26, 150), (700, 34, 190), (800, 44, 240)]):
-        for x in range(60 + row * 40, 1920, gap):
-            d.rectangle([x, y - h, x + 14, y], fill=(170, 160, 150), outline=INK, width=3)
-            d.rectangle([x + 70, y - h * 0.7, x + 82, y], fill=(170, 160, 150), outline=INK, width=3)
-    d.polygon([(700, 1000), (1220, 1000), (1180, 930), (740, 930)], fill=(200, 180, 140), outline=INK)  # the front grave mound
-    d.rectangle([920, 800, 1000, 940], fill=(190, 182, 172), outline=INK, width=5)  # its headstone (blank)
+    d.polygon([(0, 0), (1920, 0), (1600, 160), (320, 160)], fill=(46, 38, 32), outline=INK)  # ceiling
+    d.polygon([(0, 0), (320, 160), (320, 760), (0, 1080)], fill=(80, 70, 56), outline=INK)  # left wall
+    d.polygon([(1920, 0), (1600, 160), (1600, 760), (1920, 1080)], fill=(80, 70, 56), outline=INK)  # right wall
+    d.rectangle([320, 160, 1600, 760], fill=(110, 96, 74), outline=INK, width=6)  # back wall
+    d.polygon([(320, 760), (1600, 760), (1920, 1080), (0, 1080)], fill=(150, 140, 90), outline=INK)  # tatami floor
+    d.line([960, 760, 960, 1080], fill=(110, 100, 60), width=5)
+    d.line([160, 920, 1760, 920], fill=(110, 100, 60), width=5)
+    d.rectangle([1120, 250, 1500, 762], fill=(220, 205, 160), outline=INK, width=8)  # shoji door
+    for x in (1215, 1310, 1405):
+        d.line([x, 250, x, 762], fill=INK, width=4)
+    for y in range(330, 760, 90):
+        d.line([1120, y, 1500, y], fill=INK, width=4)
+    d.rectangle([420, 260, 700, 762], fill=(90, 78, 60), outline=INK, width=6)  # alcove
+    d.rectangle([500, 300, 620, 560], fill=(200, 190, 160), outline=INK, width=4)  # blank scroll
+    d.ellipse([200, 860, 300, 980], fill=(240, 210, 150), outline=INK, width=5)  # floor lamp
     return im
 
 
-SETS = {f.__name__: f for f in (bend_night, car_inside_night, station_night, house_night, house_day, majlis_old, cemetery_day)}
+def van_inside():
+    """Inside an old Japanese family van at dawn, drawn as a side cutaway like a doll's house: the van faces RIGHT;
+    the driver's seat and the steering wheel on the right, a long back bench seat on the left and middle, big side
+    windows across the top half with grey-blue dawn light and green paddies outside, the roof along the top."""
+    im = Image.new('RGB', (1920, 1080), (70, 72, 78))
+    d = ImageDraw.Draw(im)
+    d.rectangle([0, 0, 1920, 110], fill=(90, 90, 94), outline=INK, width=6)  # roof lining
+    d.rectangle([0, 110, 1920, 560], fill=(160, 175, 190), outline=INK, width=6)  # windows (dawn)
+    d.rectangle([0, 470, 1920, 560], fill=(90, 130, 90))  # paddies outside
+    for x in (560, 1260):
+        d.rectangle([x, 110, x + 40, 560], fill=(80, 80, 84), outline=INK, width=5)  # pillars
+    d.polygon([(1600, 110), (1920, 110), (1920, 560), (1740, 560)], fill=(170, 185, 200), outline=INK)  # windscreen
+    d.rectangle([0, 560, 1920, 1080], fill=(100, 98, 96), outline=INK, width=6)  # doors / body
+    d.rectangle([1560, 560, 1920, 760], fill=(60, 60, 62), outline=INK, width=6)  # dashboard
+    d.ellipse([1560, 520, 1720, 680], outline=INK, width=14)  # steering wheel
+    d.rectangle([1160, 520, 1280, 900], fill=(80, 84, 100), outline=INK, width=6)  # driver seat back
+    d.rectangle([1160, 820, 1500, 900], fill=(80, 84, 100), outline=INK, width=6)  # driver seat
+    d.rectangle([120, 520, 240, 900], fill=(80, 84, 100), outline=INK, width=6)  # bench back
+    d.rectangle([120, 820, 1000, 900], fill=(80, 84, 100), outline=INK, width=6)  # long bench seat
+    return im
+
+
+def station_day():
+    """A small country railway station in the mountains on a summer morning, front-on: a low concrete platform across
+    the bottom, a small wooden shelter with a bench on the left, a plain blank sign board on two posts (no writing),
+    the rails beyond the platform, green forested mountains and a hazy sky behind."""
+    im = Image.new('RGB', (1920, 1080), (180, 205, 225))
+    d = ImageDraw.Draw(im)
+    d.polygon([(0, 420), (600, 260), (1100, 400), (1600, 280), (1920, 380), (1920, 660), (0, 660)], fill=(70, 120, 80), outline=INK)
+    d.rectangle([0, 640, 1920, 720], fill=(120, 110, 100), outline=INK, width=5)  # rails bed
+    for y in (665, 695):
+        d.line([0, y, 1920, y], fill=(80, 80, 84), width=6)
+    d.rectangle([0, 720, 1920, 1080], fill=(170, 168, 160), outline=INK, width=6)  # platform
+    d.rectangle([0, 720, 1920, 742], fill=(220, 200, 90))  # platform edge line
+    d.rectangle([120, 470, 560, 500], fill=(90, 70, 50), outline=INK, width=6)  # shelter roof
+    for x in (150, 520):
+        d.rectangle([x, 500, x + 20, 880], fill=(110, 84, 60), outline=INK, width=4)
+    d.rectangle([200, 780, 500, 805], fill=(130, 96, 66), outline=INK, width=5)  # bench
+    d.rectangle([1300, 560, 1620, 660], fill=(240, 240, 235), outline=INK, width=6)  # blank sign
+    for x in (1330, 1580):
+        d.rectangle([x, 660, x + 14, 880], fill=(110, 110, 110), outline=INK, width=3)
+    return im
+
+
+SETS = {f.__name__: f for f in (apartment_night, village_day, river_day, yard_day, yard_night, kitchen_evening, backroom_night, van_inside, station_day)}
 
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)

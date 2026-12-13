@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Background plates for the stick-figure "The Rake": a rough code layout of the empty set is
+"""Background plates for the stick-figure "Eight Feet Tall": a rough code layout of the empty set is
 repainted by the image model in the look of the earlier stick-figure films (The Missing Passenger).
 Characters are NOT in the plates - they are drawn and animated in code on top.
 
-    .venv/bin/python scripts/images/stick_plates.py <set> [--model gpt-image-1-mini] [--quality low|medium|high] [--tag x]
+    .venv/bin/python scripts/images/stick_plates.py <set> [--model gpt-image-2.5-flare] [--quality low|medium|high] [--tag x]
 
 Costs go to logs/image_costs.jsonl (same ledger and budget guard as restyle.py; IMAGE_BUDGET_USD).
 """
@@ -30,31 +30,43 @@ STYLE = (
 )
 EMPTY = ' EMPTY SCENE: no people, no creatures, no animals, no text, no letters, no numbers, no signs.'
 SETS = {
-    'bend_night': 'A lonely two-lane desert road at night, seen from the side: the road runs across the lower part of the picture and curves '
-                  'away into the dark on the RIGHT; at the bend on the right stands a tall old electricity pylon made of steel lattice, broken '
-                  'and leaning, its wires hanging loose; soft sand at the road\'s edge in the foreground, low dunes, a huge sky full of stars, '
-                  'no moon, deep blue darkness. Lonely and eerie.' + EMPTY,
-    'car_inside_night': 'Inside a 2010s family car at night, drawn as a side cutaway like a doll\'s house (we see in through the missing side): '
-                        'the car faces RIGHT; the dashboard and steering wheel on the right, the driver\'s front seat in the middle-right, the '
-                        'back seat bench on the left, dark side windows across the top half showing the black desert night and stars outside, '
-                        'a rear-view mirror hanging at the top of the windscreen on the right, the roof along the top. Dim blue dashboard glow.' + EMPTY,
-    'station_night': 'A small, lonely petrol station in the Kuwaiti desert at night, seen from the side: a flat canopy with bright white strip '
-                     'lights over two old red fuel pumps in the middle, a small shop on the right with a warm lit window, an oil-stained concrete '
-                     'forecourt, the black desert all around, a few stars. The only light for miles.' + EMPTY,
-    'house_night': 'A small, old, one-storey Gulf village house at the end of a sand track in the desert at night, seen straight-on: one '
-                   'window on the left glowing warm yellow, the other window dark, a plain wooden door in the middle, a low wall and a dead tree '
-                   'on the left, sand all around, a sky full of stars. Quiet, sad, waiting.' + EMPTY,
-    'house_day': 'The same small, old, one-storey Gulf village house by day, seen straight-on: the pale paint peeling off in patches, both '
-                 'windows dusty and dark, the wooden door grey and cracked, a dead garden, a dead tree and a crumbling low wall on the left, '
-                 'a sand track leading to the door, harsh pale midday light, a hazy sky. Abandoned-looking but lived in.' + EMPTY,
-    'majlis_old': 'An old family majlis (sitting room) in a Gulf house in the afternoon with the curtains drawn, seen straight-on like a '
-                  'stage set: plain faded floor cushions along the back wall, a worn red carpet, a low wooden tray in the middle with a brass '
-                  'Arabic coffee pot (dallah) and small cups, an EMPTY picture frame hanging on the wall in the middle (the frame is empty, '
-                  'just a pale blank inside), heavy dark red curtains closed over a window on the right with one thin bright line of daylight, '
-                  'one small lamp on the left. Dim, warm, still, sad.' + EMPTY,
-    'cemetery_day': 'A Gulf desert cemetery by day, seen straight-on: flat pale sand, rows of small, low, plain grave stones (two small stones '
-                    'per grave, no writing on any of them), a low sand-coloured wall far away, a pale hazy sky, harsh white light, empty and '
-                    'quiet; one grave in the front middle is closer and bigger, with a small blank headstone.' + EMPTY,
+    'apartment_night': 'A small, plain city apartment room in Japan at night, seen straight-on like a stage set: a LOW plain ceiling across the '
+                       'top of the picture with a clear edge where it meets the wall; a bare, pale, empty back wall across the left and middle '
+                       '(nothing hanging on it - it must stay plain, a shadow will fall on it); a window on the right with a night city of '
+                       'tall buildings and a few lit windows; a plain wooden desk in the middle with a small drawer and a bent-arm desk lamp '
+                       '(switched off); a simple wooden chair on the left of the desk; a wooden floor. Quiet, lonely, late at night.' + EMPTY,
+    'village_day': 'A small mountain village in rural Japan on a bright summer day, seen straight-on: green rice paddies in the foreground and '
+                   'the middle, a narrow pale country road crossing the whole picture from left to right, three old wooden farmhouses with '
+                   'dark grey tiled roofs in the middle distance, a wooden electricity pole with wires on the right, steep forested green '
+                   'mountains behind, a blue summer sky with big white clouds. Peaceful, hot, green.' + EMPTY,
+    'river_day': 'A shallow mountain river in rural Japan on a summer morning, seen straight-on: the near bank of grass and round grey stones '
+                 'across the bottom, the clear river across the middle with gentle ripples, the FAR bank covered in a thick band of tall '
+                 'reeds and pampas grasses, green trees and a forested mountain behind, a soft pale morning sky.' + EMPTY,
+    'yard_day': 'The yard of an old Japanese farmhouse on a hot summer afternoon, seen straight-on: on the LEFT the old wooden house with a dark '
+                'grey tiled roof, paper sliding doors and a raised wooden porch (engawa) with a dark low space underneath it; a yard of '
+                'packed pale earth across the bottom; along the back on the right a very TALL, thick, neatly trimmed green hedge, far taller '
+                'than a grown man, with ONE narrow dark gap in it; a bright summer sky above the hedge.' + EMPTY,
+    'yard_night': 'The same yard of the old Japanese farmhouse at night, seen straight-on: on the LEFT the old wooden house, its paper sliding '
+                  'doors glowing warm yellow from inside, the raised wooden porch with a black space underneath; the yard of packed earth '
+                  'across the bottom; along the back on the right the very TALL thick hedge, black-green in the dark, far taller than a man, '
+                  'with one narrow pitch-black gap in it; a deep blue night sky with stars above the hedge. Still and eerie.' + EMPTY,
+    'kitchen_evening': 'The old kitchen and dining room of a Japanese farmhouse in the evening, seen straight-on like a stage set: dark wooden '
+                       'ceiling beams, a plain plaster back wall, a LOW wooden doorway on the left opening into a dark corridor, a stone sink '
+                       'counter and wooden shelves of white rice bowls at the back, glass sliding doors on the right open onto the porch and '
+                       'an orange dusk sky, a round paper lamp hanging in the middle, tatami mats on the floor. Warm, old, homely.' + EMPTY,
+    'backroom_night': 'A small, empty back room of an old Japanese house at night, seen straight-on like the inside of a box: the back wall in '
+                      'the middle, the side walls slanting in on the left and right, a dark wooden ceiling, a tatami mat floor, a paper sliding '
+                      'door (shoji) in the RIGHT part of the back wall, faintly lit yellow from the corridor behind it; a small alcove on the '
+                      'left of the back wall with a blank hanging scroll; a small dim paper lamp on the floor in the front left corner. '
+                      'Dark, quiet, frightening.' + EMPTY,
+    'van_inside': 'Inside an old Japanese family van at dawn, drawn as a side cutaway like a doll\'s house (we see in through the missing side): '
+                  'the van faces RIGHT; the dashboard and steering wheel on the right, the driver\'s seat in the middle-right, a long back '
+                  'bench seat on the left and middle, big side windows across the top half showing a grey-blue dawn sky and green rice '
+                  'paddies outside, the roof along the top. Cold grey morning light.' + EMPTY,
+    'station_day': 'A small country railway station in the mountains of Japan on a summer morning, seen straight-on: a low concrete platform '
+                   'across the bottom with a yellow safety line along its edge, a small wooden shelter with a bench on the left, a plain '
+                   'white sign board on two posts with NOTHING written on it, the rails beyond the platform, green forested mountains and '
+                   'a hazy sky behind. Quiet and empty.' + EMPTY,
 }
 
 
@@ -62,7 +74,7 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument('sets', nargs='+')
     ap.add_argument('--workers', type=int, default=4)
-    ap.add_argument('--model', default='gpt-image-1-mini')
+    ap.add_argument('--model', default='gpt-image-2.5-flare')
     ap.add_argument('--quality', default='medium')
     ap.add_argument('--tag', default='')
     a = ap.parse_args()
