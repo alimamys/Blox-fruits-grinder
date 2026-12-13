@@ -2,16 +2,16 @@ import React from 'react';
 import {Composition} from 'remotion';
 import {FPS, HEIGHT, TIMELINE, TIMELINE_FULL, WIDTH} from './data/timeline';
 import {DEFAULT_SETTINGS} from './data/settings';
-import {DesertRoad} from './DesertRoad';
+import {EightFeet} from './EightFeet';
 import {Sheet, SHEET_FRAMES} from './dev/Sheet';
 import {Thumb} from './dev/Thumbs';
 
 export const RemotionRoot: React.FC = () => (
 	<>
-		{/* Main composition: the ~10 minute YouTube cut, timed from the real voice files. */}
+		{/* Main composition: the ~7.5 minute YouTube cut, timed from the real voice files. */}
 		<Composition
-			id="DesertRoad"
-			component={DesertRoad}
+			id="EightFeet"
+			component={EightFeet}
 			durationInFrames={TIMELINE.totalFrames}
 			fps={FPS}
 			width={WIDTH}
@@ -20,8 +20,8 @@ export const RemotionRoot: React.FC = () => (
 		/>
 		{/* Every line at its written pacing. */}
 		<Composition
-			id="DesertRoadFull"
-			component={DesertRoad}
+			id="EightFeetFull"
+			component={EightFeet}
 			durationInFrames={TIMELINE_FULL.totalFrames}
 			fps={FPS}
 			width={WIDTH}

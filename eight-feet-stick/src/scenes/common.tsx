@@ -1,256 +1,317 @@
-// Shared set-ups of "The Girl on the Desert Road": the title card, the people inside the car (Faisal at the wheel, Mariam
-// on the back seat, the desert sliding past the windows), Mariam's photograph in her mother's frame, the gravestone
-// close-up, and the rear-view mirror close-up.
+// Shared set-ups of "Eight Feet Tall": the title card, Kenta at his desk in the apartment (the lamp, his shadow on the
+// wall - and, at the end, the stand), Grandpa's letter close-up, the back room (the salt, the clock, the boy, the paper
+// door and the shadow on it), the van inside (the uncles, the blanket, the fields going past), the hat over the hedge.
 import React from 'react';
-import {AbsoluteFill, Img, staticFile} from 'remotion';
-import {Faisal, JACKET, Mariam, YoungFaisal} from '../components/characters/Cast';
-import type {ArmSpec} from '../components/characters/StickPerson';
+import {AbsoluteFill} from 'remotion';
+import {Boy, Grandpa, Kenta, Uncle1, Uncle2} from '../components/characters/Cast';
 import {Person} from '../stick/goat';
-import {clamp01, GEO, plateFilter, type Light} from '../stick/kit';
-import {Crack, FoldedJacket} from '../stick/props';
+import {clamp01, GEO, lerp, ramp, Tint} from '../stick/kit';
+import {AsShadow, Blanket, Buddha, Charm, Clock, Envelope, Hat, Her, OpenDrawer, PRAY, SaltBowl, Stretch} from '../stick/eight';
+import {Glow} from '../stick/props';
 import {FONT} from '../utils/fonts';
+import {wobLine} from '../utils/rough';
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 type PP = Record<string, any>;
 
-/** the date on her stone (and of the night he hit her) */
-export const DATE_AR = '١٤ يناير ١٩٩٩';
-export const DATE_EN = '14 JANUARY 1999';
-
 // ---------------------------------------------------------------------------------------------------- title
-/** THE GIRL ON THE DESERT ROAD - white on black, a pair of headlights far away on the road */
+/** EIGHT FEET TALL - white on black; under it a black hedge line and a white hat gliding slowly along the top */
 export const TitleCard: React.FC<{f: number; d: number}> = ({f, d}) => {
 	const o = clamp01((f - 3) / 10) * clamp01((d - f) / 10);
 	const k = f / Math.max(1, d);
 	return (
 		<AbsoluteFill style={{background: '#000', alignItems: 'center', justifyContent: 'center'}}>
 			<svg viewBox="0 0 1920 1080" width={1920} height={1080} style={{position: 'absolute', inset: 0, opacity: o}}>
-				<path d="M0,900 L1920,900" stroke="#1b1d22" strokeWidth={6} />
-				{[0, 1].map((i) => (
-					<circle key={i} cx={940 + i * 40 + k * 30} cy={890} r={5 + k * 4} fill="#fff4c8" opacity={0.85} />
-				))}
-				<ellipse cx={960 + k * 30} cy={890} rx={160 + k * 60} ry={18} fill="#fff4c8" opacity={0.08} />
+				<rect x={0} y={860} width={1920} height={220} fill="#0b120d" />
+				<path d="M0,862 Q480,852 960,860 T1920,858" stroke="#1d2a20" strokeWidth={6} fill="none" />
+				<Hat cx={600 + k * 260} cy={846} w={170} frame={f} color="#e9e6dd" />
 			</svg>
-			<div style={{opacity: o, textAlign: 'center', color: '#efe7d6'}}>
-				<div style={{fontFamily: FONT.marker, fontSize: 118, letterSpacing: 6, textShadow: '0 8px 0 #000'}}>THE GIRL ON THE DESERT ROAD</div>
-				<div style={{fontFamily: '"DejaVu Sans", "FreeSerif", sans-serif', fontSize: 62, marginTop: 8, color: '#cfd6e2', direction: 'rtl'}}>فتاة الطريق الصحراوي</div>
+			<div style={{opacity: o, textAlign: 'center', color: '#efe9dc', marginTop: -80}}>
+				<div style={{fontFamily: FONT.marker, fontSize: 150, letterSpacing: 8, textShadow: '0 8px 0 #000'}}>EIGHT FEET TALL</div>
 			</div>
 		</AbsoluteFill>
 	);
 };
 
-// ---------------------------------------------------------------------------------------------------- in the car
-const C = GEO.car;
-/** the desert sliding past the car's side windows (clipped to them): a dark dune line and a pole now and then */
-export const Passing: React.FC<{t: number; speed?: number}> = ({t, speed = 1}) => {
-	const off = (t * 520 * speed) % 1920;
-	// the window glass only - the headrests that stand in front of the windows are left out
-	const wins: Array<readonly [number, number, number, number]> = [
-		[60, 220, 630, 410],
-		[330, 410, 630, 500],
-		[700, 220, 945, 500],
-		[945, 220, 1075, 365],
-		[1075, 220, 1350, 500],
-	];
-	return (
-		<g>
-			<defs>
-				<clipPath id="carwins">
-					{wins.map(([x0, y0, x1, y1], i) => (
-						<rect key={i} x={x0} y={y0} width={x1 - x0} height={y1 - y0} />
-					))}
-				</clipPath>
-			</defs>
-			<g clipPath="url(#carwins)">
-				{[-1920, 0, 1920].map((dx) => {
-					const x = dx + off;
-					return (
-						<g key={dx}>
-							<path d={`M${x - 1920},470 Q${x - 1500},420 ${x - 1100},460 T${x - 300},450 T${x + 400},465 L${x + 400},520 L${x - 1920},520 Z`} fill="#0a0d18" opacity={0.85} />
-							<rect x={x - 700} y={330} width={10} height={160} fill="#0a0d18" opacity={0.8} />
-						</g>
-					);
-				})}
-			</g>
-		</g>
-	);
-};
-
-/** a cut-out of a plate drawn OVER the characters (in world coordinates), with the plate's own light: the seat cushions
- *  and the door panels in front of the people sitting in the car */
-export const PlateCut: React.FC<{set: string; light: Light; rects: Array<[number, number, number, number]>; id: string}> = ({set, light, rects, id}) => (
+// ---------------------------------------------------------------------------------------------------- the apartment
+const A = GEO.apt;
+export const KS = 1.85; // Kenta's scale in the apartment
+export const KX = 600; // where he sits
+const SEAT_H = (A.floor - A.seat) / KS;
+const LAMP = A.lamp;
+/** the wall the lamp throws his shadow on (clip) */
+const WALL = [0, A.ceiling + 4, 1350, 858] as const;
+/** the shadow of whatever `children` draws, thrown by the desk lamp onto the wall behind (m = how much bigger) */
+export const LampShadow: React.FC<{m?: number; alpha?: number; children: React.ReactNode; id: string; ceiling?: boolean; dx?: number}> = ({m = 1.22, alpha = 0.42, children, id, ceiling = false, dx = 0}) => (
 	<g>
 		<defs>
-			<clipPath id={`pc_${id}`}>
-				{rects.map(([x0, y0, x1, y1], i) => (
-					<rect key={i} x={x0} y={y0} width={x1 - x0} height={y1 - y0} />
-				))}
+			<clipPath id={`wall_${id}`}>
+				<rect x={WALL[0]} y={ceiling ? 0 : WALL[1]} width={WALL[2] - WALL[0]} height={WALL[3] - (ceiling ? 0 : WALL[1])} />
 			</clipPath>
 		</defs>
-		<image href={staticFile(`plates/${set}.jpg`)} x={0} y={0} width={1920} height={1080} clipPath={`url(#pc_${id})`} filter={plateFilter(light)} />
+		<g clipPath={`url(#wall_${id})`}>
+			<AsShadow alpha={alpha} blur={5}>
+				<g transform={`translate(${dx} 0) translate(${LAMP[0]} ${LAMP[1]}) scale(${m}) translate(${-LAMP[0]} ${-LAMP[1]})`}>{children}</g>
+			</AsShadow>
+		</g>
 	</g>
 );
 
-/** Faisal (or young Faisal) at the wheel, side-on facing the windscreen: on the seat cushion, legs down into the footwell,
- *  hands on the wheel. A `turn` in `p` turns only his face (looking back at Mariam); the body stays facing the road. */
-export const Driver: React.FC<{f: number; young?: boolean; p?: PP; jacket?: boolean}> = ({f, young = false, p = {}, jacket = true}) => {
-	const Is = young ? YoungFaisal : Faisal;
-	const wheel: ArmSpec = {l: [70, 35], r: [78, 22]};
-	const {turn, ...rest} = p;
-	const headTurn = turn === undefined ? undefined : turn < 0.5 ? -0.7 : turn;
-	return (
-		<Person is={Is} name={young ? 'young' : 'faisal'} x={C.front[0]} y={C.front[1]} s={2.6} pose="sit" seatH={67} reach={[75, 60]} frame={f} turn={0.75} headTurn={headTurn} look={[1, 0]} arms={wheel} open={!young && jacket ? JACKET : undefined} edge overlapOk {...rest} />
+/**
+ * Kenta at his desk at night, side-on facing the desk, the lamp on. `letter`: none / the envelope / the open letter in
+ * his hands. `drawer` 0..1 pulls the drawer out. `stand` (seconds since he began to stand; undefined = seated): he gets
+ * up, then keeps getting taller until his head bends against the ceiling, and the shadow on the wall wears a wide hat.
+ */
+export const AtDesk: React.FC<{f: number; t: number; p?: PP; letter?: 'none' | 'envelope' | 'open' | 'down'; open?: number; drawer?: number; stand?: number; shadowHat?: number}> = ({f, t, p = {}, letter = 'none', open = 0, drawer = 0, stand, shadowHat = 0}) => {
+	const standing = stand !== undefined && stand > 0.35;
+	// the stand: up from the chair (0..0.6 s), then taller and taller (0.6..3.2 s), head bending at the ceiling
+	const st = stand ?? 0;
+	const rise = ramp(st, 0, 0.6);
+	const grow = ramp(st, 0.7, 3.3);
+	const x = lerp(KX, KX + 70, rise);
+	const E = grow * 300;
+	// head top would pass the ceiling: bend the neck and lean the body forward
+	const over = Math.max(0, A.floor - 300 * KS - E - A.ceiling + 10);
+	const bendK = clamp01((E - (A.floor - A.ceiling - 300 * KS - 6)) / 90);
+	const lean = 18 * bendK;
+	const tilt = 34 * bendK;
+	void over;
+	const hand: PP = letter === 'open' ? {arms: {l: [40, -78], r: [44, -70]}} : letter === 'envelope' ? {arms: {l: [62, -6], r: [58, 4]}} : {arms: 'lap'};
+	const body = standing ? (
+		<Stretch x={x} y={A.floor} s={KS} e={E} split={84}>
+			<Kenta x={x} y={A.floor} s={KS} frame={f} turn={0.55} look={[0.6, 0.4]} arms="down" lean={lean} tilt={tilt} {...p} />
+		</Stretch>
+	) : (
+		<Kenta x={KX} y={A.floor} s={KS} pose="sit" seatH={SEAT_H} frame={f} turn={0.75} look={[1, 0.25]} {...hand} {...p} />
 	);
-};
-
-/** Mariam on the back seat, side-on facing forward, feet on the floor, hands in her lap (in his jacket once he has given it) */
-export const BackSeat: React.FC<{f: number; p?: PP; jacket?: boolean}> = ({f, p = {}, jacket = true}) => {
-	const {turn, ...rest} = p;
-	return <Person is={Mariam} name="mariam" x={C.back[0]} y={C.back[1]} s={2.15} pose="sit" seatH={72} reach={[72, 63]} frame={f} turn={0.75} headTurn={turn} look={[0.6, -0.1]} arms="lap" open={jacket ? JACKET : undefined} edge overlapOk {...rest} />;
-};
-
-/** both of them in the car (either can be left out) and the desert sliding past the windows */
-export const InCar: React.FC<{f: number; t: number; light?: Light; driver?: PP | null; back?: PP | null; young?: boolean; speed?: number; jacketOn?: 'driver' | 'mariam' | 'none'}> = ({f, t, driver = {}, back = {}, young = false, speed = 1, jacketOn = 'mariam'}) => (
-	<g>
-		{speed > 0 ? <Passing t={t} speed={speed} /> : null}
-		{back ? <BackSeat f={f} p={back} jacket={jacketOn === 'mariam'} /> : null}
-		{driver ? <Driver f={f} young={young} p={driver} jacket={jacketOn === 'driver'} /> : null}
-	</g>
-);
-
-/** the crack across the windscreen of the old car (flashback), k 0..1 */
-export const WindscreenCrack: React.FC<{k: number}> = ({k}) => (k > 0 ? <Crack x={1760} y={330} s={1.1} k={k} /> : null);
-
-// ---------------------------------------------------------------------------------------------------- the photograph
-/** Mariam's photograph in her mother's frame: head and shoulders, white dress, faded to sepia */
-export const Photo: React.FC<{f: number; k?: number}> = ({f, k = 1}) => {
-	const [x0, y0, x1, y1] = GEO.majlis.frame;
-	const w = x1 - x0;
-	const h = y1 - y0;
+	// where the head is (for the shadow's hat)
+	const headX = x + Math.sin((lean * Math.PI) / 180) * (140 * KS) + 20 * bendK;
+	const headY = A.floor - 262 * KS - E + bendK * 40;
 	return (
-		<g opacity={k}>
-			<defs>
-				<clipPath id="photoclip">
-					<rect x={x0} y={y0} width={w} height={h} />
-				</clipPath>
-				<filter id="sepia" x="0" y="0" width="1" height="1">
-					<feColorMatrix type="matrix" values="0.39 0.77 0.19 0 0  0.35 0.69 0.17 0 0  0.27 0.53 0.13 0 0  0 0 0 1 0" />
-				</filter>
-			</defs>
-			<rect x={x0} y={y0} width={w} height={h} fill="#c9b79a" />
-			<g clipPath="url(#photoclip)">
-				<g filter="url(#sepia)">
-					<rect x={x0} y={y0} width={w} height={h} fill="#b8b2a6" />
-					<Person is={Mariam} name="photo" x={(x0 + x1) / 2} y={y0 + 500} s={1.6} frame={f} idle={false} arms="down" mouth="faint" noqa />
+		<g>
+			<Glow cx={LAMP[0]} cy={LAMP[1] + 30} r={520} color="#ffd59a" k={0.55} />
+			<LampShadow id="desk" m={standing ? 1.0 : 1.22} dx={standing ? -300 * ramp(st, 0.3, 1.6) : 0} ceiling={standing}>
+				{body}
+				{shadowHat > 0 ? <g opacity={shadowHat}><Hat cx={headX - 6} cy={headY - 30 * (1 - bendK * 0.4)} w={260} frame={f} tilt={tilt * 0.7} /></g> : null}
+			</LampShadow>
+			<OpenDrawer r={[990, 703, 1130, 773]} k={drawer} frame={f} />
+			{letter === 'envelope' ? <Envelope x={850} y={668} s={1.2} frame={f} open={open} /> : null}
+			{letter === 'down' ? (
+				<g>
+					<Envelope x={940} y={670} s={1.1} frame={f} open={1} />
+					<path d="M780,676 L900,672 L905,664 L784,668 Z" fill="#f2ecdc" stroke="#141414" strokeWidth={3} />
 				</g>
-			</g>
-			<rect x={x0} y={y0} width={w} height={h} fill="#e8d9b8" opacity={0.18} />
+			) : null}
+			<Tint>{body}</Tint>
+			{letter === 'open' ? <path d="M790,560 L880,548 L888,640 L800,650 Z" fill="#f2ecdc" stroke="#141414" strokeWidth={4} /> : null}
+			{/* the lamp switched on */}
+			<path d="M1005,588 L1095,588 L1112,604 L990,604 Z" fill="#ffe6a8" opacity={0.85} />
 		</g>
 	);
 };
 
-// ---------------------------------------------------------------------------------------------------- the stone
-/** her gravestone, close: a plain stone in the sand, "مريم" and the date cut into it; his jacket folded on the grave;
- *  `zoom` 0..1 pushes in on the date; an English strip translates it */
-export const GraveClose: React.FC<{f: number; d: number; zoom?: number; jacket?: boolean}> = ({f, d, zoom = 0, jacket = true}) => {
-	const z = 1 + 0.9 * zoom;
-	const tr = clamp01((f - 20) / 10) * clamp01((d - f) / 8);
+// ---------------------------------------------------------------------------------------------------- the letter
+/** Grandpa's letter, close: old paper filling the frame, written top to bottom in brush strokes (Japanese, right to
+ *  left); k = how far the camera has drifted down the page; unfold 0..1 opens it out of its folds */
+export const LetterPage: React.FC<{f: number; d: number; k?: number; unfold?: number}> = ({f, d, k = 0, unfold = 1}) => {
+	const o = clamp01(f / 6) * clamp01((d - f) / 6);
+	const cols = 15;
+	const fold = 1 - unfold;
 	return (
-		<AbsoluteFill style={{background: 'linear-gradient(180deg, #d9c9a4 0%, #d2bf96 60%, #c8b38a 100%)', overflow: 'hidden'}}>
-			<div style={{position: 'absolute', inset: 0, transform: `scale(${z})`, transformOrigin: '50% 58%'}}>
-				<svg viewBox="0 0 1920 1080" width={1920} height={1080}>
-					{Array.from({length: 40}, (_, i) => (
-						<path key={i} d={`M${(i * 233) % 1920},${(i * 131) % 1080} q40,-8 80,0`} stroke="#bba67c" strokeWidth={3} fill="none" opacity={0.55} />
-					))}
-					<ellipse cx={960} cy={1000} rx={700} ry={60} fill="#b9a47a" opacity={0.6} />
-					<path d="M720,980 L720,300 Q720,250 770,250 L1150,250 Q1200,250 1200,300 L1200,980 Z" fill="#cbc3b4" stroke="#141414" strokeWidth={8} />
-					<path d="M740,960 L740,310 Q740,272 776,272 L1144,272 Q1180,272 1180,310 L1180,960" fill="none" stroke="#b5ac9c" strokeWidth={6} />
-					<text x={960} y={520} textAnchor="middle" style={{fontFamily: FONT.arBody, fontSize: 150, fill: '#6b6356'}} direction="rtl">
-						مريم
-					</text>
-					<text x={960} y={700} textAnchor="middle" style={{fontFamily: FONT.arBody, fontSize: 74, fill: '#6b6356'}} direction="rtl">
-						{DATE_AR}
-					</text>
-					{jacket ? <FoldedJacket x={960} y={1040} s={2.2} /> : null}
-				</svg>
-			</div>
-			<div style={{position: 'absolute', left: 0, right: 0, top: 70, display: 'flex', justifyContent: 'center', opacity: tr}}>
-				<div style={{background: 'rgba(10,9,8,0.78)', padding: '10px 24px', borderRadius: 6, borderLeft: '6px solid #d9b24a'}}>
-					<div style={{fontFamily: FONT.ui, fontSize: 36, color: '#f4efe4', fontWeight: 700, letterSpacing: 4}}>MARIAM · {DATE_EN}</div>
-				</div>
-			</div>
-		</AbsoluteFill>
-	);
-};
-
-// ---------------------------------------------------------------------------------------------------- the mirror
-/** the rear-view mirror, close: 'empty' - the back seat with his jacket folded on it and nobody there; 'road' - the
- *  dark road behind the speeding car, and something white lying on it, getting smaller */
-export const MirrorClose: React.FC<{f: number; d: number; kind: 'empty' | 'road'}> = ({f, d, kind}) => {
-	const k = f / Math.max(1, d);
-	return (
-		<AbsoluteFill style={{background: '#06070c', overflow: 'hidden'}}>
-			<Img src={staticFile('plates/car_inside_night.jpg')} style={{position: 'absolute', left: -1700, top: -300, width: 3840, height: 2160, filter: 'blur(8px) brightness(0.45)'}} />
+		<AbsoluteFill style={{background: '#1a120c', overflow: 'hidden', opacity: o}}>
 			<svg viewBox="0 0 1920 1080" width={1920} height={1080} style={{position: 'absolute', inset: 0}}>
 				<defs>
-					<clipPath id="mirrorclip">
-						<rect x={410} y={300} width={1100} height={420} rx={70} />
-					</clipPath>
+					<radialGradient id="lampOnPaper" cx="0.7" cy="0.2" r="0.9">
+						<stop offset="0" stopColor="#ffe2a8" stopOpacity={0.35} />
+						<stop offset="1" stopColor="#000" stopOpacity={0.35} />
+					</radialGradient>
 				</defs>
-				<rect x={940} y={0} width={40} height={310} fill="#26282e" stroke="#141414" strokeWidth={6} />
-				<rect x={390} y={280} width={1140} height={460} rx={86} fill="#1c1d22" stroke="#141414" strokeWidth={10} />
-				<g clipPath="url(#mirrorclip)">
-					{kind === 'empty' ? (
-						<g>
-							{/* the back seat, mirrored: plate region around (380, 665) scaled 0.9 into the middle of the mirror */}
-							<g transform="translate(960 510) scale(-0.9 0.9) translate(-380 -665)">
-								<image href={staticFile('plates/car_inside_night.jpg')} x={0} y={0} width={1920} height={1080} />
-							</g>
-							<FoldedJacket x={924} y={640} s={1.15} />
-							<rect x={410} y={300} width={1100} height={420} fill="#9fb2d0" opacity={0.08} />
-						</g>
-					) : (
-						<g>
-							<rect x={410} y={300} width={1100} height={420} fill="#05060a" />
-							<path d={`M960,${520 - 20 * k} L560,720 L1360,720 Z`} fill="#15161b" />
-							<ellipse cx={960} cy={700} rx={480} ry={60} fill="#ff2a1a" opacity={0.18} />
-							<ellipse cx={960 - 6 * k} cy={540 + 40 * (1 - k)} rx={36 * (1 - 0.6 * k)} ry={10 * (1 - 0.6 * k)} fill="#efeae0" opacity={0.85 - 0.3 * k} />
-						</g>
-					)}
-					<path d="M420,310 L640,310 L520,720 L420,720 Z" fill="#ffffff" opacity={0.05} />
+				<g transform={`translate(960 ${560 - k * 120}) scale(${1 - fold * 0.35} ${1 - fold * 0.7}) rotate(${-3 + fold * 6}) translate(-960 -560)`}>
+					<path d="M300,40 L1620,60 L1640,1100 L280,1090 Z" fill="#efe4c8" stroke="#141414" strokeWidth={8} />
+					<path d="M300,370 L1625,385 M290,730 L1632,742" stroke="#d6c8a4" strokeWidth={5} />
+						{Array.from({length: cols}, (_, c) => {
+							const x = 1540 - c * 84;
+							const n = 13 - ((c * 5) % 4);
+							return (
+								<g key={c}>
+									{Array.from({length: n}, (_, i) => {
+										const y = 100 + i * 70;
+										const sd = c * 97 + i * 13 + 7;
+										// a brush-written character: three to five short strokes in a small square
+										const k = 3 + (sd % 3);
+										return (
+											<g key={i}>
+												{Array.from({length: k}, (_, m) => {
+													const h = (q: number) => ((sd * (m + 3) * q) % 17) / 17;
+													const kind = (sd + m * 3) % 4;
+													const x0 = x - 24 + h(5) * 20;
+													const y0 = y + h(7) * 26;
+													const dd = kind === 0 ? [x0, y0, x0 + 32, y0 + 2] : kind === 1 ? [x0 + 10, y0 - 4, x0 + 12, y0 + 36] : kind === 2 ? [x0 + 24, y0, x0 + 2, y0 + 28] : [x0, y0 + 4, x0 + 26, y0 + 30];
+													return <path key={m} d={wobLine(dd[0], dd[1], dd[2], dd[3], sd + m, 1.5, 2)} stroke="#1c1713" strokeWidth={6 + (m % 2) * 2} strokeLinecap="round" fill="none" opacity={0.88} />;
+												})}
+											</g>
+										);
+									})}
+								</g>
+							);
+						})}
 				</g>
+				<rect x={0} y={0} width={1920} height={1080} fill="url(#lampOnPaper)" />
 			</svg>
 		</AbsoluteFill>
 	);
 };
 
-// ---------------------------------------------------------------------------------------------------- the car, outside
-/** what shows in the car's side windows from outside (car-local coordinates of props.Car): Faisal's head at the wheel,
- *  Mariam's pale face on the back seat, and her hand pressed flat on the glass */
-export const CarHeads: React.FC<{f: number; driver?: PP | null; back?: PP | null; young?: boolean; hand?: number}> = ({f, driver = {}, back = null, young = false, hand = 0}) => {
-	const D = young ? YoungFaisal : Faisal;
+// ---------------------------------------------------------------------------------------------------- the back room
+const R = GEO.room;
+export const BOY_ROOM = {x: R.middle[0], y: R.middle[1], s: 2.0};
+/**
+ * The back room: the four bowls of salt (salt 0..1 = how black), the wall clock, the floor lamp, the paper charm on the
+ * door, the boy in the middle with the Buddha (and his shadow on the back wall from the lamp; shadowHat 0..1 puts a
+ * hat on it). Leave the boy out with boy={null}.
+ */
+export const BackRoom: React.FC<{f: number; salt?: number; bowls?: number; clock?: [number, number]; charm?: number; buddha?: boolean; boy?: PP | null; shadowHat?: number; shadowGrow?: number; lampK?: number}> = ({f, salt = 0, bowls = 4, clock, charm = 1, buddha = true, boy = {}, shadowHat = 0, shadowGrow = 0, lampK = 1}) => {
+	const B = BOY_ROOM;
+	// his shadow from the floor lamp, on the bare back wall between the alcove and the paper door (never on the door)
+	const SX = 905;
+	const SY = R.wall[3] + 4;
+	const SS = 1.9;
+	const grow = shadowGrow * 300;
 	return (
 		<g>
-			<rect x={-250} y={-280} width={430} height={140} fill="#0b0d14" />
-			{/* head and shoulders through the side windows, at the same scale as the people standing outside (the window
-			    clips the rest): Faisal at the wheel, Mariam a little smaller in the back */}
-			{driver ? <D x={70} y={62} s={1.05} frame={f} turn={0.6} look={[1, 0]} arms="down" {...driver} /> : null}
-			{back ? <Mariam x={-135} y={36} s={0.92} frame={f} turn={0.2} look={[0.3, 0]} arms="down" {...back} /> : null}
-			{hand > 0 ? (
-				<g opacity={hand} transform="translate(-175 -200) scale(1.3)">
-					<path d="M-14,14 L-14,-4 L-16,-22 M-6,10 L-6,-14 L-6,-30 M2,10 L2,-14 L3,-32 M10,10 L10,-10 L12,-26 M14,16 L20,4 L26,-6" stroke="#141414" strokeWidth={9} strokeLinecap="round" fill="none" />
-					<path d="M-14,14 L-14,-4 L-16,-22 M-6,10 L-6,-14 L-6,-30 M2,10 L2,-14 L3,-32 M10,10 L10,-10 L12,-26 M14,16 L20,4 L26,-6" stroke="#e3cdb8" strokeWidth={5} strokeLinecap="round" fill="none" />
-					<ellipse cx={-1} cy={18} rx={17} ry={14} fill="#e3cdb8" stroke="#141414" strokeWidth={3} />
+			<Glow cx={R.lamp[0] + 40} cy={R.lamp[1] - 20} r={300} color="#ffcf88" k={0.5 * lampK} />
+			{boy ? (
+				<g>
+					<defs>
+						<clipPath id="backwall">
+							<rect x={R.alcove[2] + 4} y={R.wall[1]} width={R.shoji[0] - R.alcove[2] - 10} height={R.wall[3] - R.wall[1]} />
+							{shadowGrow > 0 ? <rect x={R.wall[0]} y={0} width={R.wall[2] - R.wall[0]} height={R.wall[1] + 2} /> : null}
+						</clipPath>
+					</defs>
+					<g clipPath="url(#backwall)">
+						<AsShadow alpha={0.42} blur={5}>
+							<Stretch x={SX} y={SY} s={SS} e={grow} split={60} foot={10}>
+								<Boy x={SX} y={SY} s={SS} pose="floor" frame={f} arms="hugKnees" idle={false} />
+							</Stretch>
+							{shadowHat > 0 ? <g opacity={shadowHat}><Hat cx={SX} cy={SY - (155 * 0.62 + 40) * SS - grow - 6} w={230} frame={f} /></g> : null}
+						</AsShadow>
+					</g>
+				</g>
+			) : null}
+			{clock ? <Clock x={R.clock[0]} y={R.clock[1]} h={clock[0]} m={clock[1]} frame={f} r={46} /> : null}
+			{charm > 0 ? <Charm x={1306} y={300} s={1.3} frame={f} k={charm} /> : null}
+			{R.corners.slice(0, bowls).map(([x, y], i) => (
+				<SaltBowl key={i} x={x} y={y} s={i < 2 ? 1.0 : 1.55} k={salt} frame={f} />
+			))}
+			{boy ? (
+				<g>
+					<Person is={Boy} name="boy" x={B.x} y={B.y} s={B.s} pose="floor" frame={f} arms="hugKnees" look={[0, 0.2]} mouth="flat" child {...boy} />
+					{buddha ? <Tint><Buddha x={B.x} y={B.y - 52} s={1.3} frame={f} /></Tint> : null}
 				</g>
 			) : null}
 		</g>
 	);
 };
 
-/** headlight light on the ground ahead of a car facing right at (x, y): a long pale wedge and a pool */
-export const HeadlightPool: React.FC<{x: number; y: number; s?: number; k?: number}> = ({x, y, s = 1, k = 1}) => (
-	<g opacity={k} transform={`translate(${x} ${y}) scale(${s})`}>
-		<path d="M290,-100 L1250,-40 L1250,40 L290,-60 Z" fill="#fff4c8" opacity={0.12} />
-		<ellipse cx={760} cy={10} rx={520} ry={40} fill="#fff4c8" opacity={0.14} />
-	</g>
-);
+/** Grandpa's shadow on the paper door (he stands in the lit corridor behind it): knock 0..1 lifts the hand; bow 0..1 */
+export const DoorShadow: React.FC<{f: number; k: number; knock?: number; bow?: number; x?: number}> = ({f, k, knock = 0, bow = 0, x}) => {
+	const [x0, y0, x1, y1] = R.shoji;
+	const gx = x ?? (x0 + x1) / 2 + 40;
+	if (k <= 0) return null;
+	return (
+		<g>
+			<defs>
+				<clipPath id="shojiclip">
+					<rect x={x0 + 10} y={y0 + 10} width={x1 - x0 - 20} height={y1 - y0 - 12} />
+				</clipPath>
+			</defs>
+			<g clipPath="url(#shojiclip)" opacity={k}>
+				<AsShadow alpha={0.7} blur={4} color="#2a1c10">
+					<Grandpa x={gx} y={y1 + 8} s={1.32} frame={f} turn={-0.2} arms={knock > 0 ? {l: [8, 4], r: [lerp(10, 120, knock), lerp(0, -40, knock)]} : 'down'} tilt={bow * 18} lean={bow * 6} idle={false} />
+				</AsShadow>
+			</g>
+		</g>
+	);
+};
+
+/** the paper door sliding open (k 0..1): the panel slides right, the bright corridor shows */
+export const DoorOpening: React.FC<{k: number}> = ({k}) => {
+	if (k <= 0) return null;
+	const [x0, y0, x1, y1] = R.shoji;
+	const w = (x1 - x0) * 0.62 * k;
+	return <rect x={x0 + 14} y={y0 + 14} width={w} height={y1 - y0 - 16} fill="#f6e7c0" opacity={0.95} />;
+};
+
+// ---------------------------------------------------------------------------------------------------- the van
+const V = GEO.van;
+/** fields, trees and poles going past the van's side windows (clipped to the glass) */
+export const Passing: React.FC<{t: number; speed?: number; her?: number; f: number}> = ({t, speed = 1, her = 0, f}) => {
+	const off = (t * 420 * speed) % 2400;
+	return (
+		<g>
+			<defs>
+				<clipPath id="vanwins">
+					{V.windows.map(([x0, y0, x1, y1], i) => (
+						<rect key={i} x={x0 + 6} y={y0 + 6} width={x1 - x0 - 12} height={y1 - y0 - 12} rx={18} />
+					))}
+				</clipPath>
+			</defs>
+			<g clipPath="url(#vanwins)">
+				{[-2400, 0, 2400].map((dx) => {
+					const x = dx - off;
+					return (
+						<g key={dx}>
+							{[300, 1150, 1900].map((px, i) => (
+								<g key={i}>
+									<rect x={x + px} y={180} width={14} height={300} fill="#5a4a3a" stroke="#141414" strokeWidth={3} />
+									<path d={`M${x + px - 60},${210} L${x + px + 74},${210}`} stroke="#141414" strokeWidth={4} />
+								</g>
+							))}
+							{[620, 1500, 2150].map((tx, i) => (
+								<g key={i}>
+									<rect x={x + tx - 9} y={330} width={18} height={150} fill="#4a3a2a" stroke="#141414" strokeWidth={3} />
+									<ellipse cx={x + tx} cy={318} rx={70} ry={52} fill="#4f7a4a" stroke="#141414" strokeWidth={4} />
+								</g>
+							))}
+						</g>
+					);
+				})}
+				{/* her, keeping pace outside the middle window: the white dress and long black hair, her head above the glass */}
+				{her > 0 ? (
+					<g opacity={her}>
+						<Her x={V.places[1] + 40 + Math.sin(t * 1.3) * 18} y={1180} s={2.2} e={200} frame={f} pose="walk" phase={t * 7} turn={0.7} noqa />
+					</g>
+				) : null}
+			</g>
+		</g>
+	);
+};
+
+/** the three on the back bench facing us (uncle, the boy under the blanket, uncle), praying; Grandpa at the wheel */
+export const InVan: React.FC<{f: number; t: number; pray?: number; blanket?: number; driver?: boolean; boyP?: PP; growBlanket?: number}> = ({f, t, pray = 1, blanket = 1, driver = true, boyP = {}, growBlanket = 0}) => {
+	const s = 2.0;
+	const seatH = (V.floor - V.seat) / s;
+	const arms = pray > 0.5 ? PRAY : 'lap';
+	const shake = Math.sin(t * 9) * 1.2;
+	return (
+		<g>
+			<Person is={Uncle1} name="uncle1" x={V.places[0]} y={V.floor + shake} s={s} pose="sit" seatH={seatH} frame={f} arms={arms} eyes="closed" brows="worried" mouth="flat" talk={pray > 0.5 ? 0.25 + 0.2 * Math.abs(Math.sin(t * 6)) : 0} viseme="o" />
+			{blanket < 1 ? <Person is={Boy} name="boy" x={V.places[1]} y={V.floor + shake} s={s} pose="sit" seatH={seatH / 0.62} frame={f} arms="lap" child {...boyP} /> : null}
+			{blanket > 0 ? <Blanket x={V.places[1]} y={V.seat + shake} s={s * (1 + growBlanket * 0.45)} frame={f} k={blanket} shiver={0.6} /> : null}
+			<Person is={Uncle2} name="uncle2" x={V.places[2]} y={V.floor + shake} s={s} pose="sit" seatH={seatH} frame={f} arms={arms} eyes="closed" brows="worried" mouth="flat" talk={pray > 0.5 ? 0.25 + 0.2 * Math.abs(Math.sin(t * 6 + 1)) : 0} viseme="o" />
+			{driver ? <Person is={Grandpa} name="grandpa" x={V.driver[0]} y={V.driver[1]} s={2.0} pose="sit" seatH={(V.floor - 727) / 2.0} reach={[70, 30]} frame={f} turn={0.75} look={[1, 0]} arms={{l: [70, 35], r: [78, 22]}} brows="worried" mouth="flat" edge /> : null}
+		</g>
+	);
+};
+
+// ---------------------------------------------------------------------------------------------------- the hedge
+/** the hat gliding along the top of the hedge from x0 to x1 between t0 and t1 (with her slow walking bob) */
+export const HatOverHedge: React.FC<{f: number; t: number; t0: number; t1: number; x0: number; x1: number; night?: boolean}> = ({f, t, t0, t1, x0, x1, night = false}) => {
+	const Y = night ? GEO.yardNight : GEO.yardDay;
+	const k = clamp01((t - t0) / Math.max(0.01, t1 - t0));
+	const x = lerp(x0, x1, k);
+	const moving = t > t0 && t < t1;
+	// the brim sits just behind the top of the hedge (its lower half hidden by the leaves)
+	const e = Y.hedgeFoot - 262 * 1.2 - 0.55 * 36 * 1.2 - (Y.hedgeTop - 24);
+	return <Her x={x} y={Y.hedgeFoot} s={1.2} e={e} frame={f} hatOnly clipY={Y.hedgeTop + 16} pose={moving ? 'walk' : 'stand'} phase={moving ? (x - x0) / 36 : 0} />;
+};

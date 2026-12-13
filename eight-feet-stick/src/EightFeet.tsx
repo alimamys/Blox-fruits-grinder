@@ -1,4 +1,4 @@
-// THE RAKE (It Visits Three Times) - root composition.
+// EIGHT FEET TALL - root composition.
 // Scenes are placed from the computed timeline (src/data/timeline.ts); nothing here
 // hardcodes a duration.
 import React from 'react';
@@ -39,7 +39,7 @@ const GlobalFx: React.FC<{end: number}> = ({end}) => {
 	);
 };
 
-export const DesertRoad: React.FC<VideoSettings> = (settings) => {
+export const EightFeet: React.FC<VideoSettings> = (settings) => {
 	const tl = settings.edit === 'full' ? TIMELINE_FULL : TIMELINE;
 	const endScene = tl.scenes[tl.scenes.length - 1];
 	return (

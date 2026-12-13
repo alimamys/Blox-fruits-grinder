@@ -1,32 +1,38 @@
-// 1. THE CONFESSION - a dim room; an old woman's hands pour coffee, a man's hands round the cup; we don't see who he
-// is talking to. "I have to tell you something. And when I've finished, you can decide what to do with me."
+// 1. THE LETTER - night, a small city apartment, the desk lamp. His hands turn an old envelope over. "My grandfather
+// wrote this letter twenty years ago... Before I read it to you, you should know what happened that summer." We only
+// ever see him sitting down.
 import React from 'react';
-import {Faisal, JACKET, Mother} from '../components/characters/Cast';
-import {Person} from '../stick/goat';
 import {GEO, ramp, shot, Shots, ui, useStick, type Shot} from '../stick/kit';
-import {Dark, Glow} from '../stick/props';
-import {TitleCard} from './common';
-
-export const SEAT = {mother: 640, faisal: 1270};
+import {Dark} from '../stick/props';
+import {AtDesk, KX, TitleCard} from './common';
 
 export const Open: React.FC = () => {
 	const {f, t, at, end, talk} = useStick();
 	const T = (id: string, k = 0) => at(id) + k * (end(id) - at(id));
+	const A = GEO.apt;
 	const shots: Shot[] = [
-		// out of the dark: the tray, an old woman's hand pours from the dallah (her face out of the frame)
-		shot(0, 'majlis_old', 2.5, 2.6, [900, 900], [900, 905], {light: 'dim', tag: 'pour'}),
-		// "I have to tell you something..." - his face, half in shadow
-		shot(T('faisal_001_tell', 0.2), 'majlis_old', 2.7, 2.9, [SEAT.faisal, 560], [SEAT.faisal, 555], {light: 'dim', tag: 'him'}),
+		// out of the dark: the old envelope on the desk under the lamp, his hands
+		shot(0, 'apartment_night', 2.8, 2.9, [1040, 680], [1045, 680], {light: 'lamp', tag: 'env'}),
+		// "...the winter after my last summer in his village." - him at the desk, side-on
+		shot(T('kenta_001_letter', 0.55), 'apartment_night', 1.7, 1.8, [KX + 120, 560], [KX + 130, 565], {light: 'lamp', tag: 'him'}),
+		// "My father locked it in a drawer"
+		shot(T('kenta_002_father', 0.4), 'apartment_night', 2.4, 2.5, [1030, 720], [1040, 725], {light: 'lamp', tag: 'drawer'}),
+		// "Dad died last month. Tonight, I opened the drawer."
+		shot(T('kenta_003_drawer'), 'apartment_night', 1.6, 1.7, [KX + 200, 600], [KX + 210, 600], {light: 'lamp', tag: 'him'}),
+		// "Before I read it to you..." - wide: the room, the lamp, his shadow on the bare wall
+		shot(T('kenta_004_before'), 'apartment_night', 1.0, 1.12, [900, 520], [820, 540], {light: 'lamp', tag: 'wide'}),
 		ui(at('title'), (fl, d) => <TitleCard f={fl} d={d} />),
 	];
 	const world = (s: Shot) => {
-		const fd = talk('faisal');
+		const kd = talk('kenta');
+		const drawer = ramp(t, T('kenta_003_drawer', 0.45), T('kenta_003_drawer', 0.7));
+		const letter = t < T('kenta_002_father', 0.3) ? 'envelope' : t < T('kenta_004_before', 0.2) ? 'envelope' : 'envelope';
+		const open = ramp(t, T('kenta_004_before', 0.3), T('kenta_004_before', 0.8));
 		return (
 			<g>
-				<Glow cx={170} cy={300} r={420} color="#ffcf8a" k={0.3} />
-				<Person is={Mother} name="mother" x={SEAT.mother} y={GEO.majlis.floor} s={1.7} pose="sit" frame={f} look={[1, 0.2]} arms="lap" noqa />
-				<Person is={Faisal} name="faisal" x={SEAT.faisal} y={GEO.majlis.floor} s={1.7} pose="sit" frame={f} look={[-1, 0.15]} open={JACKET} talk={fd.talk} viseme={fd.viseme} brows="sad" mouth="flat" eyes={s.tag === 'him' ? 'dot' : 'dot'} prop="finjan" arms={{l: [10, 0], r: [30, -90]}} noqa={s.tag === 'pour'} edge />
-				<Dark k={1 - ramp(t, 0.2, 1.6)} />
+				<AtDesk f={f} t={t} letter={letter} open={open} drawer={s.tag === 'drawer' ? 0.3 + 0.7 * ramp(t, s.t, s.t + 1.5) : Math.max(drawer, t > T('kenta_003_drawer') ? 1 : 0)} p={{talk: s.tag === 'him' || s.tag === 'wide' ? kd.talk : 0, viseme: kd.viseme, mouth: 'flat', brows: 'flat'}} />
+				<Dark k={1 - ramp(t, 0.3, 1.7)} />
+				{void A}
 			</g>
 		);
 	};

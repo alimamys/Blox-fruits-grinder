@@ -1,6 +1,5 @@
-// The cast of "The Girl on the Desert Road" as code-drawn stick figures (the look of the stick Mr. Widemouth, Goatman,
-// 3:06, The Rake and The Jinn Wedding): round heads, dot eyes, thick hand-drawn outlines, flat colours - dressed for the
-// Gulf: dishdasha and ghutra for the men, abaya and shayla for her mother, a thin white dress for Mariam.
+// The cast of "Eight Feet Tall" as code-drawn stick figures (the look of the earlier stick films): round heads, dot
+// eyes, thick hand-drawn outlines, flat colours. A mountain village in Japan, summer 2006, and a city apartment today.
 import React from 'react';
 import {StickPerson, type StickProps} from './StickPerson';
 
@@ -11,23 +10,28 @@ const mk = (base: Partial<StickProps> & {palette: StickProps['palette']}) => {
 };
 
 export const PAL = {
-	faisal: {skin: '#b98462', shirt: '#f1efe8', pants: '#f1efe8', hair: '#1c1612', shoes: '#4a3a2c'},
-	young: {skin: '#c08b66', shirt: '#f1efe8', pants: '#f1efe8', hair: '#120e0c', shoes: '#3a2c22'},
-	mariam: {skin: '#d9b99c', shirt: '#f4f2ec', pants: '#f4f2ec', hair: '#100c0a', shoes: '#d9b99c'},
-	mother: {skin: '#c79a7a', shirt: '#151418', pants: '#151418', hair: '#4a4448', shoes: '#151418'},
-	attendant: {skin: '#9c6a48', shirt: '#2f5f8f', pants: '#2f5f8f', hair: '#14100c', shoes: '#2a2a2a'},
+	kenta: {skin: '#dcbc9e', shirt: '#2f3748', pants: '#34343a', hair: '#141010', shoes: '#26262a'},
+	boy: {skin: '#e4c2a0', shirt: '#7fb0dc', pants: '#3b4c68', hair: '#141010', shoes: '#ece8de'},
+	grandpa: {skin: '#d3a988', shirt: '#cfc6ae', pants: '#5a5048', hair: '#cfcac2', shoes: '#4a3a2c'},
+	grandma: {skin: '#d9b393', shirt: '#7a5f86', pants: '#4a4048', hair: '#d6d2cc', shoes: '#3a3034'},
+	uncle1: {skin: '#cfa383', shirt: '#2b2d33', pants: '#2b2d33', hair: '#1a1612', shoes: '#1a1a1a'},
+	uncle2: {skin: '#d6ae8c', shirt: '#3a3530', pants: '#3a3530', hair: '#7d7872', shoes: '#1a1a1a'},
+	dad: {skin: '#d8b494', shirt: '#e6e8ee', pants: '#3a3e48', hair: '#18130f', shoes: '#2a2420'},
+	her: {skin: '#ebe6de', shirt: '#f3f1ea', pants: '#f3f1ea', hair: '#0c0a0a', shoes: '#ebe6de'},
 };
 
-/** his jacket: dark grey wool over the white dishdasha (he gives it to Mariam) */
-export const JACKET = '#3a3f4a';
-
-/** Faisal, around forty: white dishdasha and ghutra, a short beard and moustache, his dark jacket on */
-export const Faisal = mk({hair: 'short', seed: 71, palette: PAL.faisal, headwear: 'ghutra', headwearColor: '#f6f4ee', robe: {color: '#f1efe8', to: 'ankle', flare: 8}, beard: '#2a221c', mustache: '#1c1612'});
-/** Faisal at nineteen, twenty years ago: no ghutra, short black hair, clean-shaven */
-export const YoungFaisal = mk({hair: 'short', seed: 72, palette: PAL.young, robe: {color: '#f1efe8', to: 'ankle', flare: 8}});
-/** Mariam, sixteen: a thin white dress, barefoot, long black hair loose, a little too pale */
-export const Mariam = mk({female: true, hair: 'long', seed: 73, palette: PAL.mariam, robe: {color: '#f4f2ec', trim: '#e2ddd2', to: 'ankle', flare: 14}, pale: 0.35});
-/** her mother, around sixty: black abaya and shayla, tired eyes */
-export const Mother = mk({female: true, hair: 'bun', seed: 74, palette: PAL.mother, headwear: 'shayla', headwearColor: '#121114', robe: {color: '#151418', to: 'floor', flare: 20}, wrinkles: true});
-/** the night attendant at the petrol station: a blue work coverall and cap, a moustache */
-export const Attendant = mk({hair: 'short', seed: 75, palette: PAL.attendant, mustache: '#14100c'});
+/** Kenta today, about thirty-two: a dark jumper, short black hair, a little too pale. Only ever seen sitting down. */
+export const Kenta = mk({hair: 'short', seed: 81, palette: PAL.kenta, pale: 0.25});
+/** Kenta at twelve, summer 2006: a light blue T-shirt, dark shorts, white trainers */
+export const Boy = mk({hair: 'short', seed: 82, palette: PAL.boy, child: true});
+/** Grandpa: short grey hair, glasses, a pale summer work shirt, old */
+export const Grandpa = mk({hair: 'grayShort', seed: 83, palette: PAL.grandpa, glasses: true, wrinkles: true});
+/** Grandma: grey hair in a bun, a plum-coloured blouse under a white apron */
+export const Grandma = mk({female: true, hair: 'bun', seed: 84, palette: PAL.grandma, vest: '#efe9dc', wrinkles: true});
+/** the two uncles in the van: dark clothes, praying */
+export const Uncle1 = mk({hair: 'short', seed: 85, palette: PAL.uncle1});
+export const Uncle2 = mk({hair: 'grayShort', seed: 86, palette: PAL.uncle2, mustache: '#5a5550', wrinkles: true});
+/** Kenta's father at the station: a white short-sleeved shirt, glasses */
+export const Dad = mk({hair: 'short', seed: 87, palette: PAL.dad, glasses: true});
+/** her body (drawn stretched, with the hat, by stick/eight.tsx): a long white dress to the ground, long black hair */
+export const HerBody = mk({female: true, hair: 'long', seed: 88, palette: PAL.her, robe: {color: '#f3f1ea', trim: '#dcd8ce', to: 'floor', flare: 18}, eyes: 'none', mouth: 'flat', pale: 0.3});

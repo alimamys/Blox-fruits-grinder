@@ -1,4 +1,4 @@
-// The stick-figure "Frame 240": shared kit for every scene.
+// The stick-figure "Eight Feet Tall": shared kit for every scene.
 //  - timing helpers on the scene's markers (lines + beats), lip sync per character
 //  - Stage: one repainted background plate + the code-drawn characters, under a camera;
 //    `wash` fades a plate into its "unfinished drawing" version (public/plates/<set>_white.jpg)
@@ -64,7 +64,7 @@ export const useStick = () => {
 };
 
 // ---------------------------------------------------------------- sets (measured on the repainted plates)
-export type SetId = 'bend_night' | 'car_inside_night' | 'station_night' | 'house_night' | 'house_day' | 'majlis_old' | 'cemetery_day' | 'desert_road_night' | 'black' | 'paper';
+export type SetId = 'apartment_night' | 'village_day' | 'river_day' | 'yard_day' | 'yard_night' | 'kitchen_evening' | 'backroom_night' | 'van_inside' | 'station_day' | 'black' | 'paper';
 
 /** sets that have an "unfinished drawing" version for the wash (none in this film) */
 const WHITE_SETS = new Set<SetId>([]);
@@ -78,21 +78,27 @@ export type BedGeo = {x0: number; x1: number; pillow: [number, number]; pillowY:
 
 /** measured on the painted plates (1920x1080) */
 export const GEO = {
-	// the desert road at night (the car crossing, side view)
-	road: {road: 1010},
-	// the bend by the broken pylon: the road band, the pylon's foot, where she stands (the far edge, by the pylon), the near verge
-	bend: {roadTop: 815, roadBottom: 905, road: 885, pylon: [1450, 800] as Pt, girl: [1290, 812] as Pt, verge: 965},
-	// inside the car, side cutaway, facing right: the back seat (Mariam), the driver's seat (Faisal), the wheel, the mirror,
-	// the windscreen, the side windows
-	car: {back: [510, 960] as Pt, front: [1235, 975] as Pt, wheel: [1600, 590] as Pt, mirror: [1680, 195, 1822, 278] as const, windscreen: [1520, 150, 1920, 500] as const, backWindow: [60, 220, 630, 500] as const, frontWindow: [690, 220, 1360, 500] as const},
-	// the petrol station: the forecourt, the two pumps, the shop window, where the car stops, where the attendant stands
-	station: {ground: 760, pumps: [670, 1025] as const, shopWindow: [1545, 515, 1815, 640] as const, car: [860, 830] as Pt, attendant: [1230, 835] as Pt},
-	// the small old house (night and day plates match): the ground, the door, the two windows
-	house: {ground: 800, door: [900, 565, 1025, 800] as const, winL: [640, 490, 770, 628] as const, winR: [1153, 490, 1285, 628] as const},
-	// her mother's majlis: the seat cushions' top, the floor, the empty picture frame's inside, the tray, the dallah
-	majlis: {seat: 690, floor: 830, frame: [840, 230, 1075, 420] as const, tray: [700, 840, 1200, 950] as const, dallah: [905, 790] as Pt, mother: [520, 832] as Pt, faisal: [1390, 832] as Pt},
-	// the cemetery: the front grave's headstone and mound, the ground in front
-	cemetery: {stone: [915, 790, 1002, 935] as const, mound: [690, 920, 1230, 995] as const, ground: 1010},
+	// his apartment at night: the floor, the ceiling's edge, the chair (x0, back top, x1, floor), its seat, the desk
+	// (x0, top, x1, floor), the desk lamp's shade, the window; the bare wall the shadow falls on
+	apt: {floor: 890, ceiling: 118, chair: [513, 597, 678, 890] as const, seat: 747, desk: [755, 677, 1163, 890] as const, lamp: [1050, 567] as Pt, window: [1353, 242, 1803, 645] as const},
+	// the village road: the road band, where the cars' wheels run, the stone statue on the far edge, the pole
+	village: {roadTop: 820, roadBottom: 884, road: 872, jizo: [1500, 826] as Pt, pole: [1650, 805] as Pt},
+	// the river: the reeds on the far bank (top and foot), the water, the near bank where they stand
+	river: {reedsTop: 400, reedsFoot: 620, water: [620, 890] as const, bank: 1010, hat: [1480, 404] as Pt},
+	// the yard by day and by night (two plates, measured separately): the ground, the hedge's top and foot, the gap,
+	// the porch boards and the dark space under them
+	yardDay: {ground: 855, hedgeTop: 382, hedgeFoot: 852, gap: [1440, 1540] as const, porch: [0, 725, 700, 757] as const, under: [0, 757, 700, 852] as const},
+	yardNight: {ground: 828, hedgeTop: 352, hedgeFoot: 824, gap: [1440, 1540] as const, porch: [0, 697, 727, 725] as const, under: [0, 725, 690, 824] as const},
+	// the kitchen: the floor line, the low doorway's opening (x0, top, x1, floor), the sink, the glass doors, the lamp
+	kitchen: {floor: 816, door: [163, 373, 387, 816] as const, sink: [600, 560, 1130, 816] as const, glass: [1340, 260, 1920, 816] as const, lamp: [960, 280] as Pt},
+	// the back room: the back wall (x0, top, x1, floor), the paper door, the alcove, the floor lamp, the four corners
+	// (back left, back right, front left, front right) where the salt goes, the middle of the floor
+	room: {wall: [320, 144, 1600, 740] as const, shoji: [1107, 240, 1505, 740] as const, alcove: [420, 240, 705, 740] as const, lamp: [170, 920] as Pt, corners: [[370, 772], [1550, 772], [320, 1020], [1600, 1020]] as Pt[], middle: [960, 960] as Pt, clock: [905, 330] as Pt},
+	// inside the van (side cutaway, facing right): the seat top, the floor, the three places on the bench, the driver,
+	// the wheel, the side windows
+	van: {seat: 735, floor: 930, places: [250, 545, 840], driver: [1330, 930] as Pt, wheel: [1620, 573] as Pt, windows: [[20, 131, 551, 473], [609, 131, 1247, 473], [1303, 131, 1693, 473]] as Array<readonly [number, number, number, number]>},
+	// the station: where people stand on the platform, the shelter, the bench, the blank sign
+	station: {platform: 975, edge: 742, shelter: [115, 470, 570, 862] as const, bench: [195, 780, 505, 835] as const, sign: [1300, 565, 1620, 665] as const},
 };
 
 // ---------------------------------------------------------------- camera
@@ -117,7 +123,7 @@ export const camOf = (z: number, f: Pt, t = 0, shake = 0) => {
 };
 
 // ---------------------------------------------------------------- light
-export type Light = 'day' | 'night' | 'dark' | 'grey' | 'warm' | 'dawn' | 'dusk' | 'torch' | 'dim' | 'fluoro' | 'screen' | 'flash' | 'canvas' | 'black';
+export type Light = 'day' | 'night' | 'dark' | 'grey' | 'warm' | 'dawn' | 'dusk' | 'torch' | 'dim' | 'fluoro' | 'screen' | 'flash' | 'canvas' | 'black' | 'memory' | 'lamp';
 /** colour matrices: [plate, characters] */
 const MATS: Record<Light, [string | null, string | null]> = {
 	day: [null, null],
@@ -145,6 +151,10 @@ const MATS: Record<Light, [string | null, string | null]> = {
 	black: ['0.34 0 0 0 0  0 0.38 0 0 0  0 0 0.52 0 0.01  0 0 0 1 0', '0.5 0 0 0 0  0 0.54 0 0 0  0 0 0.7 0 0.02  0 0 0 1 0'],
 	// Mara's own animation (the canvas picture): the night hallway warmed to a dim yellow bulb
 	canvas: ['0.62 0.5 0.06 0 0.02  0.42 0.62 0.04 0 0.01  0.2 0.32 0.2 0 0  0 0 0 1 0', '0.92 0.08 0 0 0.02  0.05 0.85 0.02 0 0.01  0 0.1 0.62 0 0  0 0 0 1 0'],
+	// Grandpa's letter: the past, drained and cold, like an old photograph
+	memory: ['0.5 0.32 0.1 0 0.03  0.26 0.56 0.12 0 0.03  0.2 0.3 0.42 0 0.05  0 0 0 1 0', '0.56 0.3 0.1 0 0.03  0.26 0.58 0.1 0 0.03  0.2 0.3 0.46 0 0.05  0 0 0 1 0'],
+	// his desk lamp on in the dark apartment: the room a little warmer, people lit warm
+	lamp: ['0.92 0.06 0 0 0.03  0.02 0.86 0.02 0 0.02  0 0.02 0.8 0 0.01  0 0 0 1 0', '0.98 0 0 0 0.03  0 0.9 0 0 0.02  0 0 0.8 0 0.01  0 0 0 1 0'],
 	// grey dawn in the bedroom
 	dawn: ['0.72 0 0 0 0.03  0 0.76 0 0 0.04  0 0 0.86 0 0.06  0 0 0 1 0', '0.85 0 0 0 0.01  0 0.85 0 0 0.02  0 0 0.9 0 0.03  0 0 0 1 0'],
 };
