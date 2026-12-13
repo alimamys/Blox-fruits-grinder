@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Write public/audio/sfx/CREDITS.md for "The Girl on the Desert Road": the sounds built here (build/road_sfx_sources.json,
-from build_road_sfx.py) plus the sounds copied unchanged from the earlier films (credited from that film's CREDITS.md;
+"""Write public/audio/sfx/CREDITS.md for "Eight Feet Tall": the sounds built here (build/eight_sfx_sources.json,
+from build_eight_sfx.py) plus the sounds copied unchanged from the earlier films (credited from that film's CREDITS.md;
 the copy is matched by file hash, so the credit is the one of the exact file in this folder).
 
     python3 scripts/sfx/road_credits.py
@@ -16,10 +16,10 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
 SFX = ROOT / 'public' / 'audio' / 'sfx'
-SIBLINGS = ['jinn-wedding-stick', 'rake-stick', 'widemouth-stick', 'goatman-stick', 'frame240-stick', 'door306-stick']
-ALIAS = {'room_tone': 'majlis_tone'}  # renamed copies
-BUILT = json.loads((ROOT / 'build/road_sfx_sources.json').read_text())
-ROAD = sorted({n for v in BUILT.values() for n in v})
+SIBLINGS = ['desert-road-stick', 'jinn-wedding-stick', 'rake-stick', 'widemouth-stick', 'goatman-stick', 'frame240-stick', 'door306-stick']
+ALIAS = {'room_tone': 'majlis_tone', 'river_flow': 'creek_flow'}  # renamed copies
+BUILT = json.loads((ROOT / 'build/eight_sfx_sources.json').read_text())
+EIGHT = sorted({n for v in BUILT.values() for n in v})
 
 
 def md5(p: Path) -> str:
@@ -43,7 +43,7 @@ def main() -> None:
     # 1. copied sounds
     for wav in sorted(SFX.glob('*.wav')):
         name = wav.stem
-        if name in ROAD:
+        if name in EIGHT:
             continue
         orig = ALIAS.get(name, name)
         h = md5(wav)
@@ -68,8 +68,8 @@ def main() -> None:
 
     lines = ['# Sound effect credits', '',
              'Every file in this folder is built from the recordings below (layered, filtered, pitched and convolved with',
-             'recorded room impulses) by `scripts/sfx/build_road_sfx.py` (the brakes, the car door, the petrol pump, the',
-             'knock, the impact, the station hum, the desert wind) and, for the sounds shared with the earlier films, `build_real_sfx.py`.',
+             'recorded room impulses) by `scripts/sfx/build_eight_sfx.py` (the cicadas, the summer night, the chopsticks,',
+             'the bowl, the dog, the stone, the salt) and, for the sounds shared with the earlier films, `build_real_sfx.py`.',
              'Licences: CC0-1.0 (no attribution required, listed for provenance) and CC-BY (attribution required - keep this',
              'file with the project and credit these authors in the video description/credits).', '',
              'FSD50K: E. Fonseca, X. Favory, J. Pons, F. Font, X. Serra, "FSD50K: an Open Dataset of Human-Labeled Sound Events",',

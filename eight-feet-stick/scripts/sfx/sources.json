@@ -521,6 +521,15 @@
   "title": "replacing_gas_nozzle.wav",
   "url": "https://freesound.org/s/117420/"
  },
+ "fsd:127111": {
+  "author": "Grigore",
+  "dataset": "FSD50K (Fonseca et al. 2022), file mirror huggingface.co/datasets/Fhrozen/FSD50k",
+  "freesound_id": 127111,
+  "license": "CC0-1.0",
+  "split": "dev",
+  "title": "Dog Crying for a Hug.wav",
+  "url": "https://freesound.org/s/127111/"
+ },
  "fsd:130404": {
   "author": "mmiron",
   "dataset": "FSD50K (Fonseca et al. 2022), file mirror huggingface.co/datasets/Fhrozen/FSD50k",
@@ -1070,6 +1079,15 @@
   "title": "clap-bathroom-01.wav",
   "url": "https://freesound.org/s/262660/"
  },
+ "fsd:268958": {
+  "author": "harryScary",
+  "dataset": "FSD50K (Fonseca et al. 2022), file mirror huggingface.co/datasets/Fhrozen/FSD50k",
+  "freesound_id": 268958,
+  "license": "CC0-1.0",
+  "split": "dev",
+  "title": "Cicada Insects 8_26_13 8_01 AM.wav",
+  "url": "https://freesound.org/s/268958/"
+ },
  "fsd:271925": {
   "author": "sturmankin",
   "dataset": "FSD50K (Fonseca et al. 2022), file mirror huggingface.co/datasets/Fhrozen/FSD50k",
@@ -1223,6 +1241,15 @@
   "title": "Gasp 5 with shock.wav",
   "url": "https://freesound.org/s/333397/"
  },
+ "fsd:33794": {
+  "author": "dobroide",
+  "dataset": "FSD50K (Fonseca et al. 2022), file mirror huggingface.co/datasets/Fhrozen/FSD50k",
+  "freesound_id": 33794,
+  "license": "CC-BY-3.0",
+  "split": "dev",
+  "title": "20070408.vineyard.night.wav",
+  "url": "https://freesound.org/s/33794/"
+ },
  "fsd:340703": {
   "author": "mickyman5000",
   "dataset": "FSD50K (Fonseca et al. 2022), file mirror huggingface.co/datasets/Fhrozen/FSD50k",
@@ -1267,6 +1294,15 @@
   "split": "dev",
   "title": "Door knock (Slow)",
   "url": "https://freesound.org/s/342551/"
+ },
+ "fsd:344118": {
+  "author": "Bobbsy",
+  "dataset": "FSD50K (Fonseca et al. 2022), file mirror huggingface.co/datasets/Fhrozen/FSD50k",
+  "freesound_id": 344118,
+  "license": "CC0-1.0",
+  "split": "dev",
+  "title": "Cicadas and Frogs Summer.wav",
+  "url": "https://freesound.org/s/344118/"
  },
  "fsd:344415": {
   "author": "jawbutch",
@@ -1763,6 +1799,15 @@
   "title": "bus_engine_shutdown_inside.wav",
   "url": "https://freesound.org/s/379389/"
  },
+ "fsd:381261": {
+  "author": "edwar64896",
+  "dataset": "FSD50K (Fonseca et al. 2022), file mirror huggingface.co/datasets/Fhrozen/FSD50k",
+  "freesound_id": 381261,
+  "license": "CC-BY-3.0",
+  "split": "dev",
+  "title": "Plate-2.wav",
+  "url": "https://freesound.org/s/381261/"
+ },
  "fsd:381895": {
   "author": "marsebastia",
   "dataset": "FSD50K (Fonseca et al. 2022), file mirror huggingface.co/datasets/Fhrozen/FSD50k",
@@ -2051,6 +2096,15 @@
   "title": "Porta de ferro_4800_24bit.wav",
   "url": "https://freesound.org/s/402612/"
  },
+ "fsd:405755": {
+  "author": "davidh4976",
+  "dataset": "FSD50K (Fonseca et al. 2022), file mirror huggingface.co/datasets/Fhrozen/FSD50k",
+  "freesound_id": 405755,
+  "license": "CC0-1.0",
+  "split": "dev",
+  "title": "sizzle2-water-into-hot-pan.wav",
+  "url": "https://freesound.org/s/405755/"
+ },
  "fsd:406197": {
   "author": "kyles",
   "dataset": "FSD50K (Fonseca et al. 2022), file mirror huggingface.co/datasets/Fhrozen/FSD50k",
@@ -2059,6 +2113,33 @@
   "split": "dev",
   "title": "door metal big heavy close kinda slam thud echo offmic.wav",
   "url": "https://freesound.org/s/406197/"
+ },
+ "fsd:406272": {
+  "author": "Anthousai",
+  "dataset": "FSD50K (Fonseca et al. 2022), file mirror huggingface.co/datasets/Fhrozen/FSD50k",
+  "freesound_id": 406272,
+  "license": "CC0-1.0",
+  "split": "dev",
+  "title": "hit - wooden 02.wav",
+  "url": "https://freesound.org/s/406272/"
+ },
+ "fsd:406273": {
+  "author": "Anthousai",
+  "dataset": "FSD50K (Fonseca et al. 2022), file mirror huggingface.co/datasets/Fhrozen/FSD50k",
+  "freesound_id": 406273,
+  "license": "CC0-1.0",
+  "split": "dev",
+  "title": "hit - wooden 01.wav",
+  "url": "https://freesound.org/s/406273/"
+ },
+ "fsd:406276": {
+  "author": "Anthousai",
+  "dataset": "FSD50K (Fonseca et al. 2022), file mirror huggingface.co/datasets/Fhrozen/FSD50k",
+  "freesound_id": 406276,
+  "license": "CC0-1.0",
+  "split": "dev",
+  "title": "hit - wooden 06.wav",
+  "url": "https://freesound.org/s/406276/"
  },
  "fsd:406448": {
   "author": "kretopi",
@@ -2096,6 +2177,15 @@
   "title": "Refrigerator Hum",
   "url": "https://freesound.org/s/413566/"
  },
+ "fsd:415289": {
+  "author": "TheScarlettWitch89",
+  "dataset": "FSD50K (Fonseca et al. 2022), file mirror huggingface.co/datasets/Fhrozen/FSD50k",
+  "freesound_id": 415289,
+  "license": "CC-BY-3.0",
+  "split": "dev",
+  "title": "Stick breaking.m4a",
+  "url": "https://freesound.org/s/415289/"
+ },
  "fsd:417594": {
   "author": "mendihola",
   "dataset": "FSD50K (Fonseca et al. 2022), file mirror huggingface.co/datasets/Fhrozen/FSD50k",
@@ -2104,6 +2194,15 @@
   "split": "dev",
   "title": "Clap.wav",
   "url": "https://freesound.org/s/417594/"
+ },
+ "fsd:417724": {
+  "author": "toiletrolltube",
+  "dataset": "FSD50K (Fonseca et al. 2022), file mirror huggingface.co/datasets/Fhrozen/FSD50k",
+  "freesound_id": 417724,
+  "license": "CC0-1.0",
+  "split": "dev",
+  "title": "180207_1752 plate and bowl 2 (faster).wav",
+  "url": "https://freesound.org/s/417724/"
  },
  "fsd:418705": {
   "author": "Mrtenant",
@@ -2267,6 +2366,15 @@
   "title": "Scared Breathing 2.flac",
   "url": "https://freesound.org/s/434548/"
  },
+ "fsd:435557": {
+  "author": "dersuperanton",
+  "dataset": "FSD50K (Fonseca et al. 2022), file mirror huggingface.co/datasets/Fhrozen/FSD50k",
+  "freesound_id": 435557,
+  "license": "CC-BY-3.0",
+  "split": "dev",
+  "title": "Cup on Table",
+  "url": "https://freesound.org/s/435557/"
+ },
  "fsd:43674": {
   "author": "stijn",
   "dataset": "FSD50K (Fonseca et al. 2022), file mirror huggingface.co/datasets/Fhrozen/FSD50k",
@@ -2329,6 +2437,15 @@
   "split": "dev",
   "title": "ferry_engine_pulse.wav",
   "url": "https://freesound.org/s/55053/"
+ },
+ "fsd:58498": {
+  "author": "Satoration",
+  "dataset": "FSD50K (Fonseca et al. 2022), file mirror huggingface.co/datasets/Fhrozen/FSD50k",
+  "freesound_id": 58498,
+  "license": "CC-BY-3.0",
+  "split": "dev",
+  "title": "Cicada solo close.wav",
+  "url": "https://freesound.org/s/58498/"
  },
  "fsd:58504": {
   "author": "Satoration",

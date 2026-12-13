@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T17:10:26.203Z",
+ "generatedAt": "2026-12-13T17:15:22.691Z",
  "files": {
   "boy/boy_001_taller.wav": {
    "duration": 3.962,
@@ -395,8 +395,8 @@
    "channels": 2,
    "sampleRate": 48000
   },
-  "sfx/car_brake.wav": {
-   "duration": 2.8,
+  "sfx/bowl_drop.wav": {
+   "duration": 2.4,
    "channels": 2,
    "sampleRate": 48000
   },
@@ -405,33 +405,28 @@
    "channels": 2,
    "sampleRate": 48000
   },
-  "sfx/car_impact.wav": {
-   "duration": 3.2,
-   "channels": 2,
-   "sampleRate": 48000
-  },
   "sfx/car_interior.wav": {
    "duration": 30.5,
    "channels": 2,
    "sampleRate": 48000
   },
-  "sfx/coffee_pour.wav": {
-   "duration": 2,
-   "channels": 2,
-   "sampleRate": 48000
-  },
-  "sfx/desert_wind.wav": {
-   "duration": 20.5,
-   "channels": 2,
-   "sampleRate": 48000
-  },
-  "sfx/door_close.wav": {
+  "sfx/chopsticks.wav": {
    "duration": 1,
    "channels": 2,
    "sampleRate": 48000
   },
-  "sfx/door_knock.wav": {
-   "duration": 2.6,
+  "sfx/cicadas.wav": {
+   "duration": 20.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/city_night.wav": {
+   "duration": 30.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/dog_whine.wav": {
+   "duration": 3.2,
    "channels": 2,
    "sampleRate": 48000
   },
@@ -440,13 +435,18 @@
    "channels": 2,
    "sampleRate": 48000
   },
+  "sfx/floor_creak.wav": {
+   "duration": 1.8,
+   "channels": 2,
+   "sampleRate": 48000
+  },
   "sfx/heartbeat_loop.wav": {
    "duration": 41.643,
    "channels": 2,
    "sampleRate": 48000
   },
-  "sfx/hill_wind.wav": {
-   "duration": 40.5,
+  "sfx/knock_soft.wav": {
+   "duration": 1.5,
    "channels": 2,
    "sampleRate": 48000
   },
@@ -455,13 +455,13 @@
    "channels": 2,
    "sampleRate": 48000
   },
-  "sfx/mug_set.wav": {
-   "duration": 0.9,
+  "sfx/page_turn.wav": {
+   "duration": 0.8,
    "channels": 2,
    "sampleRate": 48000
   },
-  "sfx/petrol_pump.wav": {
-   "duration": 4.5,
+  "sfx/paper_drag.wav": {
+   "duration": 2,
    "channels": 2,
    "sampleRate": 48000
   },
@@ -470,13 +470,18 @@
    "channels": 2,
    "sampleRate": 48000
   },
+  "sfx/river_flow.wav": {
+   "duration": 30.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
   "sfx/room_tone.wav": {
    "duration": 40.5,
    "channels": 2,
    "sampleRate": 48000
   },
-  "sfx/station_hum.wav": {
-   "duration": 16.5,
+  "sfx/salt_hiss.wav": {
+   "duration": 2.6,
    "channels": 2,
    "sampleRate": 48000
   },
@@ -485,8 +490,18 @@
    "channels": 2,
    "sampleRate": 48000
   },
+  "sfx/stone_crack.wav": {
+   "duration": 2.6,
+   "channels": 2,
+   "sampleRate": 48000
+  },
   "sfx/sub_drop.wav": {
    "duration": 2,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/summer_night.wav": {
+   "duration": 20.5,
    "channels": 2,
    "sampleRate": 48000
   },
@@ -495,13 +510,13 @@
    "channels": 2,
    "sampleRate": 48000
   },
-  "sfx/whoosh_1.wav": {
-   "duration": 0.7,
+  "sfx/water_splash.wav": {
+   "duration": 2.5,
    "channels": 2,
    "sampleRate": 48000
   },
-  "sfx/whoosh_2.wav": {
-   "duration": 0.95,
+  "sfx/whoosh_1.wav": {
+   "duration": 0.7,
    "channels": 2,
    "sampleRate": 48000
   },
