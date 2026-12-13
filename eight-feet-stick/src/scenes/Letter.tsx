@@ -28,9 +28,9 @@ export const Letter: React.FC = () => {
 		ui(at('grandpa_012_son'), (fl, d) => <LetterPage f={fl + 30} d={d + 400} k={fl / (24 * 20)} />),
 		// "The salt turned black at one o'clock, all four bowls at once... she was in the middle of the room."
 		shot(tBlack, 'backroom_night', 1.0, 1.05, [960, 560], [960, 540], {light: 'memory', tag: 'room'}),
-		shot(T('grandpa_013_black', 0.55), 'backroom_night', 1.5, 1.7, [BOY_ROOM.x - 200, 560], [BOY_ROOM.x - 220, 520], {light: 'memory', tag: 'room'}),
+		shot(T('grandpa_013_black', 0.55), 'backroom_night', 1.6, 1.7, [BOY_ROOM.x - 140, 330], [BOY_ROOM.x - 120, 330], {light: 'memory', tag: 'room'}),
 		// "I knocked at two. I asked him about the carp."
-		shot(tCarp, 'backroom_night', 1.6, 1.7, [1306, 520], [1306, 520], {light: 'memory', tag: 'door'}),
+		shot(tCarp, 'backroom_night', 1.5, 1.55, [1240, 660], [1240, 655], {light: 'memory', tag: 'door'}),
 		// "A boy doesn't forget the biggest fish of his life."
 		shot(T('grandpa_014_carp', 0.42), 'river_day', 1.8, 1.9, [900, 700], [900, 700], {light: 'memory', tag: 'river'}),
 		// "He didn't answer."

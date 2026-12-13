@@ -25,7 +25,7 @@ export const Rule: React.FC = () => {
 		// "My grandfather was wrong about one thing. I knew about the carp. A split tail."
 		shot(0, 'apartment_night', 2.0, 2.2, [KX + 90, 520], [KX + 90, 515], {light: 'lamp', tag: 'desk'}),
 		// "I watched him catch it, from the reeds." - through the reeds on the far bank
-		shot(tReeds, 'river_day', 1.6, 1.7, [860, 760], [860, 760], {tag: 'reeds'}),
+		shot(tReeds, 'river_day', 1.25, 1.3, [860, 640], [860, 640], {tag: 'reeds'}),
 		// "I just didn't want to talk."
 		shot(T('kenta_039_wrong', 0.86), 'apartment_night', 2.2, 2.4, [KX + 90, 520], [KX + 90, 515], {light: 'lamp', tag: 'desk'}),
 		// "A good boy doesn't answer the door. That's the rule."
@@ -41,10 +41,10 @@ export const Rule: React.FC = () => {
 	const world = (s: Shot) => {
 		const kd = talk('kenta');
 		if (s.tag === 'reeds') {
-			// the reeds in front, swaying; Grandpa and the boy small on the far side, holding up the carp
+			// the reeds in front, swaying; through them Grandpa and the boy on the bank, holding up the carp
 			return (
 				<g>
-					<g transform="translate(0 -230)">
+					<g>
 						<Person is={Grandpa} name="grandpa" x={640} y={RV.bank} s={1.55} frame={f} turn={0.3} look={[1, 0]} arms="down" mouth="grin" noqa />
 						<Person is={Boy} name="boy" x={1040} y={RV.bank} s={1.55} frame={f} look={[0.4, -0.2]} arms={{l: [160, 14], r: [160, 14]}} mouth="grin" child noqa />
 						<Carp x={1046} y={RV.bank - 395} s={1.15} frame={f} flap={0.4} rot={-8} />
@@ -52,7 +52,7 @@ export const Rule: React.FC = () => {
 					{Array.from({length: 34}, (_, i) => {
 						const x = i * 60 - 20;
 						const sway = Math.sin(t * 1.4 + i) * 14;
-						return <path key={i} d={`M${x},1100 Q${x + 10},${820} ${x + 18 + sway},${560 + (i % 5) * 40}`} stroke={i % 3 ? '#4f7a3a' : '#6b8f45'} strokeWidth={22} fill="none" strokeLinecap="round" />;
+						return <path key={i} d={`M${x},1100 Q${x + 10},${820} ${x + 18 + sway},${720 + (i % 5) * 34}`} stroke={i % 3 ? '#4f7a3a' : '#6b8f45'} strokeWidth={22} fill="none" strokeLinecap="round" />;
 					})}
 				</g>
 			);
