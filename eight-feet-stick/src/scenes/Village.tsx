@@ -32,9 +32,9 @@ export const Village: React.FC = () => {
 		return (
 			<g>
 				<Pine x={V.pine[0]} y={V.pine[1]} s={0.9} frame={f} />
-				<Person is={Grandpa} name="grandpa" edge={s.tag === 'walk'} x={x0 - 150} y={V.road + 10} s={1.25} frame={f} look={[1, 0]} arms="down" {...(s.tag === 'walk' ? g : {})} />
-				<Person is={Grandma} name="grandma" edge={s.tag === 'walk'} x={x0 - 290} y={V.road + 10} s={1.2} frame={f} look={[1, 0]} arms={s.tag === 'walk' ? 'down' : 'folded'} {...(s.tag === 'walk' ? g : {})} />
-				<Person is={Boy} name="boy" edge={s.tag === 'walk'} x={x0} y={V.road + 10} s={1.3} frame={f} look={s.tag === 'walk' ? [1, 0] : [0.6, -0.2]} arms="down" child {...(s.tag === 'walk' ? g : {})} />
+				<Person is={Grandpa} name="grandpa" edge={s.tag === 'walk' || s.tag === 'pine'} x={x0 - 150} y={V.road + 10} s={1.25} frame={f} look={[1, 0]} arms="down" {...(s.tag === 'walk' ? g : {})} />
+				<Person is={Grandma} name="grandma" edge={s.tag === 'walk' || s.tag === 'pine'} x={x0 - 290} y={V.road + 10} s={1.2} frame={f} look={[1, 0]} arms={s.tag === 'walk' ? 'down' : 'folded'} {...(s.tag === 'walk' ? g : {})} />
+				<Person is={Boy} name="boy" edge={s.tag === 'walk' || s.tag === 'pine'} x={x0} y={V.road + 10} s={1.3} frame={f} look={s.tag === 'walk' ? [1, 0] : [0.6, -0.2]} arms="down" child {...(s.tag === 'walk' ? g : {})} />
 				{bx < 2500 ? <Bus x={bx} y={V.road + 4} s={0.95} frame={f} dist={bx} /> : null}
 			</g>
 		);

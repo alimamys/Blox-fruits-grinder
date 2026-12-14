@@ -10,7 +10,7 @@ Use it for human voice actors or as a reference when re-voicing with another pro
 - **Grandpa** (`grandpa`): A Japanese farmer in his seventies: warm, slow, then frightened and firm; at the door, pleading.
 - **Grandma** (`grandma`): A Japanese grandmother in her seventies: kind, scolding, then afraid.
 - **Her** (`her`): Eight feet tall, behind the hedge: a deep, slow "po... po... po...", like a man trying to say a word he has forgotten.
-- **An uncle** (`uncle`): A neighbour in the van, praying under his breath.
+- **An uncle** (`uncle`): A neighbour in the van, eyes shut tight (no lines).
 
 ## Scene: open
 
@@ -32,8 +32,8 @@ Use it for human voice actors or as a reference when re-voicing with another pro
 **KENTA** — "I was twelve. Every summer, my parents sent me to my grandparents' village in the mountains."  
 <sub>`kenta/kenta_005_twelve.wav` · warm · intensity 0.30 · pace 1.00 · fear 0 · fx none</sub>  
 
-**KENTA** — "Rice fields, one bus a day, and on every road into the village, a little stone statue in a red bib."  
-<sub>`kenta/kenta_006_statues.wav` · warm · intensity 0.30 · pace 1.00 · fear 0 · fx none</sub>  
+**KENTA** — "Rice fields, one bus a day, and on every road into the village, one huge old pine tree."  
+<sub>`kenta/kenta_006_pines.wav` · warm · intensity 0.30 · pace 1.00 · fear 0 · fx none</sub>  
 
 **KENTA** — "Grandma said they kept the village safe. I never asked from what."  
 <sub>`kenta/kenta_007_safe.wav` · serious · intensity 0.30 · pace 1.00 · fear 0 · fx none</sub>  
@@ -110,8 +110,8 @@ Use it for human voice actors or as a reference when re-voicing with another pro
 **GRANDPA** — "There is a woman who walks the edge of this village. Eight feet tall. When she wants a child, she takes him."  
 <sub>`grandpa/grandpa_004_woman.wav` · serious · intensity 0.50 · pace 0.90 · fear 0 · fx none</sub>  
 
-**GRANDPA** — "The statues keep her inside. They've held her for a hundred years."  
-<sub>`grandpa/grandpa_005_statues.wav` · serious · intensity 0.40 · pace 0.92 · fear 0 · fx none</sub>  
+**GRANDPA** — "The old pines keep her inside. They've held her in for a hundred years."  
+<sub>`grandpa/grandpa_005_pines.wav` · serious · intensity 0.40 · pace 0.92 · fear 0 · fx none</sub>  
 
 **GRANDPA** — "Tonight, you sleep in the back room, and you do exactly what I say."  
 <sub>`grandpa/grandpa_006_tonight.wav` · authoritative · intensity 0.40 · pace 1.00 · fear 0 · fx none</sub>  
@@ -119,7 +119,7 @@ Use it for human voice actors or as a reference when re-voicing with another pro
 
 ## Scene: room
 
-**KENTA** — "Grandma put a bowl of salt in each corner of the room. Grandpa pasted a paper charm on the door, and put a little wooden Buddha in my hands."  
+**KENTA** — "Grandma put a bowl of salt in each corner of the room. Grandpa showed me how to bar the door."  
 <sub>`kenta/kenta_021_salt.wav` · serious · intensity 0.40 · pace 1.00 · fear 2 · fx none</sub>  
 
 **GRANDPA** — "Bar the door from the inside. Don't open it until seven. Not for anyone. Not even for me."  
@@ -128,7 +128,7 @@ Use it for human voice actors or as a reference when re-voicing with another pro
 **GRANDPA** — "She can use our voices. And don't talk to her, whatever she says."  
 <sub>`grandpa/grandpa_008_voices.wav` · protective · intensity 0.60 · pace 1.00 · fear 0 · fx none</sub>  
 
-**KENTA** — "I sat in the middle of the room with the Buddha in my lap, and I watched the salt."  
+**KENTA** — "I sat in the middle of the room, hugging my knees, and I watched the salt."  
 <sub>`kenta/kenta_022_watched.wav` · serious · intensity 0.40 · pace 1.00 · fear 2 · fx none</sub>  
 
 **KENTA** — "At one o'clock, the salt started to turn black. All four bowls. At the same time."  
@@ -170,23 +170,20 @@ Use it for human voice actors or as a reference when re-voicing with another pro
 **KENTA** — "The neighbours had come in their cars. They put me in the back of Grandpa's van, with an uncle on each side,"  
 <sub>`kenta/kenta_030_cars.wav` · serious · intensity 0.40 · pace 1.00 · fear 2 · fx none</sub>  
 
-**KENTA** — "and we drove out in a line, cars in front, cars behind, everyone praying."  
+**KENTA** — "and we drove out in a line, cars in front, cars behind. Nobody said a word."  
 <sub>`kenta/kenta_031_line.wav` · serious · intensity 0.40 · pace 1.00 · fear 2 · fx none</sub>  
 
-**KENTA** — "As we passed the stone statue at the edge of the village, I heard it."  
-<sub>`kenta/kenta_032_statue.wav` · serious · intensity 0.40 · pace 0.94 · fear 3 · fx none</sub>  
+**KENTA** — "As we passed the old pine at the edge of the village, I heard it."  
+<sub>`kenta/kenta_032_pine.wav` · serious · intensity 0.40 · pace 0.94 · fear 3 · fx none</sub>  
 
 **HER** — "Po... po... po..."  
 <sub>`her/her_002_po.wav` · hypnotized · intensity 0.40 · pace 0.80 · fear 0 · fx distant</sub>  
 
-**KENTA** — "Right outside my window. The uncles prayed louder. Nobody looked."  
+**KENTA** — "Right outside my window. The uncles shut their eyes tight. Nobody looked."  
 <sub>`kenta/kenta_033_window.wav` · serious · intensity 0.40 · pace 0.94 · fear 2 · fx none</sub>  
 
-**KENTA** — "Behind us, somebody shouted that the statue had cracked in half. I kept my eyes shut all the way to the station."  
+**KENTA** — "Behind us, somebody shouted that the old pine had split in half. I kept my eyes shut all the way to the station."  
 <sub>`kenta/kenta_034_cracked.wav` · serious · intensity 0.40 · pace 1.00 · fear 2 · fx none</sub>  
-
-**AN UNCLE** — "Namu Amida Butsu. Namu Amida Butsu. Namu Amida Butsu."  
-<sub>`uncle/uncle_001_namu.wav` · whispering · intensity 0.40 · pace 1.00 · fear 0 · fx room</sub>  
 
 
 ## Scene: after
@@ -215,7 +212,7 @@ Use it for human voice actors or as a reference when re-voicing with another pro
 **GRANDPA** — "I knocked at two. I asked him about the carp. A boy doesn't forget the biggest fish of his life. He didn't answer."  
 <sub>`grandpa/grandpa_014_carp.wav` · grieving · intensity 0.45 · pace 0.92 · fear 0 · fx none</sub>  
 
-**GRANDPA** — "In the morning, we put a blanket over its head, and we drove it out of the village ourselves, past the statues. We carried her out."  
+**GRANDPA** — "In the morning, we put a blanket over its head, and we drove it out of the village ourselves, past the old pines. We carried her out."  
 <sub>`grandpa/grandpa_015_blanket.wav` · grieving · intensity 0.50 · pace 0.90 · fear 0 · fx none</sub>  
 
 **GRANDPA** — "I don't know where Kenta is. Some evenings, I hear him at the hedge. He can't say his name any more. He just says po... po... po."  
