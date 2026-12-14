@@ -5,7 +5,7 @@ pines on every road in (one splits as the van passes), Grandpa shows the boy how
 in silence with their eyes shut. The salt bowls stay (Grandma's warning sign, needed for the twist).
 
 ## The film
-- `out/eight_1080p_send.mp4` - 1920x1080, 24 fps, 7:21.2 (sent; upload this one)
+- `out/eight_1080p_send.mp4` - 1920x1080, 24 fps, 7:21.2, 344 MB (sent; upload this one)
 - `out/eight_1080p_upload.mp4` - same at a higher bitrate, 860 MB (build machine only; `out/` is not in git)
 - `previews/eight_stick_720p.mp4` - 26 MB preview; `previews/check_contact_0*.jpg` - one frame every 4 s
 

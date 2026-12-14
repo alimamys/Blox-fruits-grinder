@@ -2,7 +2,7 @@ EIGHT FEET TALL (stick-figure style, same code-drawn look as The Girl on the Des
 =================================================================================================================
 
 FILE
-out/eight_1080p_send.mp4     (1920x1080, 24 fps, 7:23, 347 MB - the copy sent to you; upload this one)
+out/eight_1080p_send.mp4     (1920x1080, 24 fps, 7:21, 344 MB - the copy sent to you; upload this one)
 out/eight_1080p_upload.mp4   (same film at a higher bitrate, 860 MB, kept on the build machine)
 
 TITLE (same pattern as your older videos)
