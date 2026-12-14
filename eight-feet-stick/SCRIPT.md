@@ -5,9 +5,9 @@ who says "po... po... po..." (first told anonymously on a Japanese forum in 2008
 ending. Set in a mountain village in Japan, summer 2006, and in a city apartment twenty years later.
 
 The legend's famous escape - the boy sealed in a room with salt overnight, then driven out of the village under a
-blanket in a convoy of praying relatives - is told straight, from the boy's side. The twist: the family's ritual worked
+blanket in a silent convoy of relatives - is told straight, from the boy's side. The twist: the family's ritual worked
 the wrong way round. The salt turned black because she was *inside* the room. The voice at the door really was Grandpa.
-The family carried her out of the village themselves, past the statues that had held her for a hundred years. The man
+The family carried her out of the village themselves, past the old pines that had held her in for a hundred years. The man
 telling us the story is not Kenta. And the real Kenta is still in the village, at the hedge, eight feet tall, saying
 the only thing a stolen voice can say: "po... po... po..."
 
@@ -23,7 +23,7 @@ drawer. Before I read it to you, you should know what happened that summer.
 
 ## 2. The village
 KENTA: I was twelve. Every summer, my parents sent me to my grandparents' village in the mountains. Rice fields, one bus
-a day, and on every road into the village, a little stone statue in a red bib. Grandma said they kept the village safe.
+a day, and on every road into the village, one huge old pine tree. Grandma said they kept the village safe.
 I never asked from what.
 KENTA: Grandpa and I went fishing every morning. That Tuesday, I caught a carp with a split tail. The biggest fish of my
 life.
@@ -50,15 +50,14 @@ GRANDPA: Did she see you? Did you go near her?
 YOUNG KENTA: No, Grandpa.
 KENTA: I don't know why I lied.
 GRANDPA: There is a woman who walks the edge of this village. Eight feet tall. When she wants a child, she takes him.
-The statues keep her inside. They've held her for a hundred years. Tonight, you sleep in the back room, and you do
+The old pines keep her inside. They've held her in for a hundred years. Tonight, you sleep in the back room, and you do
 exactly what I say.
 
 ## 5. The room
-KENTA: Grandma put a bowl of salt in each corner of the room. Grandpa pasted a paper charm on the door, and put a
-little wooden Buddha in my hands.
+KENTA: Grandma put a bowl of salt in each corner of the room. Grandpa showed me how to bar the door.
 GRANDPA: Bar the door from the inside. Don't open it until seven. Not for anyone. Not even for me. She can use our
 voices. And don't talk to her, whatever she says.
-KENTA: I sat in the middle of the room with the Buddha in my lap, and I watched the salt. At one o'clock, the salt
+KENTA: I sat in the middle of the room, hugging my knees, and I watched the salt. At one o'clock, the salt
 started to turn black. All four bowls. At the same time. I knew what it meant. She was very close.
 KENTA: At two o'clock, someone knocked.
 GRANDPA: (through the door) Kenta. It's Grandpa. Open the door. Just for a second. I need to see your face.
@@ -74,11 +73,11 @@ like him.
 KENTA: At seven, Grandma opened the door. She didn't look at me. She put a blanket over my head.
 GRANDMA: Don't look at anything. And don't let anything look at you.
 KENTA: The neighbours had come in their cars. They put me in the back of Grandpa's van, with an uncle on each side,
-and we drove out in a line - cars in front, cars behind - everyone praying. As we passed the stone statue at the edge
-of the village, I heard it.
+and we drove out in a line - cars in front, cars behind. Nobody said a word. As we passed the old pine at the edge of
+the village, I heard it.
 HER: Po... po... po...
-KENTA: Right outside my window. The uncles prayed louder. Nobody looked. Behind us, somebody shouted that the statue
-had cracked in half. I kept my eyes shut all the way to the station.
+KENTA: Right outside my window. The uncles shut their eyes tight. Nobody looked. Behind us, somebody shouted that the old
+pine had split in half. I kept my eyes shut all the way to the station.
 
 ## 7. After
 KENTA: My father met me at the station. Grandpa didn't hug me goodbye. He didn't look at me at all. I never went back.
@@ -89,7 +88,7 @@ KENTA: Tonight, I read it.
 GRANDPA: (the letter) Son. I have to tell you what we did. The salt turned black at one o'clock, all four bowls at once.
 Salt goes black when she comes near. All four at once means she was in the middle of the room. I knocked at two. I asked
 him about the carp. A boy doesn't forget the biggest fish of his life. He didn't answer. In the morning, we put a
-blanket over its head, and we drove it out of the village ourselves, past the statues. We carried her out.
+blanket over its head, and we drove it out of the village ourselves, past the old pines. We carried her out.
 I don't know where Kenta is. Some evenings, I hear him at the hedge. He can't say his name any more. He just says
 po... po... po. Don't let it near the baby.
 
@@ -111,5 +110,5 @@ YOUNG KENTA: (the same sound, in a boy's voice) Po... po... po...
 - On the paper door, the shadow of the knocking Grandpa is Grandpa's height.
 - He won't answer the one question only Kenta could answer.
 - "Po... po... po..." right outside the van window: the real Kenta, running beside the van, trying to say his name.
-- The statue cracks as the van passes it; Grandpa won't look at him; Dad keeps him away from the baby.
+- The old pine splits as the van passes it; Grandpa won't look at him; Dad keeps him away from the baby.
 - In the first scene we only ever see him sitting down.

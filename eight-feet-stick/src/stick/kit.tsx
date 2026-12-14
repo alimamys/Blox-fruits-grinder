@@ -81,8 +81,8 @@ export const GEO = {
 	// his apartment at night: the floor, the ceiling's edge, the chair (x0, back top, x1, floor), its seat, the desk
 	// (x0, top, x1, floor), the desk lamp's shade, the window; the bare wall the shadow falls on
 	apt: {floor: 890, ceiling: 118, chair: [513, 597, 678, 890] as const, seat: 747, desk: [755, 677, 1163, 890] as const, lamp: [1050, 567] as Pt, window: [1353, 242, 1803, 645] as const},
-	// the village road: the road band, where the cars' wheels run, the stone statue on the far edge, the pole
-	village: {roadTop: 820, roadBottom: 884, road: 872, jizo: [1500, 826] as Pt, pole: [1650, 805] as Pt},
+	// the village road: the road band, where the cars' wheels run, the old pine on the far edge, the pole
+	village: {roadTop: 820, roadBottom: 884, road: 872, pine: [1500, 826] as Pt, pole: [1650, 805] as Pt},
 	// the river: the reeds on the far bank (top and foot), the water, the near bank where they stand
 	river: {reedsTop: 400, reedsFoot: 620, water: [620, 890] as const, bank: 1010, hat: [1480, 404] as Pt},
 	// the yard by day and by night (two plates, measured separately): the ground, the hedge's top and foot, the gap,

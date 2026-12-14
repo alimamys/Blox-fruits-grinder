@@ -11,18 +11,17 @@ IEEE/ACM TASLP 2022 - clips are Freesound uploads, each under its own licence (o
 VSCO-2 CE orchestral samples (Versilian Studios, uploaded to Freesound by Samulis, CC0).
 bank-sfx v1 (CC0 collection: Kenney.nl packs and CC0 Freesound uploads).
 
-## Attribution required (CC-BY): 10 recordings
+## Attribution required (CC-BY): 9 recordings
 
 - "Cup on Table" by dersuperanton - https://freesound.org/s/435557/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: bowl_drop
 - "20070408.vineyard.night.wav" by dobroide - https://freesound.org/s/33794/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: summer_night
-- "Plate-2.wav" by edwar64896 - https://freesound.org/s/381261/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: stone_crack
 - "Pulsacions del cor.wav" by flosicalcat59 - https://freesound.org/s/238929/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: heartbeat_loop
 - "Creak_12.wav" by HerbertBoland - https://freesound.org/s/29685/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: door_open
 - "Staircase Impulse-Response long reverb 20m away clap" by jorickhoofd - https://freesound.org/s/160138/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: boom_hit, low_horror_drone, riser_short, stinger, sub_drop, tension_pulse, whoosh_1
 - "Basement Impulse-Response reverb 6m away medium-pitched clap" by jorickhoofd - https://freesound.org/s/160143/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: bass_hit
 - "Cicada solo close.wav" by Satoration - https://freesound.org/s/58498/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: cicadas
 - "door_three knocks_light.wav" by sjturia - https://freesound.org/s/370920/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: knock_soft
-- "Stick breaking.m4a" by TheScarlettWitch89 - https://freesound.org/s/415289/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: stone_crack
+- "Stick breaking.m4a" by TheScarlettWitch89 - https://freesound.org/s/415289/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: tree_split
 
 ## All sources
 
@@ -39,10 +38,10 @@ bank-sfx v1 (CC0 collection: Kenney.nl packs and CC0 Freesound uploads).
 | FSD50K dev/164494.wav | Creak_floorboard 01.wav | Adam_N ([freesound 164494](https://freesound.org/s/164494/)) | CC0-1.0 | floor_creak, room_tone |
 | FSD50K dev/166171.wav | City Ambience | Drillfire414 ([freesound 166171](https://freesound.org/s/166171/)) | CC0-1.0 | city_night |
 | FSD50K dev/180759.wav | hand clap bedroom 2.wav | toiletrolltube ([freesound 180759](https://freesound.org/s/180759/)) | CC0-1.0 | door_open, knock_soft |
-| FSD50K dev/180760.wav | hand clap bedroom 1.wav | toiletrolltube ([freesound 180760](https://freesound.org/s/180760/)) | CC0-1.0 | bowl_drop, chopsticks, dog_whine, paper_drag, stone_crack |
+| FSD50K dev/180760.wav | hand clap bedroom 1.wav | toiletrolltube ([freesound 180760](https://freesound.org/s/180760/)) | CC0-1.0 | bowl_drop, chopsticks, dog_whine, paper_drag, tree_split |
 | FSD50K dev/180764.wav | living room clap 14.wav | toiletrolltube ([freesound 180764](https://freesound.org/s/180764/)) | CC0-1.0 | city_night, floor_creak, page_turn, room_tone |
 | FSD50K dev/180782.wav | hand clap landing 2.wav | toiletrolltube ([freesound 180782](https://freesound.org/s/180782/)) | CC0-1.0 | door_open, knock_soft |
-| FSD50K dev/180784.wav | hand clap bedroom 7.wav | toiletrolltube ([freesound 180784](https://freesound.org/s/180784/)) | CC0-1.0 | bowl_drop, chopsticks, dog_whine, paper_drag, stone_crack |
+| FSD50K dev/180784.wav | hand clap bedroom 7.wav | toiletrolltube ([freesound 180784](https://freesound.org/s/180784/)) | CC0-1.0 | bowl_drop, chopsticks, dog_whine, paper_drag, tree_split |
 | FSD50K dev/180796.wav | living room clap 21.wav | toiletrolltube ([freesound 180796](https://freesound.org/s/180796/)) | CC0-1.0 | city_night, floor_creak, page_turn, room_tone |
 | FSD50K dev/195849.wav | Door open and close interior x3 | peridactyloptrix ([freesound 195849](https://freesound.org/s/195849/)) | CC0-1.0 | door_open |
 | FSD50K dev/209772.wav | Metal Boom | Johnnyfarmer ([freesound 209772](https://freesound.org/s/209772/)) | CC0-1.0 | boom_hit |
@@ -83,7 +82,6 @@ bank-sfx v1 (CC0 collection: Kenney.nl packs and CC0 Freesound uploads).
 | FSD50K dev/375545.wav | Gong (gong_hit_pppp.wav) | Samulis ([freesound 375545](https://freesound.org/s/375545/)) | CC0-1.0 | low_horror_drone, tension_pulse |
 | FSD50K dev/375550.wav | Gong (gong_scrape_1.wav) | Samulis ([freesound 375550](https://freesound.org/s/375550/)) | CC0-1.0 | low_horror_drone, stinger |
 | FSD50K dev/375551.wav | Gong (gong_scrape_2.wav) | Samulis ([freesound 375551](https://freesound.org/s/375551/)) | CC0-1.0 | low_horror_drone |
-| FSD50K dev/381261.wav | Plate-2.wav | edwar64896 ([freesound 381261](https://freesound.org/s/381261/)) | CC-BY-3.0 | stone_crack |
 | FSD50K dev/400866.wav | metallic thumps.wav | eardeer ([freesound 400866](https://freesound.org/s/400866/)) | CC0-1.0 | bass_hit |
 | FSD50K dev/402203.wav | Simple Swoosh_28.wav | s-cheremisinov ([freesound 402203](https://freesound.org/s/402203/)) | CC0-1.0 | whoosh_1 |
 | FSD50K dev/405755.wav | sizzle2-water-into-hot-pan.wav | davidh4976 ([freesound 405755](https://freesound.org/s/405755/)) | CC0-1.0 | salt_hiss |
@@ -91,7 +89,7 @@ bank-sfx v1 (CC0 collection: Kenney.nl packs and CC0 Freesound uploads).
 | FSD50K dev/406272.wav | hit - wooden 02.wav | Anthousai ([freesound 406272](https://freesound.org/s/406272/)) | CC0-1.0 | chopsticks |
 | FSD50K dev/406273.wav | hit - wooden 01.wav | Anthousai ([freesound 406273](https://freesound.org/s/406273/)) | CC0-1.0 | chopsticks |
 | FSD50K dev/406276.wav | hit - wooden 06.wav | Anthousai ([freesound 406276](https://freesound.org/s/406276/)) | CC0-1.0 | chopsticks |
-| FSD50K dev/415289.wav | Stick breaking.m4a | TheScarlettWitch89 ([freesound 415289](https://freesound.org/s/415289/)) | CC-BY-3.0 | stone_crack |
+| FSD50K dev/415289.wav | Stick breaking.m4a | TheScarlettWitch89 ([freesound 415289](https://freesound.org/s/415289/)) | CC-BY-3.0 | tree_split |
 | FSD50K dev/417724.wav | 180207_1752 plate and bowl 2 (faster).wav | toiletrolltube ([freesound 417724](https://freesound.org/s/417724/)) | CC0-1.0 | bowl_drop |
 | FSD50K dev/430977.wav | Big impact.wav | AudioPapkin ([freesound 430977](https://freesound.org/s/430977/)) | CC0-1.0 | boom_hit |
 | FSD50K dev/435557.wav | Cup on Table | dersuperanton ([freesound 435557](https://freesound.org/s/435557/)) | CC-BY-3.0 | bowl_drop |

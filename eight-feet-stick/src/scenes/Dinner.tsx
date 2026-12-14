@@ -42,8 +42,8 @@ export const Dinner: React.FC = () => {
 		shot(at('kenta_020_lied'), 'kitchen_evening', 2.7, 3.1, [TX, 790], [TX, 795], {tag: 'table', light: 'warm'}),
 		// "There is a woman who walks the edge of this village. Eight feet tall..."
 		shot(at('grandpa_004_woman'), 'kitchen_evening', 2.1, 2.3, [GX + 70, 760], [GX + 80, 760], {tag: 'table', light: 'warm'}),
-		// "The statues keep her inside..."
-		shot(at('grandpa_005_statues'), 'kitchen_evening', 1.3, 1.35, [960, 700], [960, 700], {tag: 'table', light: 'warm'}),
+		// "The old pines keep her inside..."
+		shot(at('grandpa_005_pines'), 'kitchen_evening', 1.3, 1.35, [960, 700], [960, 700], {tag: 'table', light: 'warm'}),
 		// "Tonight, you sleep in the back room, and you do exactly what I say."
 		shot(at('grandpa_006_tonight'), 'kitchen_evening', 2.2, 2.4, [GX + 70, 760], [GX + 70, 760], {tag: 'table', light: 'warm'}),
 	];

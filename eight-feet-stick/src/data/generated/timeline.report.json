@@ -1,5 +1,5 @@
 {
- "total": 443.5833333333333,
+ "total": 441.2083333333333,
  "scenes": [
   {
    "id": "open",
@@ -13,14 +13,14 @@
    "id": "village",
    "name": "The village",
    "start": 28.375,
-   "duration": 24.125,
-   "narrationText": "I was twelve. Every summer, my parents sent me to my grandparents' village in the mountains. Rice fields, one bus a day, and on every road into the village, a little stone statue in a red bib. Grandma said they kept the village safe. I never asked from what.",
+   "duration": 23.708,
+   "narrationText": "I was twelve. Every summer, my parents sent me to my grandparents' village in the mountains. Rice fields, one bus a day, and on every road into the village, one huge old pine tree. Grandma said they kept the village safe. I never asked from what.",
    "dialogueIds": []
   },
   {
    "id": "river",
    "name": "The river",
-   "start": 52.5,
+   "start": 52.083,
    "duration": 25.75,
    "narrationText": "Grandpa and I went fishing every morning. That Tuesday, I caught a carp with a split tail. The biggest fish of my life. On the far bank, above the reeds, there was a white hat. I thought it was a scarecrow.",
    "dialogueIds": [
@@ -30,7 +30,7 @@
   {
    "id": "hedge",
    "name": "The hedge",
-   "start": 78.25,
+   "start": 77.833,
    "duration": 45,
    "narrationText": "That afternoon I was alone in the yard, and I heard it. A deep voice, like a man trying to say a word he'd forgotten. It came from the other side of the hedge, and the hedge was taller than Grandpa. Above it, a wide white hat was moving. Slowly. As if someone very, very tall was walking along the hedge, looking for the gap. I found the gap first. I wanted to see her face. It felt like a minute.",
    "dialogueIds": [
@@ -41,8 +41,8 @@
   {
    "id": "dinner",
    "name": "Dinner",
-   "start": 123.25,
-   "duration": 56.042,
+   "start": 122.833,
+   "duration": 56.375,
    "narrationText": "I had to duck to get through the kitchen door. I must have grown that summer. The dog wouldn't come out from under the porch. At dinner, I told them about the lady in the hat. Grandpa put his chopsticks down. Grandma dropped her bowl. I don't know why I lied.",
    "dialogueIds": [
     "grandpa_002_how",
@@ -50,16 +50,16 @@
     "grandpa_003_see",
     "boy_002_no",
     "grandpa_004_woman",
-    "grandpa_005_statues",
+    "grandpa_005_pines",
     "grandpa_006_tonight"
    ]
   },
   {
    "id": "room",
    "name": "The room",
-   "start": 179.292,
-   "duration": 97.958,
-   "narrationText": "Grandma put a bowl of salt in each corner of the room. Grandpa pasted a paper charm on the door, and put a little wooden Buddha in my hands. I sat in the middle of the room with the Buddha in my lap, and I watched the salt. At one o'clock, the salt started to turn black. All four bowls. At the same time. I knew what it meant. She was very close. At two o'clock, someone knocked. It sounded exactly like him. That's how I knew it wasn't. I didn't answer. You don't talk to her. That's the rule. Then the footsteps went away. A little later, I heard Grandpa crying in the kitchen. Or something that sounded like him.",
+   "start": 179.208,
+   "duration": 94.75,
+   "narrationText": "Grandma put a bowl of salt in each corner of the room. Grandpa showed me how to bar the door. I sat in the middle of the room, hugging my knees, and I watched the salt. At one o'clock, the salt started to turn black. All four bowls. At the same time. I knew what it meant. She was very close. At two o'clock, someone knocked. It sounded exactly like him. That's how I knew it wasn't. I didn't answer. You don't talk to her. That's the rule. Then the footsteps went away. A little later, I heard Grandpa crying in the kitchen. Or something that sounded like him.",
    "dialogueIds": [
     "grandpa_007_bar",
     "grandpa_008_voices",
@@ -71,9 +71,9 @@
   {
    "id": "convoy",
    "name": "Seven o'clock",
-   "start": 277.25,
-   "duration": 50.958,
-   "narrationText": "At seven, Grandma opened the door. She didn't look at me. She put a blanket over my head. The neighbours had come in their cars. They put me in the back of Grandpa's van, with an uncle on each side, and we drove out in a line, cars in front, cars behind, everyone praying. As we passed the stone statue at the edge of the village, I heard it. Right outside my window. The uncles prayed louder. Nobody looked. Behind us, somebody shouted that the statue had cracked in half. I kept my eyes shut all the way to the station.",
+   "start": 273.958,
+   "duration": 52.708,
+   "narrationText": "At seven, Grandma opened the door. She didn't look at me. She put a blanket over my head. The neighbours had come in their cars. They put me in the back of Grandpa's van, with an uncle on each side, and we drove out in a line, cars in front, cars behind. Nobody said a word. As we passed the old pine at the edge of the village, I heard it. Right outside my window. The uncles shut their eyes tight. Nobody looked. Behind us, somebody shouted that the old pine had split in half. I kept my eyes shut all the way to the station.",
    "dialogueIds": [
     "grandma_002_look",
     "her_002_po"
@@ -82,7 +82,7 @@
   {
    "id": "after",
    "name": "After",
-   "start": 328.208,
+   "start": 326.667,
    "duration": 21.875,
    "narrationText": "My father met me at the station. Grandpa didn't hug me goodbye. He didn't look at me at all. I never went back. That winter, Grandpa died, and left this letter. After Dad read it, he never once let me hold my baby sister.",
    "dialogueIds": []
@@ -90,8 +90,8 @@
   {
    "id": "letter",
    "name": "The letter",
-   "start": 350.083,
-   "duration": 60.333,
+   "start": 348.542,
+   "duration": 59.5,
    "narrationText": "Tonight, I read it.",
    "dialogueIds": [
     "grandpa_012_son",
@@ -105,7 +105,7 @@
   {
    "id": "rule",
    "name": "The rule",
-   "start": 410.417,
+   "start": 408.042,
    "duration": 30.667,
    "narrationText": "My grandfather was wrong about one thing. I knew about the carp. A split tail. I watched him catch it, from the reeds. I just didn't want to talk. A good boy doesn't answer the door. That's the rule.",
    "dialogueIds": [
@@ -115,7 +115,7 @@
   {
    "id": "end",
    "name": "Black",
-   "start": 441.083,
+   "start": 438.708,
    "duration": 2.5,
    "narrationText": "",
    "dialogueIds": []

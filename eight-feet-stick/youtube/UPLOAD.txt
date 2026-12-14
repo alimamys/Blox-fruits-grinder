@@ -15,8 +15,8 @@ ALTERNATIVE TITLES (for Test & Compare)
 DESCRIPTION
 ------------------------------------------------------------
 "My grandfather wrote this letter twenty years ago. My father locked it in a drawer, and he never let me read it."
-Every summer, Kenta was sent to his grandparents' village in the mountains: rice fields, one bus a day, and a little
-stone statue on every road in. The summer he was twelve, he heard a voice from the other side of the hedge - "po...
+Every summer, Kenta was sent to his grandparents' village in the mountains: rice fields, one bus a day, and a huge
+old pine on every road in. The summer he was twelve, he heard a voice from the other side of the hedge - "po...
 po... po..." - and above the hedge, a wide white hat was moving. Slowly. As if someone very, very tall was walking
 along behind it. That night his grandparents shut him in a room with four bowls of salt, and told him not to open the
 door until seven. Not even if it sounded like Grandpa.
@@ -24,13 +24,13 @@ door until seven. Not even if it sounded like Grandpa.
 0:00 The letter
 0:28 The village
 0:52 The river
-1:18 The hedge
-2:03 Dinner
+1:17 The hedge
+2:02 Dinner
 2:59 The room
-4:37 Seven o'clock
-5:28 After
-5:50 Grandpa's letter
-6:50 The rule
+4:34 Seven o'clock
+5:26 After
+5:48 Grandpa's letter
+6:48 The rule
 
 Watch it twice. Everything was there from the first minute.
 
@@ -61,7 +61,7 @@ eight feet tall, hachishakusama, 8 feet tall woman, hachishaku-sama, japanese ur
 THUMBNAILS (youtube/)
 - thumbnail_A_po_po_po.jpg          PO... PO... PO...   (first choice: the white hat on the hedge, the boy staring up at it)
 - thumbnail_B_came_back_wrong.jpg   HE CAME BACK WRONG  (the end: he stands up and doesn't stop; the shadow wears the hat - Test & Compare)
-- thumbnail_C_dont_look.jpg         DON'T LOOK          (the van, the uncles praying, the hat outside the window - spare)
+- thumbnail_C_dont_look.jpg         DON'T LOOK          (the van, the uncles with their eyes shut, the hat outside the window - spare)
 
 SETTINGS
 - Audience: No, it's not made for kids

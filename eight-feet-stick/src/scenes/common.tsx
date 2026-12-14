@@ -6,7 +6,7 @@ import {AbsoluteFill} from 'remotion';
 import {Boy, Grandpa, Kenta, Uncle1, Uncle2} from '../components/characters/Cast';
 import {Person} from '../stick/goat';
 import {clamp01, GEO, lerp, ramp, Tint} from '../stick/kit';
-import {AsShadow, Blanket, Buddha, Charm, Clock, Envelope, Hat, Her, OpenDrawer, PRAY, SaltBowl, Stretch} from '../stick/eight';
+import {AsShadow, Blanket, Clock, DoorBar, Envelope, Hat, Her, OpenDrawer, SaltBowl, Stretch} from '../stick/eight';
 import {Glow} from '../stick/props';
 import {FONT} from '../utils/fonts';
 import {wobLine} from '../utils/rough';
@@ -166,11 +166,11 @@ export const LetterPage: React.FC<{f: number; d: number; k?: number; unfold?: nu
 const R = GEO.room;
 export const BOY_ROOM = {x: R.middle[0], y: R.middle[1], s: 2.0};
 /**
- * The back room: the four bowls of salt (salt 0..1 = how black), the wall clock, the floor lamp, the paper charm on the
- * door, the boy in the middle with the Buddha (and his shadow on the back wall from the lamp; shadowHat 0..1 puts a
- * hat on it). Leave the boy out with boy={null}.
+ * The back room: the four bowls of salt (salt 0..1 = how black), the wall clock, the floor lamp, the bar across the
+ * paper door (bar 0..1 slides it in), the boy in the middle hugging his knees (and his shadow on the back wall from the
+ * lamp; shadowHat 0..1 puts a hat on it). Leave the boy out with boy={null}.
  */
-export const BackRoom: React.FC<{f: number; salt?: number; bowls?: number; clock?: [number, number]; charm?: number; buddha?: boolean; boy?: PP | null; shadowHat?: number; shadowGrow?: number; lampK?: number; behind?: React.ReactNode}> = ({f, salt = 0, bowls = 4, clock, charm = 1, buddha = true, boy = {}, shadowHat = 0, shadowGrow = 0, lampK = 1, behind = null}) => {
+export const BackRoom: React.FC<{f: number; salt?: number; bowls?: number; clock?: [number, number]; bar?: number; boy?: PP | null; shadowHat?: number; shadowGrow?: number; lampK?: number; behind?: React.ReactNode}> = ({f, salt = 0, bowls = 4, clock, bar = 1, boy = {}, shadowHat = 0, shadowGrow = 0, lampK = 1, behind = null}) => {
 	const B = BOY_ROOM;
 	// his shadow from the floor lamp, on the bare back wall between the alcove and the paper door (never on the door)
 	const SX = 905;
@@ -199,7 +199,7 @@ export const BackRoom: React.FC<{f: number; salt?: number; bowls?: number; clock
 				</g>
 			) : null}
 			{clock ? <Clock x={R.clock[0]} y={R.clock[1]} h={clock[0]} m={clock[1]} frame={f} r={46} /> : null}
-			{charm > 0 ? <Charm x={1306} y={300} s={1.3} frame={f} k={charm} /> : null}
+			<DoorBar x0={R.shoji[0]} x1={R.shoji[2]} y={560} k={bar} frame={f} />
 			{R.corners.slice(0, Math.min(2, bowls)).map(([x, y], i) => (
 				<SaltBowl key={i} x={x} y={y} s={1.0} k={salt} frame={f} />
 			))}
@@ -211,7 +211,6 @@ export const BackRoom: React.FC<{f: number; salt?: number; bowls?: number; clock
 			{boy ? (
 				<g>
 					<Person is={Boy} name="boy" x={B.x} y={B.y} s={B.s} pose="floor" frame={f} arms="hugKnees" look={[0, 0.2]} mouth="flat" child {...boy} />
-					{buddha ? <Tint><Buddha x={B.x} y={B.y - 52} s={1.3} frame={f} /></Tint> : null}
 				</g>
 			) : null}
 		</g>
@@ -292,18 +291,19 @@ export const Passing: React.FC<{t: number; speed?: number; her?: number; f: numb
 	);
 };
 
-/** the three on the back bench facing us (uncle, the boy under the blanket, uncle), praying; Grandpa at the wheel */
-export const InVan: React.FC<{f: number; t: number; pray?: number; blanket?: number; driver?: boolean; boyP?: PP; growBlanket?: number}> = ({f, t, pray = 1, blanket = 1, driver = true, boyP = {}, growBlanket = 0}) => {
+/** the three on the back bench facing us (uncle, the boy under the blanket, uncle), the uncles with their eyes shut
+ *  tight and their hands gripping their knees, saying nothing; Grandpa at the wheel */
+export const InVan: React.FC<{f: number; t: number; blanket?: number; driver?: boolean; boyP?: PP; growBlanket?: number}> = ({f, t, blanket = 1, driver = true, boyP = {}, growBlanket = 0}) => {
 	const s = 2.0;
 	const seatH = (V.floor - V.seat) / s;
-	const arms = pray > 0.5 ? PRAY : 'lap';
+	const arms = {l: [30, -40] as [number, number], r: [30, -40] as [number, number]};
 	const shake = Math.sin(t * 9) * 1.2;
 	return (
 		<g>
-			<Person is={Uncle1} name="uncle1" x={V.places[0]} y={V.floor + shake} s={s} pose="sit" seatH={seatH} frame={f} arms={arms} eyes="closed" brows="worried" mouth="flat" talk={pray > 0.5 ? 0.25 + 0.2 * Math.abs(Math.sin(t * 6)) : 0} viseme="o" />
+			<Person is={Uncle1} name="uncle1" x={V.places[0]} y={V.floor + shake} s={s} pose="sit" seatH={seatH} frame={f} arms={arms} eyes="closed" brows="worried" mouth="frown" />
 			{blanket < 1 ? <Person is={Boy} name="boy" x={V.places[1]} y={V.floor + shake} s={s} pose="sit" seatH={seatH / 0.62} frame={f} arms="lap" child {...boyP} /> : null}
 			{blanket > 0 ? <Blanket x={V.places[1]} y={V.seat + shake} s={s * (1 + growBlanket * 0.45)} frame={f} k={blanket} shiver={0.6} /> : null}
-			<Person is={Uncle2} name="uncle2" x={V.places[2]} y={V.floor + shake} s={s} pose="sit" seatH={seatH} frame={f} arms={arms} eyes="closed" brows="worried" mouth="flat" talk={pray > 0.5 ? 0.25 + 0.2 * Math.abs(Math.sin(t * 6 + 1)) : 0} viseme="o" />
+			<Person is={Uncle2} name="uncle2" x={V.places[2]} y={V.floor + shake} s={s} pose="sit" seatH={seatH} frame={f} arms={arms} eyes="closed" brows="worried" mouth="frown" />
 			{driver ? <Person is={Grandpa} name="grandpa" x={V.driver[0]} y={V.driver[1]} s={2.0} pose="sit" seatH={(V.floor - 727) / 2.0} reach={[70, 30]} frame={f} turn={0.75} look={[1, 0]} arms={{l: [70, 35], r: [78, 22]}} brows="worried" mouth="flat" edge /> : null}
 		</g>
 	);

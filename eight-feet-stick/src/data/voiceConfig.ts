@@ -59,7 +59,7 @@ const ELEVEN_MODEL = 'eleven_v3';
 const OPENAI_MODEL = 'gpt-4o-mini-tts';
 
 // Kenta tells the story twenty years later (calm - a little too calm); Kenta at twelve; his grandparents; a neighbour
-// praying in the van; and her: "po... po... po...". Japanese voices reading English: generic Fish public-library
+// in the van (no lines); and her: "po... po... po...". Japanese voices reading English: generic Fish public-library
 // voices (no celebrity, anime-character or TV-narrator clones), auditioned with scripts/voice/fish_cast.py.
 const FB = {
 	f: {kokoro: {blend: [['af_heart', 1]] as Array<[string, number]>, lang: 'en-us' as const}, chatterbox: {reference: 'voice-references/narrator.wav', exaggeration: 0.5}, elevenlabs: {voiceName: 'Sarah', model: ELEVEN_MODEL}, openai: {voice: 'coral', model: OPENAI_MODEL}, azure: {voice: 'en-US-JennyNeural'}, polly: {voice: 'Danielle', engine: 'generative' as const}},
@@ -86,7 +86,7 @@ export const VOICES: Record<CharacterId, CharacterVoice> = {
 		{referenceId: '702e924a7d20448baf1fbe0d225e9f69', voiceName: 'Grandmother (old, calm, warm storyteller)'}, {pan: 0.08, lufs: -20}, 'f'),
 	her: v('her', 'Her', 'Eight feet tall, behind the hedge: a deep, slow "po... po... po...", like a man trying to say a word he has forgotten.',
 		{referenceId: 'ae42ac05a4694478b190fc46982199c4', voiceName: 'Narration (very low)'}, {pitchSemitones: -1.5, lufs: -21}, 'm'),
-	uncle: v('uncle', 'An uncle', 'A neighbour in the van, praying under his breath.',
+	uncle: v('uncle', 'An uncle', 'A neighbour in the van, eyes shut tight (no lines).',
 		{referenceId: 'c3f03b898d1948ff96872bc324687b93', voiceName: 'Reading man (middle-aged, deep, calm)'}, {pan: -0.15, lufs: -24}, 'm'),
 };
 

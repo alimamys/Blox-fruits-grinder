@@ -1,6 +1,6 @@
 // 9. THE LETTER - "Tonight, I read it." Grandpa's voice: the salt turned black all at once because she was in the
 // middle of the room; the boy didn't answer about the carp; in the morning they carried HER out of the village, past
-// the statues. "I don't know where Kenta is. Some evenings, I hear him at the hedge... Don't let it near the baby."
+// the old pines. "I don't know where Kenta is. Some evenings, I hear him at the hedge... Don't let it near the baby."
 import React from 'react';
 import {Boy, Grandpa} from '../components/characters/Cast';
 import {Person} from '../stick/goat';
@@ -70,7 +70,7 @@ export const Letter: React.FC = () => {
 			return (
 				<g>
 					<Passing t={t} f={f} speed={0.8} />
-					<InVan f={f} t={t} pray={1} blanket={1} growBlanket={ramp(t, T('grandpa_015_blanket', 0.4), T('grandpa_015_blanket', 0.95))} />
+					<InVan f={f} t={t} blanket={1} growBlanket={ramp(t, T('grandpa_015_blanket', 0.4), T('grandpa_015_blanket', 0.95))} />
 				</g>
 			);
 		// the yard at night: old Grandpa alone, listening; the white hat going along the top of the hedge

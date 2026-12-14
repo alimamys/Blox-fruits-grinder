@@ -48,13 +48,13 @@ export const Thumb: React.FC<{v: 'A' | 'B' | 'C'}> = ({v}) => {
 			</AbsoluteFill>
 		);
 	}
-	// C: in the van, the uncles praying, the boy under the blanket, and her outside the window keeping pace
+	// C: in the van, the uncles with their eyes shut, the boy under the blanket, and her outside the window keeping pace
 	return (
 		<AbsoluteFill style={{background: '#000'}}>
 			<AbsoluteFill style={pop}>
 				<Stage set="van_inside" z={1.45} f={[700, 470]} t={0}>
 					<Passing t={0.3} f={0} speed={0.8} her={1} />
-					<InVan f={0} t={0} pray={1} blanket={1} driver={false} />
+					<InVan f={0} t={0} blanket={1} driver={false} />
 				</Stage>
 			</AbsoluteFill>
 			<Words x={50} y={600} rot={-3} align="right" lines={[{t: "DON'T", c: '#fff', size: 180}, {t: 'LOOK', c: '#ff3b30', size: 210}]} />

@@ -8,7 +8,7 @@ export type CharacterId =
 	| 'grandpa'
 	| 'grandma'
 	| 'her' // "po... po... po..."
-	| 'uncle'; // a neighbour praying in the van
+	| 'uncle'; // a neighbour in the van (no lines)
 
 /** Emotional performance tags. Providers translate these into whatever they support. */
 export type Emotion =

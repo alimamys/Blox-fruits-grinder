@@ -8,7 +8,7 @@ other stick films (Remotion, 24 fps, 1920x1080). Script: `SCRIPT.md`. Upload tex
 - `src/data/` - the script as data (lines, scenes, sound cues); `src/data/generated/` is written by `npm run retime`
   from the real voice durations.
 - `src/components/characters/Cast.tsx` - Kenta, the boy, Grandpa, Grandma, the uncles, Dad, her.
-- `src/stick/eight.tsx` - her (stretched to eight feet, the white hat), the stone statue, salt bowls, charm, Buddha,
+- `src/stick/eight.tsx` - her (stretched to eight feet, the white hat), the old pine (and its split), salt bowls, door bar,
   carp, blanket and the other props. `src/stick/kit.tsx` - sets, lights, camera, set geometry (`GEO`).
 - `src/scenes/` - one file per scene; `common.tsx` holds the shared set-ups (desk and lamp shadow, back room, van, hat
   over the hedge).

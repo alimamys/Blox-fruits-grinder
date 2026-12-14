@@ -7,7 +7,7 @@ build_real_sfx.py (normalising, seamless bed loops, credits):
   chopsticks    - chopsticks laid down on a wooden table
   bowl_drop     - a rice bowl dropped on the table: the knock and the rocking rattle
   dog_whine     - the dog in the yard whining
-  stone_crack   - a small stone statue cracking down the middle
+  tree_split    - a huge old pine splitting down the middle: a deep wooden crack and the groan of the two halves
   salt_hiss     - the salt in the bowls hissing as it goes black
 
     .venv/bin/python scripts/sfx/build_eight_sfx.py            # build all of them
@@ -42,7 +42,6 @@ FSD_IDS = [
     435557,  # cup put down on a table (CC-BY)
     417724,  # plate and bowl rocking, clatter (CC0)
     127111,  # dog crying for a hug (CC0)
-    381261,  # concrete plate breaking (CC-BY)
     415289,  # stick breaking (CC-BY)
     405755,  # water into a hot pan, sizzle (CC0)
 ]
@@ -148,14 +147,16 @@ def dog_whine():
     return fade(reverb(x, 'bedroom', wet=0.2), 0.02, 0.9)
 
 
-@sfx('stone_crack', 'oneshot', -5.0, 2.6, 'a small stone statue cracking down the middle')
-def stone_crack():
-    brk = first_hit('fsd:381261', 1.6, thr=-36)
-    brk = vari(brk, semis(-4))
-    snap = vari(first_hit('fsd:415289', 0.6, thr=-36), semis(-7))
-    x = mix((lp(snap, 5000), 0.0, 0.8), (lp(brk, 7000), 0.05, 1.0), length=2.6)
-    x = reverb(x, 'bedroom', wet=0.08)
-    return fade(x, 0.0, 0.8)
+@sfx('tree_split', 'oneshot', -5.0, 3.0, 'a huge old pine splitting down the middle')
+def tree_split():
+    snap = first_hit('fsd:415289', 0.6, thr=-36)
+    deep = vari(snap, semis(-14))   # the trunk: a deep, slow crack
+    mid = vari(snap, semis(-7))     # the split running up through it
+    hi = vari(snap, semis(-2))      # splinters
+    groan = lp(vari(snap, semis(-24)), 900)  # the two halves leaning apart
+    x = mix((lp(deep, 3000), 0.0, 1.0), (lp(mid, 5000), 0.07, 0.75), (lp(hi, 8000), 0.16, 0.4), (groan, 0.35, 0.9), length=3.0)
+    x = reverb(x, 'bedroom', wet=0.1)
+    return fade(x, 0.0, 1.2)
 
 
 @sfx('salt_hiss', 'oneshot', -7.0, 2.6, 'the salt in the bowls hissing as it goes black')
@@ -168,7 +169,7 @@ def salt_hiss():
     return fade(x[: secs(2.6)], 0.5, 1.0)
 
 
-EIGHT = ['cicadas', 'summer_night', 'chopsticks', 'bowl_drop', 'dog_whine', 'stone_crack', 'salt_hiss']
+EIGHT = ['cicadas', 'summer_night', 'chopsticks', 'bowl_drop', 'dog_whine', 'tree_split', 'salt_hiss']
 
 if __name__ == '__main__':
     names = sys.argv[1:] or EIGHT

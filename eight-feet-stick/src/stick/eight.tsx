@@ -1,6 +1,6 @@
 // "Eight Feet Tall" pieces in the stick look: a figure stretched taller than a person can be (the legs grow, the head
-// and shoulders keep their size), her wide white hat, a person as a flat shadow, the little stone statue in its red bib
-// (and cracked in half), the bowls of salt (white -> black), the paper charm, the wooden Buddha, the split-tailed carp,
+// and shoulders keep their size), her wide white hat, a person as a flat shadow, the huge old pine at the edge of the
+// village (it can split in two), the bowls of salt (white -> black), the bar across the door, the split-tailed carp,
 // the low table, rice bowls, the blanket over a head, the dog's eyes under the porch, a wall clock.
 import React, {useId} from 'react';
 import {HerBody} from '../components/characters/Cast';
@@ -146,38 +146,78 @@ export const Her: React.FC<AnyP & {x: number; y: number; s: number; e: number; f
 	);
 };
 
-// ---------------------------------------------------------------------------------------------------- the stone statue
-/** the little stone statue (jizo) in a red bib on a stone base; (x, y) = the base's bottom; crack 0..1 splits it in two */
-export const Jizo: React.FC<{x: number; y: number; s?: number; frame: number; crack?: number}> = ({x, y, s = 1, frame, crack = 0}) => {
+// ---------------------------------------------------------------------------------------------------- the old pine
+/**
+ * The huge old pine at the edge of the village: a twisted trunk and flat, cloud-like tiers of needles; (x, y) = the foot
+ * of the trunk. split 0..1 splits it down the middle - the two halves lean apart and the pale wood shows inside.
+ */
+export const Pine: React.FC<{x: number; y: number; s?: number; frame: number; split?: number}> = ({x, y, s = 1, frame, split = 0}) => {
 	const sd = 960 + boilOf(frame, 4) * 7;
 	const id = uid();
-	const gap = crack * 14;
-	const half = (side: -1 | 1) => (
-		<g transform={`translate(${side * gap} ${crack * 4}) rotate(${side * crack * 6} 0 0)`} clipPath={`url(#jz${id}${side < 0 ? 'l' : 'r'})`}>
-			<path d={wobPoly([[-34, 0], [34, 0], [30, -20], [-30, -20]], sd + 1, 1)} fill="#8d8a84" stroke={INK} strokeWidth={4} />
-			<path d={wobPoly([[-24, -20], [24, -20], [26, -62], [16, -84], [-16, -84], [-26, -62]], sd + 2, 1)} fill="#a7a49c" stroke={INK} strokeWidth={4} />
-			<path d={wobCircle(0, -100, 20, sd + 3, 1)} fill="#aeaba3" stroke={INK} strokeWidth={4} />
-			<path d={wobPoly([[-22, -80], [22, -80], [0, -46]], sd + 4, 1)} fill="#c8301f" stroke={INK} strokeWidth={3.5} />
-			<path d={wobLine(-7, -100, -3, -100, sd + 5, 0.3)} stroke={INK} strokeWidth={3} />
-			<path d={wobLine(3, -100, 7, -100, sd + 6, 0.3)} stroke={INK} strokeWidth={3} />
-			<path d={wobPoly([[-10, -56], [10, -56], [6, -34], [-6, -34]], sd + 7, 0.6)} fill="#9c998f" stroke={INK} strokeWidth={2.5} />
+	const pads: Array<[number, number, number, number]> = [
+		[-92, -232, 88, 30],
+		[84, -300, 96, 32],
+		[-64, -372, 84, 30],
+		[44, -442, 90, 32],
+		[-8, -500, 62, 26],
+	];
+	const trunk: Pt[] = [[-26, 0], [-20, -80], [-30, -170], [-16, -262], [-6, -342], [2, -430], [14, -430], [10, -342], [10, -262], [-2, -170], [8, -80], [26, 0]];
+	const tree = (
+		<g>
+			{pads.map(([px, py], i) => (
+				<path key={`b${i}`} d={wobLine(px > 0 ? 4 : -8, py + 34, px * 0.82, py + 6, sd + 20 + i, 1.2)} stroke="#4a3322" strokeWidth={11} strokeLinecap="round" fill="none" />
+			))}
+			<path d={wobPoly(trunk, sd + 1, 1.2)} fill="#5b3f2c" stroke={INK} strokeWidth={4} strokeLinejoin="round" />
+			<path d={wobLine(-14, -40, -10, -150, sd + 2, 1)} stroke="#3e2a1c" strokeWidth={3} fill="none" />
+			<path d={wobLine(2, -200, -2, -320, sd + 3, 1)} stroke="#3e2a1c" strokeWidth={3} fill="none" />
+			{pads.map(([px, py, rx, ry], i) => (
+				<g key={`p${i}`}>
+					<path d={wobEllipse(px, py, rx, ry, sd + 30 + i, 3)} fill="#2d5434" stroke={INK} strokeWidth={4} />
+					<path d={wobEllipse(px - rx * 0.1, py - ry * 0.35, rx * 0.72, ry * 0.42, sd + 40 + i, 2)} fill="#45754a" />
+				</g>
+			))}
 		</g>
 	);
-	const crackPath = 'M2,-124 L-4,-104 L5,-86 L-3,-62 L4,-40 L-2,-18 L3,4';
+	// the split runs from the crown down to a point above the stump; the stump stays planted and the two halves lean apart
+	const cutPts: Pt[] = [[2, -560], [-6, -470], [6, -400], [-4, -330], [5, -260], [-3, -190], [0, -120]];
+	const cut = cutPts.map(([px, py]) => `L${px},${py}`).join(' ');
+	const face = (dx: number) => `M${cutPts.map(([px, py]) => `${px},${py}`).join(' L')} L${cutPts.slice().reverse().map(([px, py]) => `${px + dx},${py}`).join(' L')} Z`;
+	const a = split * 13;
+	const trunkD = wobPoly(trunk, sd + 1, 1.2);
 	return (
 		<g transform={`translate(${x} ${y}) scale(${s})`}>
 			<defs>
-				<clipPath id={`jz${id}l`}>
-					<path d={`M-80,-140 L2,-140 ${crackPath.replace('M2,-124', 'L2,-124')} L3,10 L-80,10 Z`} />
+				<clipPath id={`pn${id}l`}>
+					<path d={`M-260,-560 ${cut} L-260,-120 Z`} />
 				</clipPath>
-				<clipPath id={`jz${id}r`}>
-					<path d={`M80,-140 L2,-140 ${crackPath.replace('M2,-124', 'L2,-124')} L3,10 L80,10 Z`} />
+				<clipPath id={`pn${id}r`}>
+					<path d={`M260,-560 ${cut} L260,-120 Z`} />
+				</clipPath>
+				<clipPath id={`pn${id}s`}>
+					<path d="M-260,-120 L-14,-121 L-6,-132 L2,-114 L9,-128 L260,-120 L260,20 L-260,20 Z" />
+				</clipPath>
+				<clipPath id={`pn${id}t`}>
+					<path d={trunkD} />
 				</clipPath>
 			</defs>
-			<ellipse cx={0} cy={2} rx={44} ry={6} fill="#000" opacity={0.25} />
-			{half(-1)}
-			{half(1)}
-			{crack > 0 && crack < 0.25 ? <path d={crackPath} stroke={INK} strokeWidth={3} fill="none" opacity={crack * 4} /> : null}
+			<ellipse cx={0} cy={4} rx={70} ry={9} fill="#000" opacity={0.25} />
+			{split > 0 ? (
+				<>
+					<g transform={`rotate(${-a} -6 -120)`} clipPath={`url(#pn${id}l)`}>
+						{tree}
+						<path d={face(-9)} fill="#e9d6ad" clipPath={`url(#pn${id}t)`} />
+					</g>
+					<g transform={`rotate(${a} 6 -120)`} clipPath={`url(#pn${id}r)`}>
+						{tree}
+						<path d={face(9)} fill="#e9d6ad" clipPath={`url(#pn${id}t)`} />
+					</g>
+					<g clipPath={`url(#pn${id}s)`}>{tree}</g>
+					<path d="M-16,-121 L-6,-132 L2,-114 L9,-128 L18,-121 L10,-118 L2,-110 L-8,-122 Z" fill="#e9d6ad" stroke={INK} strokeWidth={3} strokeLinejoin="round" />
+				</>
+			) : (
+				tree
+			)}
+			{split > 0 && split < 0.3 ? <path d={`M2,-560 ${cut}`} stroke={INK} strokeWidth={4} fill="none" opacity={1 - split / 0.3} /> : null}
 		</g>
 	);
 };
@@ -198,30 +238,19 @@ export const SaltBowl: React.FC<{x: number; y: number; s?: number; k?: number; f
 	);
 };
 
-/** the paper charm (ofuda): a long strip with a red seal and black brush strokes */
-export const Charm: React.FC<{x: number; y: number; s?: number; frame: number; k?: number}> = ({x, y, s = 1, frame, k = 1}) => {
+/** the wooden bar across the paper door (barred from the inside): two brackets on the frame, the bar slides in from
+ *  the right (k 0..1); (x0, x1) = the door's edges, y = the bar's height */
+export const DoorBar: React.FC<{x0: number; x1: number; y: number; k: number; frame: number}> = ({x0, x1, y, k, frame}) => {
 	const sd = 980 + boilOf(frame, 4) * 7;
+	const len = x1 - x0 + 60;
+	const right = x1 + 30 + (1 - k) * (len + 40);
 	return (
-		<g transform={`translate(${x} ${y}) scale(${s})`} opacity={k}>
-			<path d={wobPoly([[-16, 0], [16, 0], [16, 110], [-16, 110]], sd + 1, 0.6)} fill="#f1ead6" stroke={INK} strokeWidth={3} />
-			<path d={wobLine(0, 14, 0, 46, sd + 2, 1.2)} stroke="#1a1414" strokeWidth={6} strokeLinecap="round" />
-			<path d={wobLine(-8, 28, 8, 26, sd + 3, 1)} stroke="#1a1414" strokeWidth={4} strokeLinecap="round" />
-			<path d={wobLine(0, 58, 0, 96, sd + 4, 1.2)} stroke="#1a1414" strokeWidth={5} strokeLinecap="round" />
-			<path d={wobCircle(0, 76, 8, sd + 5, 0.6)} fill="#c8301f" opacity={0.85} />
-		</g>
-	);
-};
-
-/** a little wooden Buddha, seated (x, y = its bottom) */
-export const Buddha: React.FC<{x: number; y: number; s?: number; frame: number}> = ({x, y, s = 1, frame}) => {
-	const sd = 990 + boilOf(frame, 4) * 7;
-	return (
-		<g transform={`translate(${x} ${y}) scale(${s})`}>
-			<path d={wobPoly([[-22, 0], [22, 0], [18, -12], [-18, -12]], sd + 1, 0.6)} fill="#8a5a32" stroke={INK} strokeWidth={3} />
-			<path d={wobPoly([[-16, -10], [16, -10], [12, -34], [-12, -34]], sd + 2, 0.6)} fill="#a8723f" stroke={INK} strokeWidth={3} />
-			<path d={wobCircle(0, -44, 10, sd + 3, 0.5)} fill="#b07a44" stroke={INK} strokeWidth={3} />
-			<path d={wobLine(-4, -44, -1, -44, sd + 4, 0.2)} stroke={INK} strokeWidth={2} />
-			<path d={wobLine(1, -44, 4, -44, sd + 5, 0.2)} stroke={INK} strokeWidth={2} />
+		<g>
+			{k > 0 ? <path d={wobPoly([[right - len, y - 14], [right, y - 14], [right, y + 14], [right - len, y + 14]], sd + 1, 1)} fill="#7a5434" stroke={INK} strokeWidth={4} /> : null}
+			{k > 0 ? <path d={wobLine(right - len + 20, y - 3, right - 20, y - 4, sd + 2, 1)} stroke="#5c3e26" strokeWidth={3} /> : null}
+			{[x0 + 6, x1 - 6].map((bx, i) => (
+				<path key={i} d={wobPoly([[bx - 14, y - 22], [bx + 14, y - 22], [bx + 14, y + 22], [bx - 14, y + 22]], sd + 3 + i, 0.6)} fill="#3d3a36" stroke={INK} strokeWidth={3} />
+			))}
 		</g>
 	);
 };
@@ -353,9 +382,6 @@ export const Blanket: React.FC<{x: number; y: number; s: number; frame: number; 
 		</g>
 	);
 };
-
-/** praying hands for a figure standing/sitting front-on: palms together in front of the chest */
-export const PRAY = {l: [36, -128] as [number, number], r: [36, -128] as [number, number]};
 
 /** the village bus (side view, facing right): cream and green, a row of windows; (x, y) = the road under its middle */
 export const Bus: React.FC<{x: number; y: number; s?: number; frame: number; dist?: number}> = ({x, y, s = 1, frame, dist = 0}) => {

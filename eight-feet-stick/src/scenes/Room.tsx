@@ -1,4 +1,4 @@
-// 6. THE ROOM - a bowl of salt in each corner, a paper charm on the door, a little wooden Buddha in his hands. "Don't
+// 6. THE ROOM - a bowl of salt in each corner; Grandpa shows him how to bar the paper door. "Don't
 // open it until seven. Not for anyone. Not even for me." One o'clock: all four bowls turn black at the same time. Two
 // o'clock: someone knocks. Grandpa's voice, Grandpa's shadow on the paper - Grandpa's height. "What did we catch at the
 // river on Tuesday?" He doesn't answer. "...Please, Kenta."
@@ -6,7 +6,6 @@ import React from 'react';
 import {Grandma, Grandpa} from '../components/characters/Cast';
 import {Person} from '../stick/goat';
 import {GEO, lerp, ramp, shot, Shots, useStick, walk, type Shot} from '../stick/kit';
-import {Charm, SaltBowl} from '../stick/eight';
 import {BackRoom, BOY_ROOM, DoorShadow} from './common';
 
 const R = GEO.room;
@@ -14,10 +13,11 @@ const B = BOY_ROOM;
 const SH = R.shoji;
 
 export const Room: React.FC = () => {
-	const {f, t, at, end, talk} = useStick();
+	const {f, t, at, end, talk, word} = useStick();
 	const T = (id: string, k = 0) => at(id) + k * (end(id) - at(id));
-	const tCharm = T('kenta_021_salt', 0.55);
-	const tBuddha = T('kenta_021_salt', 0.8);
+	// "Grandpa showed me how to bar the door." - he slides the bar in, and out again; then walks over to the boy
+	const tShow = word('kenta_021_salt', 'showed', 0.6);
+	const tWalkIn = at('grandpa_007_bar') - 0.1;
 	const tNight = at('night');
 	const tOne = at('kenta_023_one');
 	const tSalt = at('salt');
@@ -28,10 +28,8 @@ export const Room: React.FC = () => {
 	const shots: Shot[] = [
 		// "Grandma put a bowl of salt in each corner of the room."
 		shot(0, 'backroom_night', 1.0, 1.04, [960, 560], [960, 560], {tag: 'set'}),
-		// "Grandpa pasted a paper charm on the door"
-		shot(tCharm - 0.3, 'backroom_night', 1.8, 1.9, [SH[0] + 200, 370], [SH[0] + 200, 365], {tag: 'set'}),
-		// "...and put a little wooden Buddha in my hands."
-		shot(tBuddha, 'backroom_night', 2.2, 2.3, [B.x, 820], [B.x, 820], {tag: 'set'}),
+		// "Grandpa showed me how to bar the door."
+		shot(tShow - 0.4, 'backroom_night', 1.5, 1.6, [1240, 610], [1250, 600], {tag: 'set'}),
 		// "Bar the door from the inside. Don't open it until seven..."
 		shot(at('grandpa_007_bar'), 'backroom_night', 1.5, 1.6, [1080, 680], [1080, 670], {tag: 'set'}),
 		// "She can use our voices..."
@@ -74,9 +72,10 @@ export const Room: React.FC = () => {
 		const clock: [number, number] = t < tOne - 2 ? [11, 40] : t < tOne + 6 ? [1, Math.min(4, (t - tOne) * 0.6)] : t < at('kenta_025_two') ? [1, 40] : [2, Math.min(5, (t - at('kenta_025_two')) * 0.5)];
 		// setting up: Grandma puts down the bowls one by one; Grandpa at the door, then with the boy
 		const nBowls = setUp ? Math.min(4, Math.floor(1 + ramp(t, 0.2, T('kenta_021_salt', 0.45)) * 3.99)) : 4;
-		const charm = ramp(t, tCharm, tCharm + 0.5);
-		const gpx = t < tBuddha - 0.4 ? SH[0] + 160 : t < at('grandpa_008_voices') + 1.5 ? B.x + 230 : lerp(B.x + 230, SH[0] + 200, ramp(t, at('grandpa_008_voices') + 1.5, tNight - 0.2));
-		const gw = walk(t, tBuddha - 0.7, tBuddha - 0.1, SH[0] + 160, B.x + 230, 1.6);
+		// the bar: slid in to show him, then out again; at night it stays across the door
+		const demo = ramp(t, tShow + 0.3, tShow + 1.1) * (1 - ramp(t, tShow + 2.2, tShow + 2.9));
+		const gpx = t < tWalkIn - 0.4 ? SH[0] + 160 : t < at('grandpa_008_voices') + 1.5 ? B.x + 230 : lerp(B.x + 230, SH[0] + 200, ramp(t, at('grandpa_008_voices') + 1.5, tNight - 0.2));
+		const gw = walk(t, tWalkIn - 0.7, tWalkIn - 0.1, SH[0] + 160, B.x + 230, 1.6);
 		const knock = t > tKnock && t < tKnock + 1.3 ? Math.abs(Math.sin((t - tKnock) * 7.2)) : 0;
 		const shadowK = ramp(t, tKnock - 0.5, tKnock) * (1 - ramp(t, tGone, tGone + 1.4));
 		const bow = ramp(t, tSil + 0.8, tPlease + 0.4);
@@ -84,15 +83,13 @@ export const Room: React.FC = () => {
 		const mx = lerp(R.corners[0][0] + 60, R.corners[1][0] - 60, ramp(t, 0.2, T('kenta_021_salt', 0.45)));
 		return (
 			<g>
-				<BackRoom f={f} salt={salt} bowls={nBowls} clock={setUp ? undefined : clock} charm={setUp ? charm : 1} buddha={!setUp || t > tBuddha + 0.3} boy={{look: t > tKnock ? [0.7, -0.1] : [0, 0.35], eyes: t > tSalt && t < tSalt + 3 ? 'wide' : 'dot', ...grip}} behind={setUp ? (
+				<BackRoom f={f} salt={salt} bowls={nBowls} clock={setUp ? undefined : clock} bar={setUp ? demo : 1} boy={{look: t > tKnock ? [0.7, -0.1] : [0, 0.35], eyes: t > tSalt && t < tSalt + 3 ? 'wide' : 'dot', ...grip}} behind={setUp ? (
 					<g>
 						{t < T('kenta_021_salt', 0.5) ? <Person is={Grandma} name="grandma" overlapOk x={mx} y={R.wall[3] + 40} s={1.5} frame={f} turn={0.6} look={[1, 0.6]} lean={18} arms="handsForward" talk={md.talk} viseme={md.viseme} mouth="flat" /> : null}
-						<Person is={Grandpa} name="grandpa" x={gw.moving ? gw.x : gpx} y={R.wall[3] + 150} s={1.7} frame={f} turn={t < tBuddha - 0.4 ? 0.2 : -0.3} back={t < tCharm + 0.6 && t > tCharm - 0.4} look={[-0.8, 0.4]} arms={t > tCharm - 0.2 && t < tCharm + 0.6 ? 'oneArmUp' : t > tBuddha - 0.3 && t < tBuddha + 0.6 ? {l: [8, 4], r: [60, -20]} : 'down'} talk={gd.talk} viseme={gd.viseme} brows="worried" mouth="flat" pose={gw.moving ? 'walk' : 'stand'} phase={gw.phase} />
+						<Person is={Grandpa} name="grandpa" x={gw.moving ? gw.x : gpx} y={R.wall[3] + 150} s={1.7} frame={f} turn={t < tWalkIn - 0.4 ? 0.2 : -0.3} back={t > tShow && t < tShow + 2.9} look={[-0.8, 0.4]} arms={t > tShow + 0.1 && t < tShow + 3.0 ? {l: [8, 4], r: [62, -58]} : 'down'} talk={gd.talk} viseme={gd.viseme} brows="worried" mouth="flat" pose={gw.moving ? 'walk' : 'stand'} phase={gw.phase} />
 					</g>
 				) : null} />
 				<DoorShadow f={f} k={shadowK} knock={knock} bow={bow} />
-				{void Charm}
-				{void SaltBowl}
 			</g>
 		);
 	};

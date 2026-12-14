@@ -28,7 +28,7 @@ export const Boy = mk({hair: 'short', seed: 82, palette: PAL.boy, child: true});
 export const Grandpa = mk({hair: 'grayShort', seed: 83, palette: PAL.grandpa, glasses: true, wrinkles: true});
 /** Grandma: grey hair in a bun, a plum-coloured blouse under a white apron */
 export const Grandma = mk({female: true, hair: 'bun', seed: 84, palette: PAL.grandma, vest: '#efe9dc', wrinkles: true});
-/** the two uncles in the van: dark clothes, praying */
+/** the two uncles in the van: dark clothes, eyes shut tight */
 export const Uncle1 = mk({hair: 'short', seed: 85, palette: PAL.uncle1});
 export const Uncle2 = mk({hair: 'grayShort', seed: 86, palette: PAL.uncle2, mustache: '#5a5550', wrinkles: true});
 /** Kenta's father at the station: a white short-sleeved shirt, glasses */

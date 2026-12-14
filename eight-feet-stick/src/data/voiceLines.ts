@@ -77,12 +77,12 @@ const OPEN: VoiceLine[] = [
 ];
 
 // ---------------------------------------------------------------------------
-// 2. THE VILLAGE - rice fields; a little stone statue in a red bib on every road in
+// 2. THE VILLAGE - rice fields; one huge old pine tree on every road in
 // ---------------------------------------------------------------------------
 const c2 = scene('village', {emotion: 'warm', intensity: 0.3});
 const VILLAGE: VoiceLine[] = [
 	c2.k('kenta_005_twelve', "I was twelve. Every summer, my parents sent me to my grandparents' village in the mountains.", {pauseAfter: 0.4}),
-	c2.k('kenta_006_statues', 'Rice fields, one bus a day, and on every road into the village, a little stone statue in a red bib.', {pauseAfter: 0.4}),
+	c2.k('kenta_006_pines', 'Rice fields, one bus a day, and on every road into the village, one huge old pine tree.', {pauseAfter: 0.4}),
 	c2.k('kenta_007_safe', 'Grandma said they kept the village safe. I never asked from what.', {emotion: 'serious', pauseAfter: 0.6}),
 ];
 
@@ -126,19 +126,19 @@ const DINNER: VoiceLine[] = [
 	c5.b('boy_002_no', 'No, Grandpa.', {emotion: 'unnaturally_calm', pace: 0.9, pauseAfter: 0.6}),
 	c5.k('kenta_020_lied', "I don't know why I lied.", {pace: 0.92, pauseAfter: 0.7}),
 	c5.g('grandpa_004_woman', 'There is a woman who walks the edge of this village. Eight feet tall. When she wants a child, she takes him.', {emotion: 'serious', intensity: 0.5, pace: 0.9, pauseAfter: 0.4, fishTags: '[low, serious]'}),
-	c5.g('grandpa_005_statues', "The statues keep her inside. They've held her for a hundred years.", {emotion: 'serious', pace: 0.92, pauseAfter: 0.4}),
+	c5.g('grandpa_005_pines', "The old pines keep her inside. They've held her in for a hundred years.", {emotion: 'serious', pace: 0.92, pauseAfter: 0.4}),
 	c5.g('grandpa_006_tonight', 'Tonight, you sleep in the back room, and you do exactly what I say.', {emotion: 'authoritative', pauseAfter: 0.6, fishTags: '[firm]'}),
 ];
 
 // ---------------------------------------------------------------------------
-// 6. THE ROOM - salt in the corners, a charm on the door; the salt turns black; a knock at two
+// 6. THE ROOM - salt in the corners, the door barred; the salt turns black; a knock at two
 // ---------------------------------------------------------------------------
 const c6 = scene('room', {emotion: 'serious', intensity: 0.4, fearLevel: 2});
 const ROOM: VoiceLine[] = [
-	c6.k('kenta_021_salt', 'Grandma put a bowl of salt in each corner of the room. Grandpa pasted a paper charm on the door, and put a little wooden Buddha in my hands.', {pauseAfter: 0.4}),
+	c6.k('kenta_021_salt', 'Grandma put a bowl of salt in each corner of the room. Grandpa showed me how to bar the door.', {pauseAfter: 0.4}),
 	c6.g('grandpa_007_bar', "Bar the door from the inside. Don't open it until seven. Not for anyone. Not even for me.", {emotion: 'protective', intensity: 0.6, pauseAfter: 0.4, fishTags: '[firm, frightened]'}),
 	c6.g('grandpa_008_voices', "She can use our voices. And don't talk to her, whatever she says.", {emotion: 'protective', intensity: 0.6, pauseAfter: 0.6}),
-	c6.k('kenta_022_watched', 'I sat in the middle of the room with the Buddha in my lap, and I watched the salt.', {pauseAfter: 0.6}),
+	c6.k('kenta_022_watched', 'I sat in the middle of the room, hugging my knees, and I watched the salt.', {pauseAfter: 0.6}),
 	c6.k('kenta_023_one', 'At one o\'clock, the salt started to turn black. All four bowls. At the same time.', {pace: 0.92, pauseAfter: 0.6, fearLevel: 3}),
 	c6.k('kenta_024_close', 'I knew what it meant. She was very close.', {emotion: 'unnaturally_calm', pace: 0.9, pauseAfter: 0.8}),
 	c6.k('kenta_025_two', 'At two o\'clock, someone knocked.', {pace: 0.9, pauseAfter: 0.4, fearLevel: 3}),
@@ -151,19 +151,18 @@ const ROOM: VoiceLine[] = [
 ];
 
 // ---------------------------------------------------------------------------
-// 7. SEVEN O'CLOCK - a blanket over his head; the convoy; the statue at the edge of the village
+// 7. SEVEN O'CLOCK - a blanket over his head; the convoy; the old pine at the edge of the village
 // ---------------------------------------------------------------------------
 const c7 = scene('convoy', {emotion: 'serious', intensity: 0.4, fearLevel: 2});
 const CONVOY: VoiceLine[] = [
 	c7.k('kenta_029_seven', "At seven, Grandma opened the door. She didn't look at me. She put a blanket over my head.", {pauseAfter: 0.4}),
 	c7.m('grandma_002_look', "Don't look at anything. And don't let anything look at you.", {emotion: 'terrified', intensity: 0.5, pace: 0.92, pauseAfter: 0.5, fishTags: '[whispering, frightened]'}),
 	c7.k('kenta_030_cars', "The neighbours had come in their cars. They put me in the back of Grandpa's van, with an uncle on each side,", {pauseAfter: 0.15}),
-	c7.k('kenta_031_line', 'and we drove out in a line, cars in front, cars behind, everyone praying.', {pauseAfter: 0.5}),
-	c7.k('kenta_032_statue', 'As we passed the stone statue at the edge of the village, I heard it.', {pace: 0.94, pauseAfter: 0.5, fearLevel: 3}),
+	c7.k('kenta_031_line', 'and we drove out in a line, cars in front, cars behind. Nobody said a word.', {pauseAfter: 0.5}),
+	c7.k('kenta_032_pine', 'As we passed the old pine at the edge of the village, I heard it.', {pace: 0.94, pauseAfter: 0.5, fearLevel: 3}),
 	c7.h('her_002_po', 'Po... po... po...', {spokenText: 'ぽ… ぽ… ぽ…', pace: 0.8, pauseAfter: 0.6, fishTags: '[deep, slow, low]'}),
-	c7.k('kenta_033_window', 'Right outside my window. The uncles prayed louder. Nobody looked.', {pace: 0.94, pauseAfter: 0.4}),
-	c7.k('kenta_034_cracked', 'Behind us, somebody shouted that the statue had cracked in half. I kept my eyes shut all the way to the station.', {pauseAfter: 0.6}),
-	c7.u('uncle_001_namu', 'Namu Amida Butsu. Namu Amida Butsu. Namu Amida Butsu.', {spokenText: '南無阿弥陀仏… 南無阿弥陀仏… 南無阿弥陀仏…', volume: 0.5, fishTags: '[murmuring, praying]'}),
+	c7.k('kenta_033_window', 'Right outside my window. The uncles shut their eyes tight. Nobody looked.', {pace: 0.94, pauseAfter: 0.4}),
+	c7.k('kenta_034_cracked', 'Behind us, somebody shouted that the old pine had split in half. I kept my eyes shut all the way to the station.', {pauseAfter: 0.6}),
 ];
 
 // ---------------------------------------------------------------------------
@@ -185,7 +184,7 @@ const LETTER: VoiceLine[] = [
 	c9.g('grandpa_012_son', 'Son. I have to tell you what we did.', {emotion: 'grieving', intensity: 0.4, pace: 0.9, pauseAfter: 0.5, fishTags: '[quiet, heavy]'}),
 	c9.g('grandpa_013_black', 'The salt turned black at one o\'clock, all four bowls at once. Salt goes black when she comes near. All four at once means she was in the middle of the room.', {emotion: 'grieving', intensity: 0.4, pace: 0.92, pauseAfter: 0.5}),
 	c9.g('grandpa_014_carp', "I knocked at two. I asked him about the carp. A boy doesn't forget the biggest fish of his life. He didn't answer.", {emotion: 'grieving', intensity: 0.45, pace: 0.92, pauseAfter: 0.5}),
-	c9.g('grandpa_015_blanket', 'In the morning, we put a blanket over its head, and we drove it out of the village ourselves, past the statues. We carried her out.', {emotion: 'grieving', intensity: 0.5, pace: 0.9, pauseAfter: 0.7, fishTags: '[voice breaking]'}),
+	c9.g('grandpa_015_blanket', 'In the morning, we put a blanket over its head, and we drove it out of the village ourselves, past the old pines. We carried her out.', {emotion: 'grieving', intensity: 0.5, pace: 0.9, pauseAfter: 0.7, fishTags: '[voice breaking]'}),
 	c9.g('grandpa_016_hedge', "I don't know where Kenta is. Some evenings, I hear him at the hedge. He can't say his name any more. He just says po... po... po.", {spokenText: "I don't know where Kenta is. Some evenings, I hear him at the hedge. He can't say his name any more. He just says, po... po... po.", emotion: 'grieving', intensity: 0.55, pace: 0.88, pauseAfter: 0.7, fishTags: '[crying quietly]'}),
 	c9.g('grandpa_017_baby', "Don't let it near the baby.", {emotion: 'grieving', intensity: 0.5, pace: 0.85, pauseAfter: 1.0, fishTags: '[whispering]'}),
 ];

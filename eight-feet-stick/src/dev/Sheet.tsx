@@ -3,7 +3,7 @@ import React from 'react';
 import {AbsoluteFill, useCurrentFrame} from 'remotion';
 import {Boy, Dad, Grandma, Grandpa, Kenta, Uncle1, Uncle2} from '../components/characters/Cast';
 import {GEO, Stage} from '../stick/kit';
-import {AsShadow, Blanket, Buddha, Carp, Charm, Chopsticks, Clock, DogEyes, Hat, Her, Jizo, LowTable, RiceBowl, SaltBowl, Stretch} from '../stick/eight';
+import {AsShadow, Blanket, DoorBar, Pine, Carp, Chopsticks, Clock, DogEyes, Hat, Her, LowTable, RiceBowl, SaltBowl, Stretch} from '../stick/eight';
 
 export const SHEET_FRAMES = 4;
 
@@ -30,14 +30,13 @@ export const Sheet: React.FC = () => {
 		return (
 			<AbsoluteFill style={{background: '#8d9aab'}}>
 				<svg viewBox="0 0 1920 1080" width={1920} height={1080}>
-					<Jizo x={150} y={300} s={1.5} frame={f} />
-					<Jizo x={350} y={300} s={1.5} frame={f} crack={0.15} />
-					<Jizo x={550} y={300} s={1.5} frame={f} crack={1} />
+					<Pine x={150} y={420} s={0.7} frame={f} />
+					<Pine x={360} y={420} s={0.7} frame={f} split={0.15} />
+					<Pine x={570} y={420} s={0.7} frame={f} split={1} />
 					<SaltBowl x={750} y={300} s={1.6} k={0} frame={f} />
 					<SaltBowl x={900} y={300} s={1.6} k={0.5} frame={f} />
 					<SaltBowl x={1050} y={300} s={1.6} k={1} frame={f} />
-					<Charm x={1200} y={150} s={1.4} frame={f} />
-					<Buddha x={1350} y={300} s={2} frame={f} />
+					<DoorBar x0={1150} x1={1400} y={200} k={1} frame={f} />
 					<Clock x={1550} y={230} h={1} frame={f} />
 					<Clock x={1720} y={230} h={7} frame={f} />
 					<Carp x={250} y={520} s={1.6} frame={f} />

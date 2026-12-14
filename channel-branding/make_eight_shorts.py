@@ -28,10 +28,10 @@ SHORTS = [
     # the yard in summer: "That afternoon I was alone in the yard, and I heard it." - "po... po... po..." from behind
     # the hedge - the white hat gliding along the top of it - he finds the gap - black - "Kenta! Where have you been?
     # You've been gone an hour!" - "It felt like a minute."
-    ('eight_1_hedge', [(78.0, 122.6)], 'He heard a voice behind the hedge.', '"Po... po... po..."', 100),
+    ('eight_1_hedge', [(77.58, 122.19)], 'He heard a voice behind the hedge.', '"Po... po... po..."', 100),
     # the night in the salt room: the salt turns black - two o'clock, a knock - "Kenta. It's Grandpa. Open the door." -
     # "It sounded exactly like him. That's how I knew it wasn't." - "...Please, Kenta." - the footsteps go away
-    ('eight_2_door', [(218.6, 276.3)], "Don't open the door until seven.", 'Even if it sounds like Grandpa.', 100),
+    ('eight_2_door', [(215.33, 273.32)], "Don't open the door until seven.", 'Even if it sounds like Grandpa.', 100),
 ]
 
 

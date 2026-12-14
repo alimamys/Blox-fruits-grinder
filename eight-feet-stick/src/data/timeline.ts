@@ -27,7 +27,7 @@ const b = (beat: string, hold: number, note?: string): Beat => ({beat, hold, not
 // SCENES
 // Sound: the flat is quiet (the city far off through the window, room tone, paper); the village by day is cicadas,
 // and they STOP when she says "po... po... po..."; the river runs; the summer night is frogs and insects; the van is
-// its engine and the uncles praying. A low drone and a heartbeat only on the worst moments; silence beats a score.
+// its engine and nobody saying a word. A low drone and a heartbeat only on the worst moments; silence beats a score.
 // ---------------------------------------------------------------------------
 const ALL0 = {room: 0, night: 0, car: 0, cicadas: 0, river: 0, city: 0, drone: 0, tension: 0, heart: 0};
 export const SCENES: SceneDef[] = [
@@ -58,15 +58,15 @@ export const SCENES: SceneDef[] = [
 		steps: [
 			b('village', 1.8, 'summer: rice fields, the mountains, the village; a bus pulls away'),
 			'kenta_005_twelve',
-			'kenta_006_statues',
-			b('jizo', 1.4, 'the little stone statue in its red bib, at the edge of the road'),
+			'kenta_006_pines',
+			b('pine', 1.4, 'the huge old pine at the edge of the road'),
 			'kenta_007_safe',
 		],
 		tail: 0.2,
 		sfx: [],
 		overlays: [],
 		beds: {cicadas: 0.6, drone: 0},
-		bedAutomation: [{at: 'jizo', fade: 1.0, set: {drone: 0.12}}, {at: 'kenta_007_safe', fromEnd: true, fade: 1.0, set: {drone: 0}}],
+		bedAutomation: [{at: 'pine', fade: 1.0, set: {drone: 0.12}}, {at: 'kenta_007_safe', fromEnd: true, fade: 1.0, set: {drone: 0}}],
 		bedFade: 1.2,
 	},
 	{
@@ -130,7 +130,7 @@ export const SCENES: SceneDef[] = [
 			'boy_002_no',
 			'kenta_020_lied',
 			'grandpa_004_woman',
-			'grandpa_005_statues',
+			'grandpa_005_pines',
 			'grandpa_006_tonight',
 		],
 		tail: 0.2,
@@ -151,7 +151,7 @@ export const SCENES: SceneDef[] = [
 			'kenta_021_salt',
 			'grandpa_007_bar',
 			'grandpa_008_voices',
-			b('night', 1.6, 'the room at night: the boy in the middle, the Buddha in his lap, a bowl of salt in each corner'),
+			b('night', 1.6, 'the room at night: the boy in the middle hugging his knees, a bowl of salt in each corner'),
 			'kenta_022_watched',
 			'kenta_023_one',
 			b('salt', 2.0, 'the salt goes black in all four bowls at once'),
@@ -192,8 +192,8 @@ export const SCENES: SceneDef[] = [
 			'grandma_002_look',
 			'kenta_030_cars',
 			'kenta_031_line',
-			'kenta_032_statue',
-			b('statue', 1.0, 'the van passes the stone statue'),
+			'kenta_032_pine',
+			b('pass', 1.0, 'the van passes the old pine'),
 			'her_002_po',
 			'kenta_033_window',
 			'kenta_034_cracked',
@@ -202,16 +202,13 @@ export const SCENES: SceneDef[] = [
 		sfx: [
 			{sound: 'door_open', at: 'dawn', offset: 0.3, volume: 0.5},
 			{sound: 'car_door', at: 'kenta_030_cars', offset: 1.0, volume: 0.6},
-			{sound: 'stone_crack', at: 'kenta_034_cracked', offset: 1.2, volume: 0.7},
+			{sound: 'tree_split', at: 'kenta_034_cracked', offset: 1.2, volume: 0.75},
 		],
-		overlays: [
-			{line: 'uncle_001_namu', at: 'kenta_031_line', offset: 0.6, volume: 0.6},
-			{line: 'uncle_001_namu', at: 'kenta_033_window', offset: 0.4, volume: 0.9},
-		],
+		overlays: [],
 		beds: {night: 0, room: 0, cicadas: 0.25, car: 0, drone: 0.1},
 		bedAutomation: [
 			{at: 'kenta_030_cars', offset: 1.4, fade: 1.0, set: {car: 0.6, cicadas: 0.1}},
-			{at: 'statue', fade: 0.3, set: {car: 0.3, drone: 0.4, heart: 0.5}},
+			{at: 'pass', fade: 0.3, set: {car: 0.3, drone: 0.4, heart: 0.5}},
 			{at: 'kenta_034_cracked', fade: 2.0, set: {car: 0.6, drone: 0.1, heart: 0}},
 		],
 		bedFade: 0.6,
