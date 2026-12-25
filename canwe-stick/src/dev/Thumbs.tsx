@@ -56,7 +56,7 @@ export const Thumb: React.FC<{v: 'A' | 'B' | 'C'}> = ({v}) => {
 		<AbsoluteFill style={{background: '#000'}}>
 			<AbsoluteFill style={pop}>
 				<Stage set="glass_close" z={1.0} f={[960, 540]} t={0}>
-					<CloseGlass f={0} id="tC" blur={12} behind={<Tall x={960} y={1780} s={1.7} bend={0.7} frame={0} />} />
+					<CloseGlass f={0} id="tC" blur={12} dark="#56617a" behind={<Tall x={1000} y={1800} s={2.0} bend={0.7} frame={0} />} />
 				</Stage>
 			</AbsoluteFill>
 			<Words x={60} y={50} rot={-3} align="right" lines={[{t: 'WHAT IS', c: '#fff', size: 150}, {t: 'BEHIND', c: '#ff3b30', size: 190}, {t: 'THEM?', c: '#ff3b30', size: 190}]} />

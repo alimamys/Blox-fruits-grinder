@@ -89,7 +89,7 @@ export const Morning: React.FC = () => {
 						<OpenLeaf r={DOOR_IN} k={doorK} hinge="right" dark="none" leaf="#7a5232" />
 					</g>
 				) : null}
-				<Person is={DaleMorning} name="dale" x={560} y={KIT.y} s={KIT.dale} frame={f} turn={0.3} look={[1, 0]} brows="worried" mouth="flat" arms="folded" />
+				<Person is={DaleMorning} name="dale" edge x={560} y={KIT.y} s={KIT.dale} frame={f} turn={0.3} look={[1, 0]} brows="worried" mouth="flat" arms="folded" />
 				<Person is={Sarah} name="sarah" x={880} y={KIT.y} s={KIT.sarah} frame={f} turn={0.35} look={[1, 0]} eyes="wide" brows="worried" mouth="flat" arms={s.tag === 'show' && t > T('sa_030_showed', 0.5) ? 'point' : 'hug'} talk={0 * sd.talk} />
 				{!(s.tag === 'show' && t > T('sa_030_showed', 0.5)) ? <Baby x={898} y={KIT.y - 175 * KIT.sarah} s={1.05} frame={f} /> : <Baby x={872} y={KIT.y - 160 * KIT.sarah} s={1.05} frame={f} />}
 				<Person is={Sheriff} name="sheriff" overlapOk x={shx} y={KIT.y} s={KIT.sheriff} frame={f} {...gait(sw)} turn={s.tag === 'turn' ? -0.45 : sw.moving ? 0.8 : 0.4} look={s.tag === 'turn' ? [-1, 0] : [1, 0]} brows={s.tag === 'turn' ? 'worried' : 'flat'} mouth="flat" arms={s.tag === 'open' && t > tOpen - 0.4 && t < tOpen + 0.8 ? 'point' : 'down'} talk={st.talk} viseme={st.viseme} />

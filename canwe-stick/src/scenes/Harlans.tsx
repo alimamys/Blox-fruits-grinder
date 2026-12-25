@@ -13,7 +13,7 @@ export const Harlans: React.FC = () => {
 	const {f, t, at, end, talk} = useStick();
 	const shots: Shot[] = [
 		shot(0, 'kitchen_day', 1.1, 1.15, [860, 560], [860, 560], {tag: 'table'}),
-		shot(at('dale_005_mother'), 'kitchen_day', 1.9, 2.0, [600, 520], [600, 515], {tag: 'table'}),
+		shot(at('dale_005_mother'), 'kitchen_day', 1.9, 2.0, [600, 520], [600, 515], {tag: 'dale'}),
 		shot(at('sa_032_eyes'), 'glass_close', 1.15, 1.3, [960, 600], [960, 620], {tag: 'eyes', light: 'memory'}),
 		shot(at('sa_033_already'), 'hallway_dark', 1.0, 1.1, [960, 560], [960, 600], {tag: 'hall'}),
 		shot(at('sa_034_whatever'), 'hallway_dark', 1.25, 1.9, [980, 520], [980, 420], {tag: 'stairs'}),
@@ -37,12 +37,13 @@ export const Harlans: React.FC = () => {
 		}
 		if (s.tag === 'stairs') return null;
 		const kept = s.tag === 'kept';
+		const daleClose = s.tag === 'dale';
 		return (
 			<g>
 				<BackGlass f={f} g={KD} id={`h_${s.tag}`} kids={false} />
 				{!kept ? <Person is={DaleMorning} name="dale" x={600} y={KIT.y} s={KIT.dale} frame={f} turn={0.25} look={t > at('dale_005_mother') ? [0.2, 0.6] : [0.8, 0]} brows="sad" mouth="flat" arms="folded" talk={dd.talk} viseme={dd.viseme} tears={t > at('dale_006_sing') ? 0.4 : 0} /> : null}
-				<Person is={Sarah} name="sarah" x={kept ? 1080 : 1150} y={KIT.y} s={KIT.sarah} frame={f} turn={kept ? 0.45 : -0.3} look={kept ? [1, 0] : [-0.8, 0]} eyes={kept ? 'dot' : 'wide'} brows="sad" mouth={kept ? 'wobbly' : 'flat'} tears={kept ? ramp(t, at('sa_035_kept'), end('sa_035_kept')) : 0} arms="hug" />
-				<Baby x={(kept ? 1080 : 1150) + (kept ? 18 : -18)} y={KIT.y - 175 * KIT.sarah} s={1.05} frame={f} flip={!kept} />
+				{daleClose ? null : <Person is={Sarah} name="sarah" x={kept ? 1080 : 1150} y={KIT.y} s={KIT.sarah} frame={f} turn={kept ? 0.45 : -0.3} look={kept ? [1, 0] : [-0.8, 0]} eyes={kept ? 'dot' : 'wide'} brows="sad" mouth={kept ? 'wobbly' : 'flat'} tears={kept ? ramp(t, at('sa_035_kept'), end('sa_035_kept')) : 0} arms="hug" />}
+				{daleClose ? null : <Baby x={(kept ? 1080 : 1150) + (kept ? 18 : -18)} y={KIT.y - 175 * KIT.sarah} s={1.05} frame={f} flip={!kept} />}
 			</g>
 		);
 	};

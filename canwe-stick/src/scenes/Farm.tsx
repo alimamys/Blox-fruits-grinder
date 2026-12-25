@@ -49,7 +49,7 @@ export const Farm: React.FC = () => {
 				<OpenLeaf r={[KD.door[0] + 14, KD.door[1] + 14, KD.door[2] - 14, KD.door[3]]} k={doorK} />
 				{daleIn ? (
 					<g>
-						<Person is={Dale} name="dale" x={dw.moving ? dw.x : t >= tGo + 2.0 ? 250 : 960} y={KIT.y} s={KIT.dale} frame={f} {...gait(dw)} turn={dw.moving ? -0.8 : -0.25} look={pointFridge ? [1, 0] : [-0.8, 0]} brows="raised" mouth="smile" talk={dd.talk} viseme={dd.viseme} arms={pointPhone || pointDoor ? 'pointLeft' : pointFridge ? 'point' : handed ? 'relaxed' : 'hug'} />
+						<Person is={Dale} name="dale" overlapOk x={dw.moving ? dw.x : t >= tGo + 2.0 ? 250 : 960} y={KIT.y} s={KIT.dale} frame={f} {...gait(dw)} turn={dw.moving ? -0.8 : -0.25} look={pointFridge ? [1, 0] : [-0.8, 0]} brows="raised" mouth="smile" talk={dd.talk} viseme={dd.viseme} arms={pointPhone || pointDoor ? 'pointLeft' : pointFridge ? 'point' : handed ? 'relaxed' : 'hug'} />
 						{!handed ? <Baby x={950} y={KIT.y - 175 * KIT.dale} s={1.05} frame={f} flip /> : null}
 					</g>
 				) : null}

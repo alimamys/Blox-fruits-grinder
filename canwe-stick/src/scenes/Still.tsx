@@ -32,9 +32,10 @@ export const Still: React.FC = () => {
 					<CloseGlass
 						f={f}
 						id="s_glass"
-						blur={16}
+						blur={14}
+						dark="#56617a"
 						boy={{talk: bt.talk, viseme: bt.viseme}}
-						behind={<Tall x={960} y={1780} s={1.7} bend={0.35 + 0.35 * ramp(t, at('glass2'), at('glass2') + 3)} frame={f} />}
+						behind={<Tall x={1000} y={1800} s={2.0} bend={0.35 + 0.35 * ramp(t, at('glass2'), at('glass2') + 3)} frame={f} />}
 					/>
 				</g>
 			);
