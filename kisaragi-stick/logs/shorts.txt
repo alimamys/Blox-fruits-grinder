@@ -1,0 +1,2 @@
+python3: can't open file '/home/user/Blox-fruits-grinder/kisaragi-stick/channel-branding/make_kisaragi_shorts.py': [Errno 2] No such file or directory
+SENDDONE

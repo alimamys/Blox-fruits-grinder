@@ -2,7 +2,7 @@ KISARAGI STATION (stick-figure style, same code-drawn look as The Elevator Game 
 ==================================================================================================
 
 FILE
-out/kisaragi_1080p_send.mp4     (1920x1080, 24 fps, 6:48 - the copy sent to you; upload this one)
+out/kisaragi_1080p_send.mp4     (1920x1080, 24 fps, 6:48, 333 MB, -15.0 LUFS, peak -2.7 dBFS - the copy sent to you; upload this one)
 out/kisaragi_1080p_upload.mp4   (same film at a higher bitrate, kept on the build machine)
 
 TITLE (same pattern as your older videos)

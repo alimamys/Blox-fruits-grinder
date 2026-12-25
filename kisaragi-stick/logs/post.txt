@@ -1,0 +1,13 @@
+== master
+stream|width=1920|height=1080|r_frame_rate=24/1|nb_read_packets=9795
+format|duration=408.127000
+== upload copy
+-rw-r--r-- 1 root root 448051871 Dec 25 08:22 out/kisaragi_1080p_upload.mp4
+    I:         -15.0 LUFS
+    LRA:         5.6 LU
+    Peak:       -2.7 dBFS
+== preview
+-rw-r--r-- 1 root root 23663893 Dec 25 08:31 previews/kisaragi_stick_720p.mp4
+5
+POST_DONE
+RENDERDONE
