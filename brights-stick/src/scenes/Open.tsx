@@ -29,8 +29,8 @@ export const Kitchen: React.FC<{f: number; amy?: boolean; rayEyes?: 'closed' | '
 		</g>
 		<circle cx={KIT.fridge[0] + 132} cy={KIT.fridge[1] + 66} r={7} fill="#d8322c" />
 		<Person is={RayNow} name="ray" x={1450} y={786} s={1.15} seatH={118} pose="sit" frame={f} turn={-0.5} tilt={rayEyes === 'closed' ? 8 : 0} look={rayLook} eyes={rayEyes} brows="flat" mouth={rayEyes === 'closed' ? 'flat' : 'faint'} arms="lap" overlapOk />
-		<Person is={CarolNow} name="carol" x={430} y={KIT.floor} s={KIT_S} frame={f} turn={carolTurn} look={carolLook} eyes="dot" brows={carolBrows} mouth="flat" arms={carolTalk?.talk ? 'relaxed' : 'hold'} talk={carolTalk?.talk} viseme={carolTalk?.viseme} />
-		{amy ? <Person is={Amy} name="amy" x={1195} y={KIT.floor} s={KIT_S * 0.96} frame={f} turn={0.55} look={[-1, 0]} eyes="dot" brows={amyBrows} mouth="flat" arms={amyPhone ? 'holdOne' : 'down'} prop={amyPhone ? 'phone' : undefined} talk={amyTalk?.talk} viseme={amyTalk?.viseme} overlapOk /> : null}
+		<Person is={CarolNow} name="carol" edge x={430} y={KIT.floor} s={KIT_S} frame={f} turn={carolTurn} look={carolLook} eyes="dot" brows={carolBrows} mouth="flat" arms={carolTalk?.talk ? 'relaxed' : 'hold'} talk={carolTalk?.talk} viseme={carolTalk?.viseme} />
+		{amy ? <Person is={Amy} name="amy" edge x={1195} y={KIT.floor} s={KIT_S * 0.96} frame={f} turn={0.55} look={[-1, 0]} eyes="dot" brows={amyBrows} mouth="flat" arms={amyPhone ? 'holdOne' : 'down'} prop={amyPhone ? 'phone' : undefined} talk={amyTalk?.talk} viseme={amyTalk?.viseme} overlapOk /> : null}
 	</g>
 );
 

@@ -2,7 +2,7 @@ THE BRIGHTS (stick-figure style, same code-drawn look as The Elevator Game, Can 
 =================================================================================================================
 
 FILE
-out/brights_1080p_send.mp4     (1920x1080, 24 fps, 6:49 - the copy sent to you; upload this one)
+out/brights_1080p_send.mp4     (1920x1080, 24 fps, 6:49, 336 MB, -15.0 LUFS, peak -2.7 dBFS - the copy sent to you; upload this one)
 out/brights_1080p_upload.mp4   (same film at a higher bitrate, kept on the build machine)
 
 TITLE (same pattern as your older videos)
