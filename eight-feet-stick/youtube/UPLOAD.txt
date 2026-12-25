@@ -73,5 +73,6 @@ PINNED COMMENT
 When did you realise who was telling the story? (No spoilers in the first line, please, for people who haven't finished.)
 
 SHORTS (channel-branding/shorts/)
-- short_eight_1_hedge.mp4   "He heard a voice behind the hedge." / "Po... po... po..."   (1:18-2:03)
-- short_eight_2_door.mp4    "Don't open the door until seven." / "Even if it sounds like Grandpa."   (3:39-4:36)
+- short_eight_1_hedge.mp4   "He heard a voice behind the hedge." / "Po... po... po..."   (1:17-2:02)
+- short_eight_2_door.mp4    "Don't open the door until seven." / "Even if it sounds like Grandpa."   (3:35-4:33)
+- titles and descriptions: ../channel-branding/shorts/EIGHT_SHORTS.txt

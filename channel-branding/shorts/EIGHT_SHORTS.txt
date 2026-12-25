@@ -1,0 +1,36 @@
+EIGHT FEET TALL - 2 SHORTS FOR DADDY TALES (vertical 1080x1920, under 60 s, "DADDY TALES" at the bottom)
+=====================================================================================================
+
+ORDER (at most one Short a day; not on the same day as another story's Short)
+1. short_eight_1_hedge.mp4 - the day the long video goes up, or the day after
+2. short_eight_2_door.mp4  - two days later
+Neither one gives away the twist.
+Time of day: as in UPLOAD_PLAN.txt (start of your viewers' darkest block, or 6 PM New York time with Schedule).
+
+FOR EACH SHORT
+- Upload as a Short on Daddy Tales. "Related video": Eight Feet Tall (the long film) - a tappable link to it on the Short.
+- Audience: "No, it's not made for kids".
+- "Full story: Eight Feet Tall" shows over the last 3 seconds.
+
+1  short_eight_1_hedge.mp4  (45 s, film 1:17-2:02)
+   Opens on: the boy alone in the yard - "That afternoon I was alone in the yard, and I heard it." - "Po... po... po..."
+   Then: a wide white hat moving along the top of a hedge taller than Grandpa - he finds the gap first - black -
+         "Kenta! Where have you been? You've been gone an hour!" - "It felt like a minute."
+   Title:        Something Eight Feet Tall Was Walking Behind the Hedge
+   Description:  Japan, summer 2006. A boy alone in his grandparents' yard heard a deep voice behind the hedge, and above it, a wide white hat was moving. Full story: the related video below. #hachishakusama #horror #shorts
+   Hook on screen: "He heard a voice behind the hedge. / "Po... po... po...""
+
+2  short_eight_2_door.mp4  (58 s, film 3:35-4:33)
+   Opens on: all four bowls of salt turning black at once - "I knew what it meant. She was very close."
+   Then: two o'clock, a knock - "Kenta. It's Grandpa. Open the door. Just for a second." - "It sounded exactly like him.
+         That's how I knew it wasn't." - "What did we catch at the river on Tuesday?" - "...Please, Kenta." -
+         the footsteps go away, and later Grandpa crying in the kitchen. Or something that sounded like him.
+   Title:        Don't Open the Door Until Seven. Even If It Sounds Like Grandpa.
+   Description:  All four bowls of salt turned black at the same time. At two o'clock, someone knocked, and it sounded exactly like Grandpa. Full story: the related video below. #japaneseurbanlegend #scarystories #shorts
+   Hook on screen: "Don't open the door until seven. / Even if it sounds like Grandpa."
+
+TIKTOK / REELS: the same two files work as they are (vertical, under 60 s, subtitles burned in).
+Remade with: python3 make_eight_shorts.py (from eight-feet-stick/out/eight_1080p_upload.mp4).
+
+CHECK AFTER 48 HOURS: "Viewed vs swiped away" above 70 % is good. If most people swipe in the first second,
+tell me which one and I'll re-cut it to open on a stronger frame.
