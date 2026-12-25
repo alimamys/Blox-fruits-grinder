@@ -1,0 +1,72 @@
+
+> desert-road-stick@1.0.0 generate-voices
+> node scripts/generate-voices.mjs --provider fish
+
+Exported 60 voice lines for 3 characters -> build/voice-data.json
+Wrote performance script + SSML for 60 lines -> voice-scripts/
+  [  1] daichi/dk_001_last.wav                                7.04s
+  [  2] daichi/dk_002_charge.wav                              6.33s
+  [  3] daichi/dk_003_tonight.wav                             3.53s
+  [  4] daichi/dk_004_friends.wav                             7.45s
+  [  5] daichi/dk_005_friday.wav                              9.40s
+  [  6] daichi/dk_006_forty.wav                               3.81s
+  [  7] haruka/hr_001_weird.wav                               4.84s
+  [  8] haruka/hr_002_black.wav                               4.57s
+  [  9] haruka/hr_003_announce.wav                            5.31s
+  [ 10] haruka/hr_004_asleep.wav                              5.22s
+  [ 11] daichi/dk_007_conductor.wav                           3.92s
+  [ 12] haruka/hr_005_door.wav                                6.01s
+  [ 13] haruka/hr_006_stopped.wav                             6.33s
+  [ 14] daichi/dk_008_lookedup.wav                            7.12s
+  [ 15] haruka/hr_007_left.wav                                8.84s
+  [ 16] haruka/hr_008_clock.wav                               3.78s
+  [ 17] haruka/hr_009_drums.wav                               4.37s
+  [ 18] daichi/dk_009_stay.wav                                6.15s
+  [ 19] haruka/hr_010_tracks.wav                              6.47s
+  [ 20] daichi/dk_010_begged.wav                              3.59s
+  [ 21] haruka/hr_011_police.wav                              6.19s
+  [ 22] daichi/dk_011_save.wav                                4.52s
+  [ 23] haruka/hr_012_worry.wav                               2.84s
+  [ 24] haruka/hr_013_car.wav                                 6.28s
+  [ 25] daichi/dk_012_capitals.wav                            7.17s
+  [ 26] haruka/hr_014_kind.wav                                4.92s
+  [ 27] daichi/dk_013_lastthing.wav                           2.13s
+  [ 28] daichi/dk_014_police.wav                              8.42s
+  [ 29] daichi/dk_015_question.wav                            5.17s
+  [ 30] daichi/dk_016_lists.wav                               6.28s
+  [ 31] daichi/dk_017_answering.wav                           6.47s
+  [ 32] daichi/dk_018_rode.wav                                6.98s
+  [ 33] daichi/dk_019_whitecar.wav                            6.01s
+  [ 34] daichi/dk_020_anniversary.wav                         5.90s
+  [ 35] conductor/co_001_kisaragi.wav                         3.29s
+  [ 36] daichi/dk_021_gotoff.wav                              6.31s
+  [ 37] daichi/dk_022_exactly.wav                             8.86s
+  [ 38] daichi/dk_023_there.wav                               7.81s
+  [ 39] daichi/dk_024_forty.wav                               5.13s
+  [ 40] daichi/dk_025_itsme.wav                               4.30s
+  [ 41] haruka/hr_015_dontknow.wav                            3.13s
+  [ 42] daichi/dk_026_step.wav                                5.68s
+  [ 43] daichi/dk_027_only.wav                                2.29s
+  [ 44] daichi/dk_028_drive.wav                               6.05s
+  [ 45] haruka/hr_016_youknow.wav                             1.20s
+  [ 46] haruka/hr_017_kind2.wav                               5.12s
+  [ 47] daichi/dk_029_iwas.wav                                4.12s
+  [ 48] daichi/dk_030_oneroad.wav                             5.54s
+  [ 49] haruka/hr_018_angry.wav                               4.15s
+  [ 50] daichi/dk_031_glad.wav                                4.19s
+  [ 51] haruka/hr_019_name.wav                                1.08s
+  [ 52] daichi/dk_032_looked.wav                              4.36s
+  [ 53] daichi/dk_033_again.wav                               5.31s
+  [ 54] daichi/dk_034_everytime.wav                           6.98s
+  [ 55] daichi/dk_035_myname.wav                              6.42s
+  [ 56] daichi/dk_036_driving.wav                             3.94s
+  [ 57] daichi/dk_037_somewhere.wav                           6.59s
+  [ 58] daichi/dk_038_listen.wav                              6.98s
+  [ 59] daichi/dk_039_someone.wav                             2.29s
+  [ 60] daichi/dk_040_sorry.wav                               3.14s
+
+Generated 60 line(s), 0 unchanged, in 70s with provider "fish" (4,603 characters sent).
+retime: 91 audio files (60 voice, 5.3 min of speech)
+retime: wrote src/data/generated/audioManifest.json - the timeline now uses the real durations.
+retime: run `npm run check` for a scene-by-scene timing report.
+VOICESDONE

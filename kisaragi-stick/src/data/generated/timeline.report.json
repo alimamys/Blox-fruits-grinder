@@ -1,0 +1,111 @@
+{
+ "total": 408.125,
+ "scenes": [
+  {
+   "id": "open",
+   "name": "Last message",
+   "start": 0,
+   "duration": 24.292,
+   "narrationText": "The last message Haruka ever sent me says: \"A kind man is giving me a lift. He says he knows you.\" That was twenty years ago. The phone hasn't had a signal since twenty eleven. I charge it every night anyway. Tonight, I'm going to find out who he is.",
+   "dialogueIds": []
+  },
+  {
+   "id": "train",
+   "name": "The last train",
+   "start": 24.292,
+   "duration": 59.417,
+   "narrationText": "Haruka and I had been friends since we were six. She was going to Tokyo in the spring. I wasn't. We didn't talk about that. She took the last train home from Shinhamamatsu every Friday. It's a twenty-minute ride. She always texted me from it. Too many messages, about nothing. That night, the messages started after forty minutes. I told her to ask the conductor. She walked to the front of the train.",
+   "dialogueIds": [
+    "hr_001_weird",
+    "hr_002_black",
+    "hr_003_announce",
+    "hr_004_asleep",
+    "hr_005_door"
+   ]
+  },
+  {
+   "id": "station",
+   "name": "The station",
+   "start": 83.708,
+   "duration": 72.375,
+   "narrationText": "I looked it up. There's no Kisaragi station. Not on that line. Not on any line, anywhere in Japan. I told her to stay on the platform. To call her parents. To call the police. She tried. I begged her not to. For once, she listened. I told her to stop texting me and save it. She sent one more.",
+   "dialogueIds": [
+    "hr_006_stopped",
+    "hr_007_left",
+    "hr_008_clock",
+    "hr_009_drums",
+    "hr_010_tracks",
+    "hr_011_police",
+    "hr_012_worry"
+   ]
+  },
+  {
+   "id": "man",
+   "name": "The kind man",
+   "start": 156.083,
+   "duration": 28.208,
+   "narrationText": "I told her not to get in. I typed it in capitals. She didn't answer for a minute. The longest minute of my life. That's the last thing she ever sent.",
+   "dialogueIds": [
+    "hr_013_car",
+    "hr_014_kind"
+   ]
+  },
+  {
+   "id": "years",
+   "name": "Twenty years",
+   "start": 184.292,
+   "duration": 51.833,
+   "narrationText": "The police found nothing. No car. No man. No Haruka. Her family moved away. People online turned her into a ghost story. Everyone asked me the same question. Who did she know with a white car? Who knew me? I made lists. Teachers. Neighbours. My father's friends. I never found him. I stopped answering when people asked about her. After a while, I stopped answering when people asked about anything. So I rode that line every Friday for twenty years. The last train. I fell asleep on purpose. I counted the minutes. I bought a small white car, because it seemed like the kind of car a kind man would have. And tonight, on the twentieth anniversary, at twenty to midnight, the train didn't stop.",
+   "dialogueIds": []
+  },
+  {
+   "id": "same",
+   "name": "The same night",
+   "start": 236.125,
+   "duration": 43.125,
+   "narrationText": "I got off. The doors closed behind me, and the train pulled away with every window dark. Kisaragi. Exactly as she said. The light. The fields. The clock. The drums, very far away. And she was there. Haruka. Nineteen years old. It was still the same night for her. The same minute. She didn't know me. Why would she? I was forty.",
+   "dialogueIds": [
+    "co_001_kisaragi"
+   ]
+  },
+  {
+   "id": "knows",
+   "name": "He says he knows you",
+   "start": 279.25,
+   "duration": 40.583,
+   "narrationText": "Haruka. It's me. It's Daichi. She took a step back, towards the edge of the platform. I could hear the drums getting closer. So I said the only thing I could think of. I'll drive you to a station that's on the map. I know your friend Daichi. He's worried about you. I was the kind man. I always had been.",
+   "dialogueIds": [
+    "hr_015_dontknow",
+    "hr_016_youknow",
+    "hr_017_kind2"
+   ]
+  },
+  {
+   "id": "road",
+   "name": "The road",
+   "start": 319.833,
+   "duration": 55.583,
+   "narrationText": "There's one road out of Kisaragi. I told her he wouldn't be angry. I told her he'd just be glad she was home. She looked at me for a long time in the tunnel lights. Like she almost knew. And the road came out at the station. I turned round. I drove it again. And again. Every time, she's gone. Every time, the train brings her back. Every time, she types the same message. And every time, she asks me my name. And I can't tell her. Because then she wouldn't get in. I don't know how long I've been driving. It's always twenty to midnight.",
+   "dialogueIds": [
+    "hr_018_angry",
+    "hr_019_name"
+   ]
+  },
+  {
+   "id": "still",
+   "name": "Still on the line",
+   "start": 375.417,
+   "duration": 30.208,
+   "narrationText": "Somewhere, a nineteen-year-old boy is still reading her messages, waiting for her to come home. If you're him, listen. Don't make lists. Don't buy the car. Stop riding the train. Let someone else be the kind man. I'm sorry, Haruka. I'm still trying to get you home.",
+   "dialogueIds": []
+  },
+  {
+   "id": "end",
+   "name": "End",
+   "start": 405.625,
+   "duration": 2.5,
+   "narrationText": "",
+   "dialogueIds": []
+  }
+ ]
+}

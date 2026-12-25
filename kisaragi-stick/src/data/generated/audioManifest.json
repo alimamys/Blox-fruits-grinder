@@ -1,0 +1,520 @@
+{
+ "generatedAt": "2026-12-25T07:02:04.590Z",
+ "files": {
+  "conductor/co_001_kisaragi.wav": {
+   "duration": 4.426,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "daichi/dk_001_last.wav": {
+   "duration": 7.04,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "daichi/dk_002_charge.wav": {
+   "duration": 6.331,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "daichi/dk_003_tonight.wav": {
+   "duration": 3.53,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "daichi/dk_004_friends.wav": {
+   "duration": 7.445,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "daichi/dk_005_friday.wav": {
+   "duration": 9.396,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "daichi/dk_006_forty.wav": {
+   "duration": 3.813,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "daichi/dk_007_conductor.wav": {
+   "duration": 3.916,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "daichi/dk_008_lookedup.wav": {
+   "duration": 7.12,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "daichi/dk_009_stay.wav": {
+   "duration": 6.145,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "daichi/dk_010_begged.wav": {
+   "duration": 3.591,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "daichi/dk_011_save.wav": {
+   "duration": 4.52,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "daichi/dk_012_capitals.wav": {
+   "duration": 7.167,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "daichi/dk_013_lastthing.wav": {
+   "duration": 2.133,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "daichi/dk_014_police.wav": {
+   "duration": 8.421,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "daichi/dk_015_question.wav": {
+   "duration": 5.17,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "daichi/dk_016_lists.wav": {
+   "duration": 6.284,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "daichi/dk_017_answering.wav": {
+   "duration": 6.47,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "daichi/dk_018_rode.wav": {
+   "duration": 6.981,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "daichi/dk_019_whitecar.wav": {
+   "duration": 6.006,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "daichi/dk_020_anniversary.wav": {
+   "duration": 5.903,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "daichi/dk_021_gotoff.wav": {
+   "duration": 6.309,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "daichi/dk_022_exactly.wav": {
+   "duration": 8.858,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "daichi/dk_023_there.wav": {
+   "duration": 7.809,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "daichi/dk_024_forty.wav": {
+   "duration": 5.127,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "daichi/dk_025_itsme.wav": {
+   "duration": 4.305,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "daichi/dk_026_step.wav": {
+   "duration": 5.681,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "daichi/dk_027_only.wav": {
+   "duration": 2.291,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "daichi/dk_028_drive.wav": {
+   "duration": 6.052,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "daichi/dk_029_iwas.wav": {
+   "duration": 4.124,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "daichi/dk_030_oneroad.wav": {
+   "duration": 5.356,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "daichi/dk_031_glad.wav": {
+   "duration": 4.195,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "daichi/dk_032_looked.wav": {
+   "duration": 4.362,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "daichi/dk_033_again.wav": {
+   "duration": 5.309,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "daichi/dk_034_everytime.wav": {
+   "duration": 6.981,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "daichi/dk_035_myname.wav": {
+   "duration": 6.415,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "daichi/dk_036_driving.wav": {
+   "duration": 3.939,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "daichi/dk_037_somewhere.wav": {
+   "duration": 6.592,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "daichi/dk_038_listen.wav": {
+   "duration": 6.981,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "daichi/dk_039_someone.wav": {
+   "duration": 2.29,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "daichi/dk_040_sorry.wav": {
+   "duration": 3.142,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "haruka/hr_001_weird.wav": {
+   "duration": 4.845,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "haruka/hr_002_black.wav": {
+   "duration": 4.566,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "haruka/hr_003_announce.wav": {
+   "duration": 5.309,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "haruka/hr_004_asleep.wav": {
+   "duration": 5.216,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "haruka/hr_005_door.wav": {
+   "duration": 6.006,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "haruka/hr_006_stopped.wav": {
+   "duration": 6.331,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "haruka/hr_007_left.wav": {
+   "duration": 8.839,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "haruka/hr_008_clock.wav": {
+   "duration": 3.777,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "haruka/hr_009_drums.wav": {
+   "duration": 4.366,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "haruka/hr_010_tracks.wav": {
+   "duration": 6.47,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "haruka/hr_011_police.wav": {
+   "duration": 6.192,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "haruka/hr_012_worry.wav": {
+   "duration": 2.841,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "haruka/hr_013_car.wav": {
+   "duration": 6.284,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "haruka/hr_014_kind.wav": {
+   "duration": 4.921,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "haruka/hr_015_dontknow.wav": {
+   "duration": 3.127,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "haruka/hr_016_youknow.wav": {
+   "duration": 1.202,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "haruka/hr_017_kind2.wav": {
+   "duration": 5.121,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "haruka/hr_018_angry.wav": {
+   "duration": 4.148,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "haruka/hr_019_name.wav": {
+   "duration": 1.083,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sfx/bass_hit.wav": {
+   "duration": 2,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/bell_small.wav": {
+   "duration": 4,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/boom_hit.wav": {
+   "duration": 3,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/car_brake.wav": {
+   "duration": 2.8,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/car_door.wav": {
+   "duration": 1.4,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/car_interior.wav": {
+   "duration": 30.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/city_night.wav": {
+   "duration": 30.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/cloth_rustle.wav": {
+   "duration": 1.15,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/door_close.wav": {
+   "duration": 1,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/door_open.wav": {
+   "duration": 1.3,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/drums_far.wav": {
+   "duration": 9,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/footsteps_in.wav": {
+   "duration": 2.6,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/heartbeat_loop.wav": {
+   "duration": 41.643,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/key_tap.wav": {
+   "duration": 0.25,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/light_buzz_bed.wav": {
+   "duration": 30.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/low_horror_drone.wav": {
+   "duration": 60.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/phone_alert.wav": {
+   "duration": 1,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/phone_pickup.wav": {
+   "duration": 0.6,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/phone_vibrate.wav": {
+   "duration": 1.1,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/riser_short.wav": {
+   "duration": 2,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/room_tone.wav": {
+   "duration": 40.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/soft_sob.wav": {
+   "duration": 2.6,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/stinger.wav": {
+   "duration": 2.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/sub_drop.wav": {
+   "duration": 2,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/summer_night.wav": {
+   "duration": 20.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/tension_pulse.wav": {
+   "duration": 60.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/train_brake.wav": {
+   "duration": 6,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/train_doors.wav": {
+   "duration": 3,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/train_ride.wav": {
+   "duration": 24.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/tunnel_pass.wav": {
+   "duration": 7,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/whoosh_1.wav": {
+   "duration": 0.7,
+   "channels": 2,
+   "sampleRate": 48000
+  }
+ }
+}
