@@ -1,0 +1,94 @@
+{
+ "total": 410.25,
+ "scenes": [
+  {
+   "id": "open",
+   "name": "The rules",
+   "start": 0,
+   "duration": 47.458,
+   "narrationText": "There's a game you can play in any elevator in Seoul. You need a building with at least ten floors, and you need to be alone. I'll tell you the rules. I've played it more times than anyone alive. Get in on the ground floor. Press four. Then two. Then six. Then two again. Then ten. If anybody gets in along the way, you have to stop. If nobody does, press five. At five, a woman gets in. Don't look at her. Don't speak to her. Whatever she does. Whatever she says. Then press one. If the elevator goes down, you lost, and you go home. If it goes up... you won.",
+   "dialogueIds": []
+  },
+  {
+   "id": "tower",
+   "name": "Building 7",
+   "start": 47.458,
+   "duration": 54.25,
+   "narrationText": "We lived on the fifth floor of Building 7. Just me and Mum. Dad left when I was small. Mum worked nights in a hospital laundry. She left at nine, she came home at two, and she slept while I was at school. Some weeks, we only ever saw each other through notes on the fridge. And every night at one twenty, on her break, she sent me the same text. I never answered it. I thought there'd always be another night. That week, we'd had a fight. A stupid one. She'd missed my school concert because of a shift. You always say that. You're never here. Why don't you just live at the hospital? That's the last thing I ever said to her.",
+   "dialogueIds": [
+    "mum_001_sorry"
+   ]
+  },
+  {
+   "id": "dare",
+   "name": "The dare",
+   "start": 101.708,
+   "duration": 28.875,
+   "narrationText": "It's a story, Ji-ho. Somebody made it up on the internet. And then what? Then it's ten thousand won for free. That night, Mum was at work. I waited until one in the morning, when nobody uses the lift.",
+   "dialogueIds": [
+    "jiho_001_bet",
+    "jiho_002_cousin",
+    "jiho_003_nobody"
+   ]
+  },
+  {
+   "id": "game",
+   "name": "The game",
+   "start": 130.583,
+   "duration": 44.167,
+   "narrationText": "Four. Two. Six. Two. Ten. Every time the doors opened, there was nobody there. Just the same grey corridor. At four, the corridor lights were off. At six, I could hear a TV somewhere, very far away. At ten, I couldn't hear anything at all. I pressed five. My own floor. I didn't look. I could hear her breathing. She stood so close, I could feel it on my neck. Warm. I pressed one. The elevator went up.",
+   "dialogueIds": []
+  },
+  {
+   "id": "ten",
+   "name": "Floor ten",
+   "start": 174.75,
+   "duration": 54.292,
+   "narrationText": "It was my building. The same doors, the same shoes outside the same flats. But every door was open, and every flat was empty. No cars on the road. No lights in the city. Just that red sky. I shouted. Nobody answered. Not even an echo. I went down to the fifth floor. Our door was open too. The rice cooker was on. Mum's note was still on the fridge. My phone said one twenty a.m. It said one twenty a.m. the whole time I was there. No signal. And at the top of the screen, her text from that night. Did you eat? I typed yes. It wouldn't send.",
+   "dialogueIds": []
+  },
+  {
+   "id": "back",
+   "name": "The way back",
+   "start": 229.042,
+   "duration": 52.542,
+   "narrationText": "Ji-ho's forum said there's a way back. You play the game again, from floor ten. And if the woman gets in, you still don't look, and you still don't speak. She got in again, at five. I didn't look. I pressed one. It went up. I tried again. And again. Every time, she got in at five. Every time, she stood behind me, breathing, and every time, the lift went up. I counted the rides. Forty. A hundred. After five hundred, I stopped counting. Once, I heard her make a sound. Like she was trying not to cry. Once, I felt her hand. Just for a second. Here, on my shoulder. Then she took it away, very fast. I didn't speak to her. That's the rule.",
+   "dialogueIds": []
+  },
+  {
+   "id": "doors",
+   "name": "The doors",
+   "start": 281.583,
+   "duration": 35.375,
+   "narrationText": "I don't know how many times I played. Then one night, I noticed the doors. You aren't allowed to look at her. Nobody said anything about her reflection. It was Mum. Older. Much older. Her hair had gone grey. She was holding my school card. The one with my photo on it. The one they put on the posters. Her lips were moving. She was counting the floors under her breath, the way I count them. She was wearing her long grey coat. The one from the hook by our door.",
+   "dialogueIds": []
+  },
+  {
+   "id": "years",
+   "name": "Six years",
+   "start": 316.958,
+   "duration": 51.708,
+   "narrationText": "The lift stopped at one. For her. Never for me. She stepped out. She didn't look back. She's not allowed to either. I disappeared six years ago. For me it's still the same night. For her, it's been more than two thousand nights. And every night, at one in the morning, she plays the game to come and find me. Some nights she's so tired, she has to lean on the rail. She still doesn't look. If she looks at me, we're both lost. If I speak to her, we're both lost. So we just stand there. A foot apart. Every night. Neither of us says a word. And the last thing I ever said to her was, why don't you just live at the hospital.",
+   "dialogueIds": []
+  },
+  {
+   "id": "onea",
+   "name": "One a.m.",
+   "start": 368.667,
+   "duration": 39.083,
+   "narrationText": "The neighbours think she lost her mind when I disappeared. Mr Park, the guard, lets her ride. He's never once asked her why. She isn't lost. She's the only one who knows exactly where I am. I'm sorry, Mum. I can't say it. Not out loud. Not yet.",
+   "dialogueIds": [
+    "park_001_again",
+    "mum_002_home"
+   ]
+  },
+  {
+   "id": "end",
+   "name": "Black",
+   "start": 407.75,
+   "duration": 2.5,
+   "narrationText": "",
+   "dialogueIds": []
+  }
+ ]
+}

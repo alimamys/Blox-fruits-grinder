@@ -1,0 +1,1 @@
+OPENAI_API_KEY is missing - add it to .env (not here in chat).

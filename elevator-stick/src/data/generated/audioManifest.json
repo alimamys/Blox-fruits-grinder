@@ -1,0 +1,481 @@
+{
+ "generatedAt": "2026-12-25T05:10:59.218Z",
+ "files": {
+  "guard/park_001_again.wav": {
+   "duration": 3.456,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "jiho/jiho_001_bet.wav": {
+   "duration": 2.012,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "jiho/jiho_002_cousin.wav": {
+   "duration": 6.145,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "jiho/jiho_003_nobody.wav": {
+   "duration": 2.84,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_001_game.wav": {
+   "duration": 7.167,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_002_rules.wav": {
+   "duration": 4.075,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_003_press.wav": {
+   "duration": 7.695,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_004_stop.wav": {
+   "duration": 5.449,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_005_woman.wav": {
+   "duration": 7.193,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_006_one.wav": {
+   "duration": 7.292,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_007_seven.wav": {
+   "duration": 6.283,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_008_nights.wav": {
+   "duration": 7.306,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_009_notes.wav": {
+   "duration": 3.927,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_009b_text.wav": {
+   "duration": 4.705,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_009c_read.wav": {
+   "duration": 3.606,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_010_fight.wav": {
+   "duration": 5.82,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_011_never.wav": {
+   "duration": 5.123,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_012_last.wav": {
+   "duration": 2.924,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_013_story.wav": {
+   "duration": 3.717,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_014_then.wav": {
+   "duration": 1.084,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_015_free.wav": {
+   "duration": 1.929,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_016_waited.wav": {
+   "duration": 5.952,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_017_four.wav": {
+   "duration": 5.211,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_018_nobody.wav": {
+   "duration": 4.891,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_018b_floors.wav": {
+   "duration": 10.005,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_019_five.wav": {
+   "duration": 3.068,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_020_breathing.wav": {
+   "duration": 6.78,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_021_up.wav": {
+   "duration": 2.702,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_022_building.wav": {
+   "duration": 5.646,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_023_empty.wav": {
+   "duration": 8.606,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_024_shouted.wav": {
+   "duration": 3.952,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_025_home.wav": {
+   "duration": 7.771,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_026_phone.wav": {
+   "duration": 5.899,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_026b_text.wav": {
+   "duration": 5.21,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_026c_yes.wav": {
+   "duration": 2.493,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_027_forum.wav": {
+   "duration": 8.885,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_028_again.wav": {
+   "duration": 4.888,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_029_every.wav": {
+   "duration": 9.024,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_029b_count.wav": {
+   "duration": 6.528,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_030_cry.wav": {
+   "duration": 4.458,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_031_hand.wav": {
+   "duration": 8.125,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_032_rule.wav": {
+   "duration": 2.922,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_033_noticed.wav": {
+   "duration": 4.52,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_034_reflection.wav": {
+   "duration": 4.768,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_035_mum.wav": {
+   "duration": 5.19,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_036_card.wav": {
+   "duration": 5.031,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_036b_lips.wav": {
+   "duration": 5.121,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_037_coat.wav": {
+   "duration": 4.46,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_038_stopped.wav": {
+   "duration": 4.254,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_039_back.wav": {
+   "duration": 4.099,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_040_six.wav": {
+   "duration": 6.517,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_041_find.wav": {
+   "duration": 5.524,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_041b_rail.wav": {
+   "duration": 5.929,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_042_lost.wav": {
+   "duration": 6.099,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_043_foot.wav": {
+   "duration": 4.35,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_044_hospital.wav": {
+   "duration": 4.946,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_045_neighbours.wav": {
+   "duration": 7.445,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_046_knows.wav": {
+   "duration": 4.769,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "minjun/mj_047_sorry.wav": {
+   "duration": 4.502,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "mum/mum_001_sorry.wav": {
+   "duration": 2.755,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "mum/mum_002_home.wav": {
+   "duration": 4.015,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sfx/bass_hit.wav": {
+   "duration": 2,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/boom_hit.wav": {
+   "duration": 3,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/city_night.wav": {
+   "duration": 30.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/door_slam.wav": {
+   "duration": 2,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/footsteps_in.wav": {
+   "duration": 2.6,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/footsteps_out.wav": {
+   "duration": 3.6,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/heartbeat_loop.wav": {
+   "duration": 41.643,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/lift_button.wav": {
+   "duration": 0.4,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/lift_ding.wav": {
+   "duration": 2.4,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/lift_doors_close.wav": {
+   "duration": 3,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/lift_doors_open.wav": {
+   "duration": 3,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/lift_hum.wav": {
+   "duration": 20.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/low_horror_drone.wav": {
+   "duration": 60.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/red_wind.wav": {
+   "duration": 24.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/riser_short.wav": {
+   "duration": 2,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/room_tone.wav": {
+   "duration": 40.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/soft_sob.wav": {
+   "duration": 2.6,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/stair_steps.wav": {
+   "duration": 3.2,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/stinger.wav": {
+   "duration": 2.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/sub_drop.wav": {
+   "duration": 2,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/tension_pulse.wav": {
+   "duration": 60.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/whoosh_1.wav": {
+   "duration": 0.7,
+   "channels": 2,
+   "sampleRate": 48000
+  }
+ }
+}

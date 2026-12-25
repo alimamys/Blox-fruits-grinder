@@ -1,0 +1,69 @@
+
+> desert-road-stick@1.0.0 generate-voices
+> node scripts/generate-voices.mjs --provider fish
+
+Exported 53 voice lines for 4 characters -> build/voice-data.json
+Wrote performance script + SSML for 53 lines -> voice-scripts/
+  [  1] minjun/mj_001_game.wav                                7.17s
+  [  2] minjun/mj_002_rules.wav                               4.08s
+  [  3] minjun/mj_003_press.wav                               7.69s
+  [  4] minjun/mj_004_stop.wav                                5.45s
+  [  5] minjun/mj_005_woman.wav                               7.19s
+  [  6] minjun/mj_006_one.wav                                 7.29s
+  [  7] minjun/mj_007_seven.wav                               6.28s
+  [  8] minjun/mj_008_nights.wav                              7.31s
+  [  9] minjun/mj_009_notes.wav                               3.93s
+  [ 10] minjun/mj_010_fight.wav                               5.82s
+  [ 11] mum/mum_001_sorry.wav                                 2.75s
+  [ 12] minjun/mj_011_never.wav                               5.12s
+  [ 13] minjun/mj_012_last.wav                                2.92s
+  [ 14] jiho/jiho_001_bet.wav                                 2.01s
+  [ 15] minjun/mj_013_story.wav                               3.72s
+  [ 16] jiho/jiho_002_cousin.wav                              6.15s
+  [ 17] minjun/mj_014_then.wav                                1.08s
+  [ 18] jiho/jiho_003_nobody.wav                              2.84s
+  [ 19] minjun/mj_015_free.wav                                1.93s
+  [ 20] minjun/mj_016_waited.wav                              5.95s
+  [ 21] minjun/mj_017_four.wav                                5.21s
+  [ 22] minjun/mj_018_nobody.wav                              4.89s
+  [ 23] minjun/mj_019_five.wav                                3.07s
+  [ 24] minjun/mj_020_breathing.wav                           6.78s
+  [ 25] minjun/mj_021_up.wav                                  2.70s
+  [ 26] minjun/mj_022_building.wav                            5.65s
+  [ 27] minjun/mj_023_empty.wav                               8.61s
+  [ 28] minjun/mj_024_shouted.wav                             3.95s
+  [ 29] minjun/mj_025_home.wav                                7.77s
+  [ 30] minjun/mj_026_phone.wav                               5.90s
+  [ 31] minjun/mj_027_forum.wav                               8.89s
+  [ 32] minjun/mj_028_again.wav                               4.89s
+  [ 33] minjun/mj_029_every.wav                               9.02s
+  [ 34] minjun/mj_030_cry.wav                                 4.46s
+  [ 35] minjun/mj_031_hand.wav                                8.13s
+  [ 36] minjun/mj_032_rule.wav                                2.92s
+  [ 37] minjun/mj_033_noticed.wav                             4.52s
+  [ 38] minjun/mj_034_reflection.wav                          4.77s
+  [ 39] minjun/mj_035_mum.wav                                 5.19s
+  [ 40] minjun/mj_036_card.wav                                5.03s
+  [ 41] minjun/mj_037_coat.wav                                4.46s
+  [ 42] minjun/mj_038_stopped.wav                             4.25s
+  [ 43] minjun/mj_039_back.wav                                4.10s
+  [ 44] minjun/mj_040_six.wav                                 6.52s
+  [ 45] minjun/mj_041_find.wav                                5.52s
+  [ 46] minjun/mj_042_lost.wav                                6.10s
+  [ 47] minjun/mj_043_foot.wav                                4.35s
+  [ 48] minjun/mj_044_hospital.wav                            4.95s
+  [ 49] guard/park_001_again.wav                              3.46s
+  [ 50] minjun/mj_045_neighbours.wav                          7.45s
+  [ 51] minjun/mj_046_knows.wav                               4.77s
+  [ 52] mum/mum_002_home.wav                                  2.48s
+  [ 53] minjun/mj_047_sorry.wav                               4.50s
+
+Generated 53 line(s), 0 unchanged, in 64s with provider "fish" (3,935 characters sent).
+retime: 75 audio files (53 voice, 4.5 min of speech)
+retime: wrote src/data/generated/audioManifest.json - the timeline now uses the real durations.
+retime: run `npm run check` for a scene-by-scene timing report.
+npm notice
+npm notice New major version of npm available! 10.9.9 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice
