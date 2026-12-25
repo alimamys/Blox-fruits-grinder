@@ -1,0 +1,13 @@
+== master
+stream|width=1920|height=1080|r_frame_rate=24/1|nb_read_packets=9750
+format|duration=406.249000
+== upload copy
+-rw-r--r-- 1 root root 711204715 Dec 25 07:30 out/canwe_1080p_upload.mp4
+    I:         -15.0 LUFS
+    LRA:         5.0 LU
+    Peak:       -3.5 dBFS
+== preview
+-rw-r--r-- 1 root root 23510505 Dec 25 07:43 previews/canwe_stick_720p.mp4
+5
+POST_DONE
+RENDERDONE

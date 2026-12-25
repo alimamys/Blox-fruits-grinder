@@ -1,0 +1,72 @@
+CAN WE COME IN? (stick-figure style, same code-drawn look as The Elevator Game and Eight Feet Tall)
+==================================================================================================
+
+FILE
+out/canwe_1080p_send.mp4     (1920x1080, 24 fps, 6:46, 332 MB, -15.0 LUFS, peak -3.5 dBFS - the copy sent to you; upload this one)
+out/canwe_1080p_upload.mp4   (same film at a higher bitrate, kept on the build machine)
+
+TITLE (same pattern as your older videos)
+Can We Come In? | Animated Horror Story
+
+ALTERNATIVE TITLES (for Test & Compare)
+- Two Kids Knocked at Midnight. Their Eyes Were Black. | Animated Horror Story
+- I Babysat Alone. They Asked to Come In All Night. | Animated Horror Story
+
+DESCRIPTION
+------------------------------------------------------------
+"Hello? Can we come in? We just need to use the phone."
+Twenty years ago, two children knocked on a door and asked me that. I said no. I said no all night.
+Sarah was sixteen, babysitting alone in a farmhouse miles from anything, in the snow. At twenty to midnight, somebody
+knocked on the back door - the old one, with the frosted glass.
+
+0:00 The question
+0:24 The farmhouse
+1:20 The knock
+2:13 No
+2:59 All night
+4:26 Morning
+5:03 The Harlans
+6:06 Still asking
+
+Watch it twice. Look at the snow.
+
+About the story: "black-eyed children" is an internet legend shared online since the late 1990s - children with
+completely black eyes who knock and ask to be let in. "Can We Come In?" is our own original story built on it: the
+characters, the places, the events and the ending are invented. It is not a claim about any real person or event.
+
+Credits - animation: original. Voices: Fish Audio. Backgrounds painted with an image model from our own layouts;
+characters drawn and animated in code. Sound effects built from Creative Commons recordings.
+Sound effects used under Creative Commons Attribution (CC BY):
+• "Pulsacions del cor.wav" by flosicalcat59 - https://freesound.org/s/238929/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: heartbeat_loop
+• "Creak_12.wav" by HerbertBoland - https://freesound.org/s/29685/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: door_open
+• "wooden_door_close.wav" by joedeshon - https://freesound.org/s/117415/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: door_close
+• "Staircase Impulse-Response long reverb 20m away clap" by jorickhoofd - https://freesound.org/s/160138/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: boom_hit, low_horror_drone, riser_short, stinger, sub_drop, tension_pulse, whoosh_1
+• "Basement Impulse-Response reverb 6m away medium-pitched clap" by jorickhoofd - https://freesound.org/s/160143/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: bass_hit
+• "Unlocking Door Slowly" by qubodup - https://freesound.org/s/219563/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: lock_turn
+• "door_three knocks_light.wav" by sjturia - https://freesound.org/s/370920/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: knock_soft
+• "turning stubborn lock.wav" by Wrylytucker - https://freesound.org/s/85128/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: lock_turn
+
+#animatedhorror #scarystories #blackeyedkids
+------------------------------------------------------------
+
+TAGS
+can we come in, black eyed kids, black eyed children, babysitter horror story, farmhouse horror, knock at the door, don't let them in, creepypasta, animated horror story, horror animation, scary story, stick figure horror, urban legend, twist ending horror, sad horror story
+
+THUMBNAILS (youtube/)
+- thumbnail_A_can_we_come_in.jpg   CAN WE COME IN?    (first choice: the wiped spot in the frost, two children's faces, black eyes)
+- thumbnail_B_dont_open_it.jpg     DON'T OPEN IT      (Sarah with the baby in the warm kitchen, two small shapes behind the door - Test & Compare)
+- thumbnail_C_behind_them.jpg      WHAT IS BEHIND THEM?  (the frosted glass, two small shapes, something tall bending down - spare)
+
+SETTINGS
+- Audience: No, it's not made for kids
+- Category: Film & Animation   |   Language: English
+- Altered or synthetic content: answer honestly. The backgrounds are AI-painted cartoon art and the voices are
+  AI text-to-speech (not realistic footage of real people or places).
+
+PINNED COMMENT
+Would you have let them in? (No spoilers in the first line, please, for people who haven't finished.)
+
+SHORTS (channel-branding/shorts/)
+- short_canwe_1_knock.mp4   "A knock at the back door at midnight." / "Two kids. Their eyes were black."   (1:36-2:13)
+- short_canwe_2_here.mp4    "Something walked up behind them." / "Please. Let us in."                     (3:43-4:24)
+- titles and descriptions: ../channel-branding/shorts/CANWE_SHORTS.txt

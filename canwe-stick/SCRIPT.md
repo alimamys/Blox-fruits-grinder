@@ -1,93 +1,88 @@
-# The Elevator Game - final script (as voiced)
+# Can We Come In? - final script (as voiced)
 
-About 7 minutes (6:50 as cut). Narrated by Min-jun, seventeen. Every line below is in the film, in order.
-914 spoken words.
+About 7 minutes (6:46 as cut). Narrated by Sarah, now in her thirties, about the night she was sixteen. Every line below is in the film, in order.
+910 spoken words.
 
-## 1. The Rules - night, an elevator, a boy alone in the middle of it
+## 1. The question
 
-**MIN-JUN:** There's a game you can play in any elevator in Seoul. You need a building with at least ten floors, and you need to be alone.  
-**MIN-JUN:** I'll tell you the rules. I've played it more times than anyone alive.  
-**MIN-JUN:** Get in on the ground floor. Press four. Then two. Then six. Then two again. Then ten.  
-**MIN-JUN:** If anybody gets in along the way, you have to stop. If nobody does, press five.  
-**MIN-JUN:** At five, a woman gets in. Don't look at her. Don't speak to her. Whatever she does. Whatever she says.  
-**MIN-JUN:** Then press one. If the elevator goes down, you lost, and you go home. If it goes up... you won.  
+**THE BOY:** Hello? Can we come in? We just need to use the phone.  
+**SARAH:** Twenty years ago, two children knocked on a door and asked me that. I said no. I said no all night.  
+**SARAH:** I've always told people that was the bravest thing I ever did. I don't tell it like that any more.  
 
-## 2. Building 7 - the tower by day; the flat; the note on the fridge; the fight
+## 2. The farmhouse
 
-**MIN-JUN:** We lived on the fifth floor of Building 7. Just me and Mum. Dad left when I was small.  
-**MIN-JUN:** Mum worked nights in a hospital laundry. She left at nine, she came home at two, and she slept while I was at school.  
-**MIN-JUN:** Some weeks, we only ever saw each other through notes on the fridge.  
-**MIN-JUN:** And every night at one twenty, on her break, she sent me the same text.  
-**MIN-JUN:** I never answered it. I thought there'd always be another night.  
-**MIN-JUN:** That week, we'd had a fight. A stupid one. She'd missed my school concert because of a shift.  
-**MUM:** I'm sorry, Min-jun. Next time, I promise.  
-**MIN-JUN:** You always say that. You're never here. Why don't you just live at the hospital?  
-**MIN-JUN:** That's the last thing I ever said to her.  
+**SARAH:** It was my first time babysitting for the Dales. They'd just bought the old Harlan place, out past the reservoir.  
+**SARAH:** I was sixteen. Twenty dollars a night, which back then was a fortune.  
+**SARAH:** It was the coldest week in thirty years. Twenty below. The kind of cold where your eyelashes freeze.  
+**MRS DALE:** Lily goes down at eight. Phone's in the kitchen. Our number at the hotel is on the fridge.  
+**MRS DALE:** Oh, and the house is old, so it's draughty. Keep the kitchen door shut and you'll stay warm. Back by morning, before the roads freeze.  
+**SARAH:** I asked who else lived out there. She laughed. Nobody. Nobody for ten miles.  
+**SARAH:** The kitchen had two doors. A plain one, to the rest of the house. And an old one with frosted glass, which I just assumed went out to the yard.  
 
-## 3. The Dare - the lift lobby; Ji-ho with the rules on his phone
+## 3. The knock
 
-**JI-HO:** Ten thousand won says you won't do it.  
-**MIN-JUN:** It's a story, Ji-ho. Somebody made it up on the internet.  
-**JI-HO:** My cousin's friend did it. He got out at ten, and the whole city was empty. He said the sky was red.  
-**MIN-JUN:** And then what?  
-**JI-HO:** Then nobody ever saw him again. So nobody knows.  
-**MIN-JUN:** Then it's ten thousand won for free.  
-**MIN-JUN:** That night, Mum was at work. I waited until one in the morning, when nobody uses the lift.  
+**SARAH:** At ten, I heard something upstairs. Slow. Like someone very heavy, walking very carefully, so as not to wake the baby.  
+**SARAH:** Old houses, I told myself. Old houses settle.  
+**SARAH:** At half past ten I brought Lily down into the kitchen with me. I didn't want her upstairs on her own. I couldn't have told you why.  
+**SARAH:** At twenty to midnight, somebody knocked on the back door.  
+**THE BOY:** Hello? Can we come in? We just need to use the phone.  
+**THE GIRL:** Our mom's car broke down.  
+**SARAH:** Two kids. Maybe ten years old. In the middle of nowhere, at midnight, in the snow. So polite.  
+**SARAH:** I wiped a clear spot on the glass to look at them.  
 
-## 4. The Game - the buttons, the empty corridors, floor five, the grey coat
+## 4. No
 
-**MIN-JUN:** Four. Two. Six. Two. Ten.  
-**MIN-JUN:** Every time the doors opened, there was nobody there. Just the same grey corridor.  
-**MIN-JUN:** At four, the corridor lights were off. At six, I could hear a TV somewhere, very far away. At ten, I couldn't hear anything at all.  
-**MIN-JUN:** I pressed five. My own floor.  
-**MIN-JUN:** I didn't look. I could hear her breathing. She stood so close, I could feel it on my neck. Warm.  
-**MIN-JUN:** I pressed one. The elevator went up.  
+**SARAH:** I didn't scream. I don't know why. I just said no. You can't come in.  
+**THE BOY:** It's okay. It'll only take a minute.  
+**THE GIRL:** Please. It's so dark out here.  
+**SARAH:** How long have you been out there?  
+**THE GIRL:** I don't remember.  
+**SARAH:** Every story I'd ever heard said the same thing. Don't let them in. They can't come in unless you say they can.  
+**SARAH:** So I said no. I locked the kitchen door, the one to the rest of the house, too. I wanted every door locked.  
+**SARAH:** I picked up the phone to call the police. The line was dead.  
+**SARAH:** I thought about running. Out the front, to my car. But the car was outside. And so were they. That's what I thought.  
 
-## 5. Floor Ten - the same building, silent, every door open, a red sky
+## 5. All night
 
-**MIN-JUN:** It was my building. The same doors, the same shoes outside the same flats.  
-**MIN-JUN:** But every door was open, and every flat was empty. No cars on the road. No lights in the city. Just that red sky.  
-**MIN-JUN:** I shouted. Nobody answered. Not even an echo.  
-**MIN-JUN:** I went down to the fifth floor. Our door was open too. The rice cooker was on. Mum's note was still on the fridge.  
-**MIN-JUN:** My phone said one twenty a.m. It said one twenty a.m. the whole time I was there.  
-**MIN-JUN:** No signal. And at the top of the screen, her text from that night. Did you eat?  
-**MIN-JUN:** I typed yes. It wouldn't send.  
+**SARAH:** They didn't shout. They didn't break anything. They just asked. Every few minutes, all night.  
+**THE BOY:** Can we come in?  
+**THE GIRL:** Please. It's coming.  
+**SARAH:** That's what she said. It's coming. I thought it was a threat.  
+**SARAH:** Where's your mom now?  
+**THE BOY:** She stopped looking.  
+**SARAH:** At one, I put my ear to the glass. Behind their voices there was no wind. No snow. Just a very quiet house.  
+**SARAH:** When Lily cried, the girl sang to her through the glass. An old song. I'd never heard it.  
+**SARAH:** Then she said her name. Lily. I'd never said her name out loud. Not once.  
+**SARAH:** At half past one, Lily laughed, and reached out her hands toward the glass. Like she knew them.  
+**SARAH:** And there were things I noticed, and didn't understand. When they talked, their breath didn't fog. Not once, in twenty below.  
+**THE GIRL:** Shh. Don't let it hear you.  
+**SARAH:** At three o'clock, the girl stopped asking. She just put her hand flat on the glass. And she looked behind her, into the dark. And she started to cry.  
+**THE GIRL:** It's here. Please. Please let us in.  
+**SARAH:** I held Lily and I said no. I said it until they stopped knocking.  
 
-## 6. The Way Back - again and again; the sound; the hand on his shoulder
+## 6. Morning
 
-**MIN-JUN:** Ji-ho's forum said there's a way back. You play the game again, from floor ten. And if the woman gets in, you still don't look, and you still don't speak.  
-**MIN-JUN:** She got in again, at five. I didn't look. I pressed one. It went up.  
-**MIN-JUN:** I tried again. And again. Every time, she got in at five. Every time, she stood behind me, breathing, and every time, the lift went up.  
-**MIN-JUN:** I counted the rides. Forty. A hundred. After five hundred, I stopped counting.  
-**MIN-JUN:** Once, I heard her make a sound. Like she was trying not to cry.  
-**MIN-JUN:** Once, I felt her hand. Just for a second. Here, on my shoulder. Then she took it away, very fast.  
-**MIN-JUN:** I didn't speak to her. That's the rule.  
+**SHERIFF:** Ma'am, I've been round the whole house. There's no tracks out here. None. Nobody's walked in this snow since it fell last night.  
+**SARAH:** I told him they were at the back door. All night. I showed him.  
+**SHERIFF:** Miss... this door doesn't go outside.  
+**SHERIFF:** And your phone line wasn't cut outside. Somebody pulled it out. In here.  
+**SARAH:** He walked down that hallway with his flashlight. He came back very fast. And he wouldn't tell us what he'd seen.  
 
-## 7. The Doors - her reflection in the steel
+## 7. The Harlans
 
-**MIN-JUN:** I don't know how many times I played. Then one night, I noticed the doors.  
-**MIN-JUN:** You aren't allowed to look at her. Nobody said anything about her reflection.  
-**MIN-JUN:** It was Mum. Older. Much older. Her hair had gone grey.  
-**MIN-JUN:** She was holding my school card. The one with my photo on it. The one they put on the posters.  
-**MIN-JUN:** Her lips were moving. She was counting the floors under her breath, the way I count them.  
-**MIN-JUN:** She was wearing her long grey coat. The one from the hook by our door.  
+**MRS DALE:** The realtor told us. We thought it was just a story. The Harlans had two kids. A boy and a girl.  
+**MRS DALE:** Twenty years ago they went into the old part of the house to play, and nobody ever found them.  
+**MRS DALE:** Their mother searched that house every day for a year. And then one day, she just stopped looking.  
+**MRS DALE:** She said the little girl was always scared of the dark. She used to sing to make herself brave.  
+**SARAH:** Black eyes. I'd seen them in the light, from the kitchen. They'd been in the dark so long, I don't think they had any white left.  
+**SARAH:** They weren't asking to come into the house. They were already in the house. They were asking to come into the light. Away from whatever was in there with them.  
+**SARAH:** Whatever pulled out the phone. Whatever walked so carefully upstairs, so as not to wake the baby.  
+**SARAH:** And I kept them out. All night.  
 
-## 8. Six Years - floor one opens for her, never for him; the posters
+## 8. Still asking
 
-**MIN-JUN:** The lift stopped at one. For her. Never for me.  
-**MIN-JUN:** She stepped out. She didn't look back. She's not allowed to either.  
-**MIN-JUN:** I disappeared six years ago. For me it's still the same night. For her, it's been more than two thousand nights.  
-**MIN-JUN:** And every night, at one in the morning, she plays the game to come and find me.  
-**MIN-JUN:** Some nights she's so tired, she has to lean on the rail. She still doesn't look.  
-**MIN-JUN:** If she looks at me, we're both lost. If I speak to her, we're both lost. So we just stand there.  
-**MIN-JUN:** A foot apart. Every night. Neither of us says a word.  
-**MIN-JUN:** And the last thing I ever said to her was, why don't you just live at the hospital.  
-
-## 9. One A.M. - the guard's monitor; an old woman alone in the lift; a whisper
-
-**MR PARK:** There she goes again. The lift lady.  
-**MIN-JUN:** The neighbours think she lost her mind when I disappeared. Mr Park, the guard, lets her ride. He's never once asked her why.  
-**MIN-JUN:** She isn't lost. She's the only one who knows exactly where I am.  
-**MUM:** Rice in the cooker, Min-jun. I'm home.  
-**MIN-JUN:** I'm sorry, Mum. I can't say it. Not out loud. Not yet.  
-
+**SARAH:** The Dales moved out that spring. Nobody lived there for twenty years. Last week, a family moved in.  
+**SARAH:** Two little girls. I saw their picture in the paper. Standing in that kitchen, by the door with the frosted glass.  
+**THE BOY:** Hello? Can we come in?  
+**SARAH:** If you're reading this, and you live there. Let them in.  
+**SARAH:** Because one night, they'll stop asking.  
