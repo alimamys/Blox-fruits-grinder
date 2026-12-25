@@ -1,0 +1,74 @@
+THE BRIGHTS (stick-figure style, same code-drawn look as The Elevator Game, Can We Come In? and Kisaragi Station)
+=================================================================================================================
+
+FILE
+out/brights_1080p_send.mp4     (1920x1080, 24 fps, 6:49 - the copy sent to you; upload this one)
+out/brights_1080p_upload.mp4   (same film at a higher bitrate, kept on the build machine)
+
+TITLE (same pattern as your older videos)
+The Brights | Animated Horror Story
+
+ALTERNATIVE TITLES (for Test & Compare)
+- A Truck Flashed Its Brights at My Mom for Ten Miles | Animated Horror Story
+- My Dad Saved My Mom's Life. That's the Story We Tell. | Animated Horror Story
+
+DESCRIPTION
+------------------------------------------------------------
+Every family has a story they tell at Thanksgiving. Ours is about how my dad saved my mom's life.
+You've probably heard it: a woman driving home alone at night, a truck behind her flashing its brights, a man hiding
+in her backseat. Except in our family, it really happened. My dad was the man in the truck.
+This winter I cleaned out the car Mom never drove again. It was nine degrees in the barn. My breath fogged the windows.
+
+0:00 How they met
+0:29 The diner
+1:41 The drive
+2:42 The hero
+3:58 The car
+4:35 The window
+5:34 Mom
+6:13 Route 33
+
+Watch it twice. Look at who is in the mirror.
+
+About the story: "The Brights" is our own original story built on a well-known American urban legend (the killer in
+the backseat and the driver flashing his high beams). The characters, the places, the events and the ending are
+invented. It is not a claim about any real person or event.
+
+Credits - animation: original. Voices: Fish Audio. Backgrounds painted with an image model from our own layouts;
+characters drawn and animated in code. Sound effects built from Creative Commons recordings.
+Sound effects used under Creative Commons Attribution (CC BY):
+• "20070408.vineyard.night.wav" by dobroide - https://freesound.org/s/33794/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: summer_night
+• "Pulsacions del cor.wav" by flosicalcat59 - https://freesound.org/s/238929/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: heartbeat_loop
+• "Creak_12.wav" by HerbertBoland - https://freesound.org/s/29685/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: door_open
+• "wooden_door_close.wav" by joedeshon - https://freesound.org/s/117415/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: door_close
+• "Staircase Impulse-Response long reverb 20m away clap" by jorickhoofd - https://freesound.org/s/160138/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: boom_hit, low_horror_drone, riser_short, stinger, sub_drop, tension_pulse, truck_horn, whoosh_1
+• "Basement Impulse-Response reverb 6m away medium-pitched clap" by jorickhoofd - https://freesound.org/s/160143/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: bass_hit, phone_alert
+• "windshieldwipers_heavy_rain.wav" by morgantj - https://freesound.org/s/58488/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: rain_drive
+• "Glass Smash 11" by MysteryPancake - https://freesound.org/s/434438/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: car_impact
+• "Renault Master F3500 dCi135 Foley Horn Outside Mono.wav" by Soundholder - https://freesound.org/s/425848/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: truck_horn
+• "Volkswagen Golf II 1.6 Diesel Exterior Brake Tyres Friction Medium Mono.wav" by Soundholder - https://freesound.org/s/425861/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: car_brake
+
+#animatedhorror #scarystories #urbanlegend
+------------------------------------------------------------
+
+TAGS
+the brights, backseat urban legend, killer in the backseat, high beams urban legend, truck driver horror story, highway horror story, urban legend, creepypasta, animated horror story, horror animation, scary story, stick figure horror, twist ending horror, thanksgiving horror story, family secret horror
+
+THUMBNAILS (youtube/)
+- thumbnail_A_do_not_pull_over.jpg   DO NOT PULL OVER   (first choice: the truck right on her bumper, brights full on, rain)
+- thumbnail_B_check_the_backseat.jpg CHECK THE BACKSEAT (the rear-view mirror: the shape sitting up on the back seat - Test & Compare)
+- thumbnail_C_its_him.jpg            IT'S HIM           (the fogged back window read in the mirror - spare; hints at the twist)
+
+SETTINGS
+- Audience: No, it's not made for kids
+- Category: Film & Animation   |   Language: English
+- Altered or synthetic content: answer honestly. The backgrounds are AI-painted cartoon art and the voices are
+  AI text-to-speech (not realistic footage of real people or places).
+
+PINNED COMMENT
+When did you stop trusting the hero? (No spoilers in the first line, please, for people who haven't finished.)
+
+SHORTS (channel-branding/shorts/)
+- short_brights_1_brights.mp4   "A truck followed my mom" / "flashing its brights."    (1:59-2:41)
+- short_brights_2_window.mp4    "Thirty years later" / "I breathed on the window."     (4:28-5:01)
+- titles and descriptions: ../channel-branding/shorts/BRIGHTS_SHORTS.txt

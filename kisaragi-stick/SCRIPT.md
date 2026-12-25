@@ -1,88 +1,92 @@
-# Can We Come In? - final script (as voiced)
+# Kisaragi Station - final script (as voiced)
 
-About 7 minutes (6:46 as cut). Narrated by Sarah, now in her thirties, about the night she was sixteen. Every line below is in the film, in order.
-910 spoken words.
+About 7 minutes (6:48 as cut). Narrated by Daichi, now forty, about the night in 2004 his friend Haruka's train stopped at a station that isn't on any line. Every line below is in the film, in order.
+884 spoken words.
 
-## 1. The question
+## 1. Last message
 
-**THE BOY:** Hello? Can we come in? We just need to use the phone.  
-**SARAH:** Twenty years ago, two children knocked on a door and asked me that. I said no. I said no all night.  
-**SARAH:** I've always told people that was the bravest thing I ever did. I don't tell it like that any more.  
+**DAICHI:** The last message Haruka ever sent me says: "A kind man is giving me a lift. He says he knows you."  
+**DAICHI:** That was twenty years ago. The phone hasn't had a signal since twenty eleven. I charge it every night anyway.  
+**DAICHI:** Tonight, I'm going to find out who he is.  
 
-## 2. The farmhouse
+## 2. The last train
 
-**SARAH:** It was my first time babysitting for the Dales. They'd just bought the old Harlan place, out past the reservoir.  
-**SARAH:** I was sixteen. Twenty dollars a night, which back then was a fortune.  
-**SARAH:** It was the coldest week in thirty years. Twenty below. The kind of cold where your eyelashes freeze.  
-**MRS DALE:** Lily goes down at eight. Phone's in the kitchen. Our number at the hotel is on the fridge.  
-**MRS DALE:** Oh, and the house is old, so it's draughty. Keep the kitchen door shut and you'll stay warm. Back by morning, before the roads freeze.  
-**SARAH:** I asked who else lived out there. She laughed. Nobody. Nobody for ten miles.  
-**SARAH:** The kitchen had two doors. A plain one, to the rest of the house. And an old one with frosted glass, which I just assumed went out to the yard.  
+**DAICHI:** Haruka and I had been friends since we were six. She was going to Tokyo in the spring. I wasn't. We didn't talk about that.  
+**DAICHI:** She took the last train home from Shinhamamatsu every Friday. It's a twenty-minute ride. She always texted me from it. Too many messages, about nothing.  
+**DAICHI:** That night, the messages started after forty minutes.  
+**HARUKA:** Weird. The train hasn't stopped for ages. I don't know where we are.  
+**HARUKA:** It's completely black outside. No houses. No lights. Nothing.  
+**HARUKA:** There was an announcement just now. I couldn't understand a word of it. It didn't sound like Japanese.  
+**HARUKA:** Everyone else in my carriage is asleep. I shook a man's shoulder. He didn't wake up.  
+**DAICHI:** I told her to ask the conductor. She walked to the front of the train.  
+**HARUKA:** The driver's door is closed. I knocked. Nobody answered. There's a light on in there, though.  
 
-## 3. The knock
+## 3. The station
 
-**SARAH:** At ten, I heard something upstairs. Slow. Like someone very heavy, walking very carefully, so as not to wake the baby.  
-**SARAH:** Old houses, I told myself. Old houses settle.  
-**SARAH:** At half past ten I brought Lily down into the kitchen with me. I didn't want her upstairs on her own. I couldn't have told you why.  
-**SARAH:** At twenty to midnight, somebody knocked on the back door.  
-**THE BOY:** Hello? Can we come in? We just need to use the phone.  
-**THE GIRL:** Our mom's car broke down.  
-**SARAH:** Two kids. Maybe ten years old. In the middle of nowhere, at midnight, in the snow. So polite.  
-**SARAH:** I wiped a clear spot on the glass to look at them.  
+**HARUKA:** It stopped. The doors opened, so I got off. The station's called Kisaragi. Have you heard of it?  
+**DAICHI:** I looked it up. There's no Kisaragi station. Not on that line. Not on any line, anywhere in Japan.  
+**HARUKA:** The train left. There's no ticket gate. No staff. No taxi. Just fields, and mountains, and it's so quiet.  
+**HARUKA:** The clock says eleven forty. It said that when I got off, too.  
+**HARUKA:** I can hear drums. Very far away. And a little bell.  
+**DAICHI:** I told her to stay on the platform. To call her parents. To call the police. She tried.  
+**HARUKA:** I'm going to walk along the tracks, back the way we came. There's a tunnel. The drums are coming from the other side of it.  
+**DAICHI:** I begged her not to. For once, she listened.  
+**HARUKA:** The police said there's no such station, and asked if I was playing a joke. My battery's on four per cent.  
+**DAICHI:** I told her to stop texting me and save it. She sent one more.  
+**HARUKA:** Don't worry. You always worry.  
 
-## 4. No
+## 4. The kind man
 
-**SARAH:** I didn't scream. I don't know why. I just said no. You can't come in.  
-**THE BOY:** It's okay. It'll only take a minute.  
-**THE GIRL:** Please. It's so dark out here.  
-**SARAH:** How long have you been out there?  
-**THE GIRL:** I don't remember.  
-**SARAH:** Every story I'd ever heard said the same thing. Don't let them in. They can't come in unless you say they can.  
-**SARAH:** So I said no. I locked the kitchen door, the one to the rest of the house, too. I wanted every door locked.  
-**SARAH:** I picked up the phone to call the police. The line was dead.  
-**SARAH:** I thought about running. Out the front, to my car. But the car was outside. And so were they. That's what I thought.  
+**HARUKA:** A car just pulled up. A man. He's really nice. He says he'll drive me to a station that's on the map.  
+**DAICHI:** I told her not to get in. I typed it in capitals. She didn't answer for a minute. The longest minute of my life.  
+**HARUKA:** It's okay. A kind man is giving me a lift. He says he knows you.  
+**DAICHI:** That's the last thing she ever sent.  
 
-## 5. All night
+## 5. Twenty years
 
-**SARAH:** They didn't shout. They didn't break anything. They just asked. Every few minutes, all night.  
-**THE BOY:** Can we come in?  
-**THE GIRL:** Please. It's coming.  
-**SARAH:** That's what she said. It's coming. I thought it was a threat.  
-**SARAH:** Where's your mom now?  
-**THE BOY:** She stopped looking.  
-**SARAH:** At one, I put my ear to the glass. Behind their voices there was no wind. No snow. Just a very quiet house.  
-**SARAH:** When Lily cried, the girl sang to her through the glass. An old song. I'd never heard it.  
-**SARAH:** Then she said her name. Lily. I'd never said her name out loud. Not once.  
-**SARAH:** At half past one, Lily laughed, and reached out her hands toward the glass. Like she knew them.  
-**SARAH:** And there were things I noticed, and didn't understand. When they talked, their breath didn't fog. Not once, in twenty below.  
-**THE GIRL:** Shh. Don't let it hear you.  
-**SARAH:** At three o'clock, the girl stopped asking. She just put her hand flat on the glass. And she looked behind her, into the dark. And she started to cry.  
-**THE GIRL:** It's here. Please. Please let us in.  
-**SARAH:** I held Lily and I said no. I said it until they stopped knocking.  
+**DAICHI:** The police found nothing. No car. No man. No Haruka. Her family moved away. People online turned her into a ghost story.  
+**DAICHI:** Everyone asked me the same question. Who did she know with a white car? Who knew me?  
+**DAICHI:** I made lists. Teachers. Neighbours. My father's friends. I never found him.  
+**DAICHI:** I stopped answering when people asked about her. After a while, I stopped answering when people asked about anything.  
+**DAICHI:** So I rode that line every Friday for twenty years. The last train. I fell asleep on purpose. I counted the minutes.  
+**DAICHI:** I bought a small white car, because it seemed like the kind of car a kind man would have.  
+**DAICHI:** And tonight, on the twentieth anniversary, at twenty to midnight, the train didn't stop.  
 
-## 6. Morning
+## 6. The same night
 
-**SHERIFF:** Ma'am, I've been round the whole house. There's no tracks out here. None. Nobody's walked in this snow since it fell last night.  
-**SARAH:** I told him they were at the back door. All night. I showed him.  
-**SHERIFF:** Miss... this door doesn't go outside.  
-**SHERIFF:** And your phone line wasn't cut outside. Somebody pulled it out. In here.  
-**SARAH:** He walked down that hallway with his flashlight. He came back very fast. And he wouldn't tell us what he'd seen.  
+**THE CONDUCTOR:** Next stop, Kisaragi. Kisaragi.  
+**DAICHI:** I got off. The doors closed behind me, and the train pulled away with every window dark.  
+**DAICHI:** Kisaragi. Exactly as she said. The light. The fields. The clock. The drums, very far away.  
+**DAICHI:** And she was there. Haruka. Nineteen years old. It was still the same night for her. The same minute.  
+**DAICHI:** She didn't know me. Why would she? I was forty.  
 
-## 7. The Harlans
+## 7. He says he knows you
 
-**MRS DALE:** The realtor told us. We thought it was just a story. The Harlans had two kids. A boy and a girl.  
-**MRS DALE:** Twenty years ago they went into the old part of the house to play, and nobody ever found them.  
-**MRS DALE:** Their mother searched that house every day for a year. And then one day, she just stopped looking.  
-**MRS DALE:** She said the little girl was always scared of the dark. She used to sing to make herself brave.  
-**SARAH:** Black eyes. I'd seen them in the light, from the kitchen. They'd been in the dark so long, I don't think they had any white left.  
-**SARAH:** They weren't asking to come into the house. They were already in the house. They were asking to come into the light. Away from whatever was in there with them.  
-**SARAH:** Whatever pulled out the phone. Whatever walked so carefully upstairs, so as not to wake the baby.  
-**SARAH:** And I kept them out. All night.  
+**DAICHI:** Haruka. It's me. It's Daichi.  
+**HARUKA:** I don't know you. Please stay away from me.  
+**DAICHI:** She took a step back, towards the edge of the platform. I could hear the drums getting closer.  
+**DAICHI:** So I said the only thing I could think of.  
+**DAICHI:** I'll drive you to a station that's on the map. I know your friend Daichi. He's worried about you.  
+**HARUKA:** ...You know Daichi?  
+**HARUKA:** It's okay. A kind man is giving me a lift. He says he knows you.  
+**DAICHI:** I was the kind man. I always had been.  
 
-## 8. Still asking
+## 8. The road
 
-**SARAH:** The Dales moved out that spring. Nobody lived there for twenty years. Last week, a family moved in.  
-**SARAH:** Two little girls. I saw their picture in the paper. Standing in that kitchen, by the door with the frosted glass.  
-**THE BOY:** Hello? Can we come in?  
-**SARAH:** If you're reading this, and you live there. Let them in.  
-**SARAH:** Because one night, they'll stop asking.  
+**DAICHI:** There's one road out of Kisaragi.  
+**HARUKA:** Daichi will be so angry with me. He told me not to get in.  
+**DAICHI:** I told her he wouldn't be angry. I told her he'd just be glad she was home.  
+**HARUKA:** What's your name?  
+**DAICHI:** She looked at me for a long time in the tunnel lights. Like she almost knew.  
+**DAICHI:** And the road came out at the station. I turned round. I drove it again. And again.  
+**DAICHI:** Every time, she's gone. Every time, the train brings her back. Every time, she types the same message.  
+**DAICHI:** And every time, she asks me my name. And I can't tell her. Because then she wouldn't get in.  
+**DAICHI:** I don't know how long I've been driving. It's always twenty to midnight.  
+
+## 9. Still on the line
+
+**DAICHI:** Somewhere, a nineteen-year-old boy is still reading her messages, waiting for her to come home.  
+**DAICHI:** If you're him, listen. Don't make lists. Don't buy the car. Stop riding the train.  
+**DAICHI:** Let someone else be the kind man.  
+**DAICHI:** I'm sorry, Haruka. I'm still trying to get you home.  
+

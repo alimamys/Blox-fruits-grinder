@@ -1,0 +1,99 @@
+open f=412 carol: cut by the left edge (57%)
+open f=414 carol: cut by the left edge (58%)
+open f=416 carol: cut by the left edge (58%)
+open f=418 carol: cut by the left edge (58%)
+open f=420 carol: cut by the left edge (59%)
+open f=422 carol: cut by the left edge (60%)
+open f=424 carol: cut by the left edge (61%)
+open f=426 carol: cut by the left edge (62%)
+open f=428 carol: cut by the left edge (63%)
+open f=430 carol: cut by the left edge (64%)
+open f=432 carol: cut by the left edge (65%)
+open f=434 carol: cut by the left edge (66%)
+open f=436 carol: cut by the left edge (68%)
+open f=438 carol: cut by the left edge (69%)
+open f=440 carol: cut by the left edge (71%)
+open f=442 carol: cut by the left edge (73%)
+open f=444 carol: cut by the left edge (74%)
+open f=448 carol: cut by the left edge (78%)
+open f=446 carol: cut by the left edge (76%)
+open f=450 carol: cut by the left edge (80%)
+open f=452 carol: cut by the left edge (81%)
+open f=454 carol: cut by the left edge (83%)
+open f=456 carol: cut by the left edge (85%)
+open f=458 carol: cut by the left edge (87%)
+mom f=735 carol: cut by the left edge (22%)
+mom f=739 carol: cut by the left edge (33%)
+mom f=737 carol: cut by the left edge (28%)
+mom f=741 carol: cut by the left edge (39%)
+mom f=743 carol: cut by the left edge (45%)
+mom f=745 carol: cut by the left edge (50%)
+mom f=749 carol: cut by the left edge (61%)
+mom f=747 carol: cut by the left edge (56%)
+mom f=751 carol: cut by the left edge (67%)
+mom f=753 carol: cut by the left edge (72%)
+mom f=755 carol: cut by the left edge (77%)
+mom f=757 carol: cut by the left edge (83%)
+mom f=759 carol: cut by the left edge (88%)
+mom f=927 amy: cut by the left edge (18%)
+mom f=931 amy: cut by the left edge (21%)
+mom f=929 amy: cut by the left edge (20%)
+mom f=933 amy: cut by the left edge (22%)
+mom f=935 amy: cut by the left edge (23%)
+mom f=937 amy: cut by the left edge (24%)
+mom f=941 amy: cut by the left edge (25%)
+mom f=943 amy: cut by the left edge (26%)
+mom f=939 amy: cut by the left edge (25%)
+mom f=945 amy: cut by the left edge (27%)
+mom f=947 amy: cut by the left edge (27%)
+mom f=951 amy: cut by the left edge (28%)
+mom f=953 amy: cut by the left edge (29%)
+mom f=949 amy: cut by the left edge (28%)
+mom f=9QA: 52 findings in frames 0-9818 (every 2)
+open | carol: cut by the left edge (57%)  [scene frames 412..412, 1x]
+open | carol: cut by the left edge (58%)  [scene frames 414..418, 3x]
+open | carol: cut by the left edge (59%)  [scene frames 420..420, 1x]
+open | carol: cut by the left edge (60%)  [scene frames 422..422, 1x]
+open | carol: cut by the left edge (61%)  [scene frames 424..424, 1x]
+open | carol: cut by the left edge (62%)  [scene frames 426..426, 1x]
+open | carol: cut by the left edge (63%)  [scene frames 428..428, 1x]
+open | carol: cut by the left edge (64%)  [scene frames 430..430, 1x]
+open | carol: cut by the left edge (65%)  [scene frames 432..432, 1x]
+open | carol: cut by the left edge (66%)  [scene frames 434..434, 1x]
+open | carol: cut by the left edge (68%)  [scene frames 436..436, 1x]
+open | carol: cut by the left edge (69%)  [scene frames 438..438, 1x]
+open | carol: cut by the left edge (71%)  [scene frames 440..440, 1x]
+open | carol: cut by the left edge (73%)  [scene frames 442..442, 1x]
+open | carol: cut by the left edge (74%)  [scene frames 444..444, 1x]
+open | carol: cut by the left edge (78%)  [scene frames 448..448, 1x]
+open | carol: cut by the left edge (76%)  [scene frames 446..446, 1x]
+open | carol: cut by the left edge (80%)  [scene frames 450..450, 1x]
+open | carol: cut by the left edge (81%)  [scene frames 452..452, 1x]
+open | carol: cut by the left edge (83%)  [scene frames 454..454, 1x]
+open | carol: cut by the left edge (85%)  [scene frames 456..456, 1x]
+open | carol: cut by the left edge (87%)  [scene frames 458..458, 1x]
+mom | carol: cut by the left edge (22%)  [scene frames 735..735, 1x]
+mom | carol: cut by the left edge (33%)  [scene frames 739..739, 1x]
+mom | carol: cut by the left edge (28%)  [scene frames 737..737, 1x]
+mom | carol: cut by the left edge (39%)  [scene frames 741..741, 1x]
+mom | carol: cut by the left edge (45%)  [scene frames 743..743, 1x]
+mom | carol: cut by the left edge (50%)  [scene frames 745..745, 1x]
+mom | carol: cut by the left edge (61%)  [scene frames 749..749, 1x]
+mom | carol: cut by the left edge (56%)  [scene frames 747..747, 1x]
+mom | carol: cut by the left edge (67%)  [scene frames 751..751, 1x]
+mom | carol: cut by the left edge (72%)  [scene frames 753..753, 1x]
+mom | carol: cut by the left edge (77%)  [scene frames 755..755, 1x]
+mom | carol: cut by the left edge (83%)  [scene frames 757..757, 1x]
+mom | carol: cut by the left edge (88%)  [scene frames 759..759, 1x]
+mom | amy: cut by the left edge (18%)  [scene frames 927..927, 1x]
+mom | amy: cut by the left edge (21%)  [scene frames 931..931, 1x]
+mom | amy: cut by the left edge (20%)  [scene frames 929..929, 1x]
+mom | amy: cut by the left edge (22%)  [scene frames 933..933, 1x]
+mom | amy: cut by the left edge (23%)  [scene frames 935..935, 1x]
+mom | amy: cut by the left edge (24%)  [scene frames 937..937, 1x]
+mom | amy: cut by the left edge (25%)  [scene frames 941..939, 2x]
+mom | amy: cut by the left edge (26%)  [scene frames 943..943, 1x]
+mom | amy: cut by the left edge (27%)  [scene frames 945..947, 2x]
+mom | amy: cut by the left edge (28%)  [scene frames 951..949, 2x]
+mom | amy: cut by the left edge (29%)  [scene frames 953..955, 2x]
+QADONE

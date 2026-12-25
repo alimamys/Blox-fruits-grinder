@@ -1,0 +1,100 @@
+{
+ "total": 409.125,
+ "scenes": [
+  {
+   "id": "open",
+   "name": "How they met",
+   "start": 0,
+   "duration": 29.667,
+   "narrationText": "Every family has a story they tell at Thanksgiving. Ours is about how my dad saved my mom's life. You've probably heard it. A woman driving home alone at night. A truck behind her, flashing its brights. A man in her backseat. Everybody's heard it. Except in our family, it really happened. My dad was the man in the truck.",
+   "dialogueIds": []
+  },
+  {
+   "id": "diner",
+   "name": "The diner",
+   "start": 29.667,
+   "duration": 71.667,
+   "narrationText": "Mom was twenty-three. She worked the late shift at Dot's, a truck-stop diner on Route 33, out past the grain elevators. That night it was raining, and there was only one customer. A trucker, at the end of the counter. He tipped her ten dollars on a three-dollar coffee. Then he asked her what time she got off. She didn't have a boyfriend. She drove herself home every night, in a little blue hatchback, ten miles down the highway. Leon the cook was in the kitchen. He was older, and quiet. He never said much to anybody. That night he kept looking out through the hatch. Mom thought he was looking at her. He wasn't. When the trucker went out to the payphone in the lot, Leon came and stood by the window, and watched him the whole time.",
+   "dialogueIds": [
+    "ry_001_coffee",
+    "ca_001_boyfriend",
+    "ca_002_okay",
+    "le_001_home"
+   ]
+  },
+  {
+   "id": "drive",
+   "name": "The drive",
+   "start": 101.333,
+   "duration": 61.083,
+   "narrationText": "She got off at one. The truck was gone from the lot. She remembered being relieved about that. Leon's apron was on its hook by the door. She thought he'd gone home early. He always walked her out to her car. Five miles down the highway, headlights came up behind her. Fast. Close. Right on her bumper. Then it started flashing its brights. She sped up. It sped up. She slowed down. It stayed right on her. Flash. Darkness. Flash. Every time the brights hit her mirror, the whole car went white, and she couldn't see a thing behind her. Mom said she screamed the whole way home. She could hardly hear the radio over the engine, and the horn, and her own heart.",
+   "dialogueIds": [
+    "ca_003_want",
+    "le_002_carol"
+   ]
+  },
+  {
+   "id": "hero",
+   "name": "The hero",
+   "start": 162.417,
+   "duration": 75.542,
+   "narrationText": "She turned into her driveway so fast she hit the mailbox. The truck pulled in right behind her. He yanked open her back door, and pulled a man out by the collar. Leon. Still in his kitchen whites. Dad dragged him off into the dark at the side of the road. Mom ran into the house and locked the door. When the deputy came, Dad told him everything. Every time the man sat up behind her, he hit the brights, so the man would duck back down. They found Leon the next morning, in a ditch, a mile away. They said he must have fallen in the dark. Nobody ever found a knife. A year later, my parents were married. I came along two years after that.",
+   "dialogueIds": [
+    "ry_002_maam",
+    "le_003_listen",
+    "ry_003_shut",
+    "ry_004_knife",
+    "de_001_where",
+    "ry_005_ran"
+   ]
+  },
+  {
+   "id": "car",
+   "name": "The car",
+   "start": 237.958,
+   "duration": 37.75,
+   "narrationText": "Mom never sold that car. She never drove it again, either. It's been under a tarp in Grandpa's barn my whole life. Dad had a heart attack this winter. He's fine now. But Mom said it was time to finally get rid of the car, and she asked me to do it. It was nine degrees in that barn. I sat in the driver's seat, and fixed the mirror, and just sat there for a while. My breath fogged up the windows. And in the mirror, on the back window, I saw it.",
+   "dialogueIds": []
+  },
+  {
+   "id": "window",
+   "name": "The window",
+   "start": 275.708,
+   "duration": 58.333,
+   "narrationText": "Writing. On the inside of the glass. Somebody's finger, a long time ago. You can only see it when the glass fogs. It said: It's him. The truck. Leon. Leon wasn't hiding in her car to hurt her. He'd heard my dad on that payphone, out in the lot. I don't know what Dad said. Enough. Leon couldn't stop a man that size. So he climbed into her backseat, to warn her. And every time he sat up to tell her, Dad hit the brights. So she couldn't see him in the mirror. So she'd scream, and drive, and never hear him. So he wrote it on the window instead. And then my dad pulled him out of the car, right in front of her, and took him into the dark. Thirty years, that writing waited in the cold for somebody to breathe on it.",
+   "dialogueIds": []
+  },
+  {
+   "id": "mom",
+   "name": "Mom",
+   "start": 334.042,
+   "duration": 39.875,
+   "narrationText": "I drove straight to the house. Mom was at the sink, doing the dishes. Dad was asleep in his chair. I showed her the photo of the window. I thought she'd cry. She didn't. Mom... She's told that story every Thanksgiving for thirty years. Smiling. Because he's always been sitting right there.",
+   "dialogueIds": [
+    "ca_004_first",
+    "ca_005_married",
+    "ca_006_patient",
+    "ca_007_home"
+   ]
+  },
+  {
+   "id": "route",
+   "name": "Route 33",
+   "start": 373.917,
+   "duration": 32.708,
+   "narrationText": "I drove home on Route 33. Past Dot's, all boarded up now. Past the grain elevators. Ten miles out of town, headlights came up behind me. Fast. Close. Then they started flashing.",
+   "dialogueIds": [
+    "ry_006_honey",
+    "ry_007_talk"
+   ]
+  },
+  {
+   "id": "end",
+   "name": "End",
+   "start": 406.625,
+   "duration": 2.5,
+   "narrationText": "",
+   "dialogueIds": []
+  }
+ ]
+}

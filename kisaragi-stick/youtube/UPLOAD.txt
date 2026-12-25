@@ -1,0 +1,74 @@
+KISARAGI STATION (stick-figure style, same code-drawn look as The Elevator Game and Can We Come In?)
+==================================================================================================
+
+FILE
+out/kisaragi_1080p_send.mp4     (1920x1080, 24 fps, 6:48 - the copy sent to you; upload this one)
+out/kisaragi_1080p_upload.mp4   (same film at a higher bitrate, kept on the build machine)
+
+TITLE (same pattern as your older videos)
+Kisaragi Station | Animated Horror Story
+
+ALTERNATIVE TITLES (for Test & Compare)
+- Her Train Stopped at a Station That Doesn't Exist | Animated Horror Story
+- Her Last Text Said "He Says He Knows You" | Animated Horror Story
+
+DESCRIPTION
+------------------------------------------------------------
+"It's okay. A kind man is giving me a lift. He says he knows you."
+That's the last message Haruka ever sent me. Twenty years ago.
+She took the last train home every Friday - a twenty-minute ride. That night, the train didn't stop for forty
+minutes. Then it stopped at a tiny platform under one buzzing light. The sign said KISARAGI. There is no Kisaragi
+station. Not on that line. Not on any line.
+
+0:00 Last message
+0:24 The last train
+1:23 The station
+2:36 The kind man
+3:04 Twenty years
+3:56 The same night
+4:39 He says he knows you
+5:19 The road
+6:15 Still on the line
+
+Watch it twice. Look at the clock.
+
+About the story: "Kisaragi Station" is a Japanese internet legend that began on an online message board in 2004 - a
+woman posting from a train that stopped at a station no one could find. "Kisaragi Station" here is our own original
+story built on that legend: the characters, the places, the events and the ending are invented. It is not a claim
+about any real person or event.
+
+Credits - animation: original. Voices: Fish Audio. Backgrounds painted with an image model from our own layouts;
+characters drawn and animated in code. Sound effects built from Creative Commons recordings.
+Sound effects used under Creative Commons Attribution (CC BY):
+• "20070408.vineyard.night.wav" by dobroide - https://freesound.org/s/33794/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: summer_night
+• "Pulsacions del cor.wav" by flosicalcat59 - https://freesound.org/s/238929/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: heartbeat_loop
+• "Tunnel at trainstation Impulse-Response reverb clap" by jorickhoofd - https://freesound.org/s/160134/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: drums_far, tunnel_pass
+• "Tunnel 2 Impulse-Response reverb closeby high-pitch clap" by jorickhoofd - https://freesound.org/s/160135/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: drums_far, tunnel_pass
+• "Staircase Impulse-Response long reverb 20m away clap" by jorickhoofd - https://freesound.org/s/160138/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: bell_small, boom_hit, low_horror_drone, riser_short, stinger, sub_drop, tension_pulse, whoosh_1
+• "Basement Impulse-Response reverb 6m away medium-pitched clap" by jorickhoofd - https://freesound.org/s/160143/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: bass_hit, phone_alert
+• "Volkswagen Golf II 1.6 Diesel Exterior Brake Tyres Friction Medium Mono.wav" by Soundholder - https://freesound.org/s/425861/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: car_brake
+
+#animatedhorror #scarystories #kisaragistation
+------------------------------------------------------------
+
+TAGS
+kisaragi station, kisaragi eki, japanese urban legend, last train horror story, train horror story, station that doesn't exist, japanese horror, creepypasta, animated horror story, horror animation, scary story, stick figure horror, urban legend, twist ending horror, sad horror story
+
+THUMBNAILS (youtube/)
+- thumbnail_A_no_such_station.jpg   NO SUCH STATION   (first choice: the tiny platform, the KISARAGI sign, Haruka alone with her phone)
+- thumbnail_B_dont_get_in.jpg       DON'T GET IN      (the old flip phone, his message in capitals - Test & Compare)
+- thumbnail_C_who_is_driving.jpg    WHO IS DRIVING?   (inside the car in the tunnel lights, the driver's face hidden by the words - spare)
+
+SETTINGS
+- Audience: No, it's not made for kids
+- Category: Film & Animation   |   Language: English
+- Altered or synthetic content: answer honestly. The backgrounds are AI-painted cartoon art and the voices are
+  AI text-to-speech (not realistic footage of real people or places).
+
+PINNED COMMENT
+When did you work out who the kind man was? (No spoilers in the first line, please, for people who haven't finished.)
+
+SHORTS (channel-branding/shorts/)
+- short_kisaragi_1_station.mp4   "Her train stopped at a station" / "that doesn't exist."   (1:24-2:02)
+- short_kisaragi_2_kindman.mp4   "Her last text:" / "He says he knows you."                 (2:32-3:04)
+- titles and descriptions: ../channel-branding/shorts/KISARAGI_SHORTS.txt

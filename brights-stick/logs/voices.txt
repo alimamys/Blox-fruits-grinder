@@ -1,0 +1,68 @@
+
+> desert-road-stick@1.0.0 generate-voices
+> node scripts/generate-voices.mjs --provider fish
+
+Exported 57 voice lines for 5 characters -> build/voice-data.json
+Wrote performance script + SSML for 57 lines -> voice-scripts/
+  [  1] amy/am_001_story.wav                                  5.82s
+  [  2] amy/am_002_heard.wav                                  7.45s
+  [  3] amy/am_003_really.wav                                 6.05s
+  [  4] amy/am_004_dots.wav                                   8.10s
+  [  5] amy/am_005_one.wav                                    5.59s
+  [  6] ray/ry_001_coffee.wav                                 4.33s
+  [  7] amy/am_006_tip.wav                                    5.17s
+  [  8] carol/ca_001_boyfriend.wav                            2.01s
+  [  9] amy/am_007_didnt.wav                                  6.80s
+  [ 10] amy/am_008_leon.wav                                   6.01s
+  [ 11] amy/am_009_hatch.wav                                  5.74s
+  [ 12] amy/am_010_payphone.wav                               6.01s
+  [ 13] carol/ca_002_okay.wav                                 1.73s
+  [ 14] leon/le_001_home.wav                                  5.83s
+  [ 15] amy/am_011_one.wav                                    6.15s
+  [ 16] amy/am_012_behind.wav                                 7.45s
+  [ 17] amy/am_013_brights.wav                                2.40s
+  [ 18] carol/ca_003_want.wav                                 2.15s
+  [ 19] amy/am_014_sped.wav                                   6.80s
+  [ 20] amy/am_015_white.wav                                  6.52s
+  [ 21] leon/le_002_carol.wav                                 0.57s
+  [ 22] amy/am_016_screamed.wav                               7.68s
+  [ 23] amy/am_017_driveway.wav                               5.36s
+  [ 24] ray/ry_002_maam.wav                                   5.77s
+  [ 25] amy/am_018_collar.wav                                 6.70s
+  [ 26] leon/le_003_listen.wav                                3.59s
+  [ 27] ray/ry_003_shut.wav                                   3.50s
+  [ 28] amy/am_019_dark.wav                                   5.73s
+  [ 29] amy/am_020_deputy.wav                                 8.47s
+  [ 30] ray/ry_004_knife.wav                                  4.29s
+  [ 31] deputy/de_001_where.wav                               1.13s
+  [ 32] ray/ry_005_ran.wav                                    4.57s
+  [ 33] amy/am_021_ditch.wav                                  8.82s
+  [ 34] amy/am_022_married.wav                                4.38s
+  [ 35] amy/am_023_sold.wav                                   6.93s
+  [ 36] amy/am_024_heart.wav                                  7.86s
+  [ 37] amy/am_025_nine.wav                                   7.31s
+  [ 38] amy/am_026_saw.wav                                    5.98s
+  [ 39] amy/am_027_writing.wav                                7.58s
+  [ 40] amy/am_028_said.wav                                   3.86s
+  [ 41] amy/am_029_warn.wav                                   7.91s
+  [ 42] amy/am_030_size.wav                                   5.73s
+  [ 43] amy/am_031_every.wav                                  8.75s
+  [ 44] amy/am_032_wrote.wav                                  7.73s
+  [ 45] amy/am_033_straight.wav                               5.54s
+  [ 46] amy/am_034_cry.wav                                    4.72s
+  [ 47] carol/ca_004_first.wav                                3.01s
+  [ 48] amy/am_035_mom.wav                                    0.99s
+  [ 49] carol/ca_005_married.wav                              5.02s
+  [ 50] carol/ca_006_patient.wav                              2.56s
+  [ 51] amy/am_036_thirty.wav                                 6.80s
+  [ 52] carol/ca_007_home.wav                                 2.35s
+  [ 53] amy/am_037_route.wav                                  6.33s
+  [ 54] amy/am_038_behind.wav                                 5.36s
+  [ 55] amy/am_039_flashing.wav                               1.87s
+  [ 56] ray/ry_006_honey.wav                                  3.69s
+  [ 57] ray/ry_007_talk.wav                                   1.45s
+
+Generated 57 line(s), 0 unchanged, in 79s with provider "fish" (4,507 characters sent).
+retime: 152 audio files (117 voice, 10.3 min of speech)
+retime: wrote src/data/generated/audioManifest.json - the timeline now uses the real durations.
+retime: run `npm run check` for a scene-by-scene timing report.
