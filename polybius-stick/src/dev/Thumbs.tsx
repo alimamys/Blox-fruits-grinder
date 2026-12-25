@@ -40,11 +40,11 @@ export const Thumb: React.FC<{v: 'A' | 'B' | 'C'}> = ({v}) => {
 	if (v === 'B') {
 		// the printout: every line crossed out but one, circled in red
 		return (
-			<AbsoluteFill style={{background: '#000'}}>
-				<AbsoluteFill style={pop}>
-					<PrintoutUI f={40} d={100} frame={0} circle={1} zoom={1.35} />
+			<AbsoluteFill style={{background: '#0a0d14'}}>
+				<AbsoluteFill style={{...pop, transform: 'translateX(330px)'}}>
+					<PrintoutUI f={40} d={100} frame={0} circle={1} zoom={1.05} />
 				</AbsoluteFill>
-				<Words x={50} y={720} rot={-3} align="right" lines={[{t: 'THEY CHOSE ME', c: '#ffcc00', size: 170}]} />
+				<Words x={50} y={170} rot={-4} lines={[{t: 'THEY', c: '#fff', size: 190}, {t: 'CHOSE', c: '#ffcc00', size: 190}, {t: 'ME', c: '#ff3b30', size: 230}]} />
 			</AbsoluteFill>
 		);
 	}

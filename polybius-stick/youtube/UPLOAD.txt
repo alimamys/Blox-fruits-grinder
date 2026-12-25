@@ -2,7 +2,7 @@ POLYBIUS (stick-figure style, same code-drawn look as The Elevator Game, Can We 
 =========================================================================================================================
 
 FILE
-out/polybius_1080p_send.mp4     (1920x1080, 24 fps, 7:06 - the copy sent to you; upload this one)
+out/polybius_1080p_send.mp4     (1920x1080, 24 fps, 7:06, 349 MB, -15.0 LUFS, peak -3.4 dBFS - the copy sent to you; upload this one)
 out/polybius_1080p_upload.mp4   (same film at a higher bitrate, kept on the build machine)
 
 TITLE (same pattern as your older videos)

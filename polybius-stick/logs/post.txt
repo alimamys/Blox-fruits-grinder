@@ -1,0 +1,13 @@
+== master
+stream|width=1920|height=1080|r_frame_rate=24/1|nb_read_packets=10219
+format|duration=425.792000
+== upload copy
+-rw-r--r-- 1 root root 398497078 Dec 25 09:46 out/polybius_1080p_upload.mp4
+    I:         -15.0 LUFS
+    LRA:         4.4 LU
+    Peak:       -3.4 dBFS
+== preview
+-rw-r--r-- 1 root root 24640417 Dec 25 09:53 previews/polybius_stick_720p.mp4
+5
+POST_DONE
+RENDERDONE
