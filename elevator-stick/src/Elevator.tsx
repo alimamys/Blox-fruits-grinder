@@ -39,7 +39,7 @@ const GlobalFx: React.FC<{end: number}> = ({end}) => {
 	);
 };
 
-export const EightFeet: React.FC<VideoSettings> = (settings) => {
+export const Elevator: React.FC<VideoSettings> = (settings) => {
 	const tl = settings.edit === 'full' ? TIMELINE_FULL : TIMELINE;
 	const endScene = tl.scenes[tl.scenes.length - 1];
 	return (

@@ -1,9 +1,9 @@
 #!/bin/sh
 # Audio checks on a finished video: loudness (EBU R128 integrated / range / true peak), any stretch of 2 s or more
 # quieter than -50 dBFS (a dropped bed or a missing voice would show up here), clipping, and the stream layout.
-#   sh scripts/audiocheck.sh out/eight_1080p_upload.mp4
+#   sh scripts/audiocheck.sh out/elevator_1080p_upload.mp4
 set -e
-F=${1:-out/eight_1080p_upload.mp4}
+F=${1:-out/elevator_1080p_upload.mp4}
 echo "== streams"
 ffprobe -v error -show_entries stream=codec_name,codec_type,sample_rate,channels,bit_rate -show_entries format=duration -of compact "$F"
 echo "== loudness (EBU R128)"

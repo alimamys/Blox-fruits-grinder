@@ -1,0 +1,81 @@
+Detected differing memory amounts:
+Memory reported by CGroup: 8796093020929.51 MB
+Memory reported by /proc/meminfo MemAvailable: 15627.77 MB
+You might have inadvertently set the --memory flag of `docker run` to a value that is higher than the global Docker memory limit.
+Using the lower amount of memory for calculation.
+Detected differing memory amounts:
+Memory reported by CGroup: 8796093020860.25 MB
+Memory reported by /proc/meminfo MemAvailable: 15552.77 MB
+You might have inadvertently set the --memory flag of `docker run` to a value that is higher than the global Docker memory limit.
+Using the lower amount of memory for calculation.
+Detected differing memory amounts:
+Memory reported by CGroup: 8796093020922.09 MB
+Memory reported by /proc/meminfo MemAvailable: 15617.16 MB
+You might have inadvertently set the --memory flag of `docker run` to a value that is higher than the global Docker memory limit.
+Using the lower amount of memory for calculation.
+Detected differing memory amounts:
+Memory reported by CGroup: 8796093020797.77 MB
+Memory reported by /proc/meminfo MemAvailable: 15496.66 MB
+You might have inadvertently set the --memory flag of `docker run` to a value that is higher than the global Docker memory limit.
+Using the lower amount of memory for calculation.
+Detected differing memory amounts:
+Memory reported by CGroup: 8796093020797.77 MB
+Memory reported by /proc/meminfo MemAvailable: 15496.66 MB
+You might have inadvertently set the --memory flag of `docker run` to a value that is higher than the global Docker memory limit.
+Using the lower amount of memory for calculation.
+Detected differing memory amounts:
+Memory reported by CGroup: 8796093020797.77 MB
+Memory reported by /proc/meminfo MemAvailable: 15496.66 MB
+You might have inadvertently set the --memory flag of `docker run` to a value that is higher than the global Docker memory limit.
+Using the lower amount of memory for calculation.
+Detected differing memory amounts:
+Memory reported by CGroup: 8796093020797.77 MB
+Memory reported by /proc/meminfo MemAvailable: 15496.52 MB
+You might have inadvertently set the --memory flag of `docker run` to a value that is higher than the global Docker memory limit.
+Using the lower amount of memory for calculation.
+QA: 125 findings in frames 0-9845 (every 2)
+open | her: cut by the left edge (44%)  [scene frames 844..852, 5x]
+open | her: cut by the left edge (45%)  [scene frames 854..864, 6x]
+open | her: cut by the left edge (46%)  [scene frames 866..872, 4x]
+open | her: cut by the left edge (47%)  [scene frames 874..878, 3x]
+open | her: cut by the left edge (48%)  [scene frames 882..884, 3x]
+open | her: cut by the left edge (49%)  [scene frames 886..888, 2x]
+open | her: cut by the left edge (50%)  [scene frames 890..894, 3x]
+open | her: cut by the left edge (51%)  [scene frames 896..898, 2x]
+open | her: cut by the left edge (53%)  [scene frames 904..908, 3x]
+open | her: cut by the left edge (52%)  [scene frames 900..902, 2x]
+open | her: cut by the left edge (54%)  [scene frames 910..912, 2x]
+open | her: cut by the left edge (55%)  [scene frames 914..916, 2x]
+open | her: cut by the left edge (56%)  [scene frames 918..920, 2x]
+open | her: cut by the left edge (57%)  [scene frames 922..926, 3x]
+open | her: cut by the left edge (58%)  [scene frames 928..930, 2x]
+open | her: cut by the left edge (59%)  [scene frames 932..936, 3x]
+open | her: cut by the left edge (60%)  [scene frames 938..940, 2x]
+open | her: cut by the left edge (61%)  [scene frames 944..946, 3x]
+open | her: cut by the left edge (62%)  [scene frames 948..952, 3x]
+open | her: cut by the left edge (63%)  [scene frames 954..960, 4x]
+open | her: cut by the left edge (64%)  [scene frames 962..972, 6x]
+open | her: cut by the left edge (65%)  [scene frames 974..982, 5x]
+dare | minjun: head cut by the bottom edge  [scene frames 497..529, 17x]
+game | her: cut by the left edge (44%)  [scene frames 920..922, 3x]
+game | her: cut by the left edge (45%)  [scene frames 924..928, 3x]
+game | her: cut by the left edge (46%)  [scene frames 932..930, 2x]
+game | her: cut by the left edge (47%)  [scene frames 934..936, 2x]
+game | her: cut by the left edge (48%)  [scene frames 938..938, 1x]
+game | her: cut by the left edge (49%)  [scene frames 940..942, 2x]
+game | her: cut by the left edge (50%)  [scene frames 944..944, 1x]
+game | her: cut by the left edge (52%)  [scene frames 948..950, 2x]
+game | her: cut by the left edge (51%)  [scene frames 946..946, 1x]
+game | her: cut by the left edge (54%)  [scene frames 954..954, 1x]
+game | her: cut by the left edge (53%)  [scene frames 952..952, 1x]
+game | her: cut by the left edge (55%)  [scene frames 956..956, 1x]
+game | her: cut by the left edge (56%)  [scene frames 958..958, 1x]
+game | her: cut by the left edge (57%)  [scene frames 960..962, 2x]
+game | her: cut by the left edge (58%)  [scene frames 964..964, 1x]
+game | her: cut by the left edge (59%)  [scene frames 966..966, 1x]
+game | her: cut by the left edge (60%)  [scene frames 968..970, 2x]
+game | her: cut by the left edge (61%)  [scene frames 972..972, 1x]
+game | her: cut by the left edge (62%)  [scene frames 976..974, 2x]
+game | her: cut by the left edge (63%)  [scene frames 978..980, 2x]
+game | her: cut by the left edge (64%)  [scene frames 982..984, 3x]
+game | her: cut by the left edge (65%)  [scene frames 988..992, 3x]

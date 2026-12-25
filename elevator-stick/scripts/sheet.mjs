@@ -17,7 +17,7 @@ const rep = JSON.parse(fs.readFileSync(path.join(root, 'src/data/generated/timel
 const serveUrl = path.join(root, 'build', 'bundle');
 const browserExecutable = '/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell';
 const inputProps = {audio: false};
-const composition = await selectComposition({serveUrl, id: 'EightFeet', inputProps, browserExecutable});
+const composition = await selectComposition({serveUrl, id: 'Elevator', inputProps, browserExecutable});
 for (const id of ids) {
 	const sc = rep.scenes.find((s) => s.id === id);
 	const a = Math.round(sc.start * 24) + 6;

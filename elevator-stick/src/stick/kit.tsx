@@ -1,4 +1,4 @@
-// The stick-figure "Eight Feet Tall": shared kit for every scene.
+// The stick-figure "The Elevator Game": shared kit for every scene.
 //  - timing helpers on the scene's markers (lines + beats), lip sync per character
 //  - Stage: one repainted background plate + the code-drawn characters, under a camera;
 //    `wash` fades a plate into its "unfinished drawing" version (public/plates/<set>_white.jpg)
@@ -64,7 +64,7 @@ export const useStick = () => {
 };
 
 // ---------------------------------------------------------------- sets (measured on the repainted plates)
-export type SetId = 'apartment_night' | 'village_day' | 'river_day' | 'yard_day' | 'yard_night' | 'kitchen_evening' | 'backroom_night' | 'van_inside' | 'station_day' | 'black' | 'paper';
+export type SetId = 'lift_inside' | 'lift_doors' | 'corridor_night' | 'corridor_red' | 'tower_day' | 'flat_kitchen' | 'lobby' | 'stairs_red' | 'city_red' | 'black' | 'paper';
 
 /** sets that have an "unfinished drawing" version for the wash (none in this film) */
 const WHITE_SETS = new Set<SetId>([]);
@@ -78,31 +78,28 @@ export type BedGeo = {x0: number; x1: number; pillow: [number, number]; pillowY:
 
 /** measured on the painted plates (1920x1080) */
 export const GEO = {
-	// his apartment at night: the floor, the ceiling's edge, the chair (x0, back top, x1, floor), its seat, the desk
-	// (x0, top, x1, floor), the desk lamp's shade, the window; the bare wall the shadow falls on
-	apt: {floor: 890, ceiling: 118, chair: [513, 597, 678, 890] as const, seat: 747, desk: [755, 677, 1163, 890] as const, lamp: [1050, 567] as Pt, window: [1353, 242, 1803, 645] as const},
-	// the village road: the road band, where the cars' wheels run, the old pine on the far edge, the pole
-	village: {roadTop: 820, roadBottom: 884, road: 872, pine: [1500, 826] as Pt, pole: [1650, 805] as Pt},
-	// the river: the reeds on the far bank (top and foot), the water, the near bank where they stand
-	river: {reedsTop: 400, reedsFoot: 620, water: [620, 890] as const, bank: 1010, hat: [1480, 404] as Pt},
-	// the yard by day and by night (two plates, measured separately): the ground, the hedge's top and foot, the gap,
-	// the porch boards and the dark space under them
-	yardDay: {ground: 855, hedgeTop: 382, hedgeFoot: 852, gap: [1440, 1540] as const, porch: [0, 725, 700, 757] as const, under: [0, 757, 700, 852] as const},
-	yardNight: {ground: 828, hedgeTop: 352, hedgeFoot: 824, gap: [1440, 1540] as const, porch: [0, 697, 727, 725] as const, under: [0, 725, 690, 824] as const},
-	// the kitchen: the floor line, the low doorway's opening (x0, top, x1, floor), the sink, the glass doors, the lamp
-	kitchen: {floor: 816, door: [163, 373, 387, 816] as const, sink: [600, 560, 1130, 816] as const, glass: [1340, 260, 1920, 816] as const, lamp: [960, 280] as Pt},
-	// the back room: the back wall (x0, top, x1, floor), the paper door, the alcove, the floor lamp, the four corners
-	// (back left, back right, front left, front right) where the salt goes, the middle of the floor
-	room: {wall: [320, 144, 1600, 740] as const, shoji: [1107, 240, 1505, 740] as const, alcove: [420, 240, 705, 740] as const, lamp: [170, 920] as Pt, corners: [[370, 772], [1550, 772], [320, 1020], [1600, 1020]] as Pt[], middle: [960, 960] as Pt, clock: [905, 330] as Pt},
-	// inside the van (side cutaway, facing right): the seat top, the floor, the three places on the bench, the driver,
-	// the wheel, the side windows
-	van: {seat: 735, floor: 930, places: [250, 545, 840], driver: [1330, 930] as Pt, wheel: [1620, 573] as Pt, windows: [[20, 131, 551, 473], [609, 131, 1247, 473], [1303, 131, 1693, 473]] as Array<readonly [number, number, number, number]>},
-	// the station: where people stand on the platform, the shelter, the bench, the blank sign
-	station: {platform: 975, edge: 742, shelter: [115, 470, 570, 862] as const, bench: [195, 780, 505, 835] as const, sign: [1300, 565, 1620, 665] as const},
+	// inside the lift, from the doorway: the back wall (x0, top, x1, floor line), the handrail, the floor display and the
+	// button panel on the right wall; where he stands (front, facing us) and where she stands (behind him)
+	lift: {wall: [452, 138, 1450, 858] as const, rail: 582, display: [1580, 162, 1690, 282] as const, panel: [1575, 290, 1692, 690] as const, front: 1035, back: 925},
+	// the lift's front wall from inside: the door opening (x0, top, x1, floor), the split, the floor display, the panel
+	doors: {open: [656, 203, 1264, 904] as const, split: 957, display: [849, 80, 1067, 163] as const, panel: [1411, 405, 1544, 744] as const, floor: 906},
+	// the open-air corridor (one-point perspective): the far wall, the floor's far edge, the horizon (person scale ~ y - horizon)
+	corridor: {far: [901, 493, 1127, 647] as const, farFloor: 647, horizon: 552, near: 1040},
+	// Building 7: the blank band for the "7", the ground line, the shop
+	tower: {band: [424, 87, 1067, 200] as const, ground: 900, shop: [1093, 690, 1453, 900] as const, building: [424, 47, 1067, 900] as const},
+	// the flat: the floor, the fridge, its upper door (the note), the rice cooker, his bedroom door, the front door, the coat hook, the window
+	flat: {floor: 803, fridge: [133, 256, 427, 813] as const, fridgeTop: [140, 262, 400, 470] as const, cooker: [955, 459, 1064, 551] as const, bedroom: [1168, 233, 1376, 803] as const, front: [1533, 204, 1816, 803] as const, hook: [1460, 357] as Pt, window: [565, 237, 944, 467] as const},
+	// the ground-floor lobby: the floor, the lift doors (x0, top, x1, floor), the split, the display, the notice board, the desk, the monitor
+	lobby: {floor: 820, lift: [800, 291, 1111, 816] as const, split: 956, display: [892, 209, 1020, 257] as const, board: [1289, 303, 1669, 577] as const, desk: [53, 603, 607, 824] as const, monitor: [181, 491, 375, 597] as const},
+	// the stairwell: the top landing (to x, y), each step (x0 = 360 + 100 i, top = 391 + 44 i, i = 0..11), the bottom landing, the window
+	stairs: {topY: 391, topX: 360, step: [100, 44] as const, n: 12, bottomY: 913, bottomX: 1556, window: [857, 89, 1063, 513] as const},
 };
 
 // ---------------------------------------------------------------- camera
-export type Shot = {t: number; set: SetId; z0: number; z1: number; f0: Pt; f1: Pt; light?: Light; shake?: number; track?: (t: number) => Pt; tag?: string; ui?: (f: number, d: number) => React.ReactNode; wash?: number | ((t: number) => number)};
+/** another plate seen through an opening (the lift doorway): clip rect on this plate, and which point of the other plate
+ *  sits at the rect's centre at what scale */
+export type Inset = {set: SetId; rect: readonly [number, number, number, number]; at: Pt; z: number; light?: Light};
+export type Shot = {insets?: Inset[]; t: number; set: SetId; z0: number; z1: number; f0: Pt; f1: Pt; light?: Light; shake?: number; track?: (t: number) => Pt; tag?: string; ui?: (f: number, d: number) => React.ReactNode; wash?: number | ((t: number) => number)};
 export const shot = (t: number, set: SetId, z0: number, z1: number, f0: Pt, f1: Pt = f0, extra: Partial<Shot> = {}): Shot => ({t, set, z0, z1, f0, f1, ...extra});
 export const pickShot = (shots: Shot[], t: number, total: number) => {
 	let i = 0;
@@ -123,7 +120,7 @@ export const camOf = (z: number, f: Pt, t = 0, shake = 0) => {
 };
 
 // ---------------------------------------------------------------- light
-export type Light = 'day' | 'night' | 'dark' | 'grey' | 'warm' | 'dawn' | 'dusk' | 'torch' | 'dim' | 'fluoro' | 'screen' | 'flash' | 'canvas' | 'black' | 'memory' | 'lamp';
+export type Light = 'day' | 'night' | 'dark' | 'grey' | 'warm' | 'dawn' | 'dusk' | 'torch' | 'dim' | 'fluoro' | 'screen' | 'flash' | 'canvas' | 'black' | 'memory' | 'lamp' | 'red' | 'redlit' | 'lift';
 /** colour matrices: [plate, characters] */
 const MATS: Record<Light, [string | null, string | null]> = {
 	day: [null, null],
@@ -155,6 +152,12 @@ const MATS: Record<Light, [string | null, string | null]> = {
 	memory: ['0.5 0.32 0.1 0 0.03  0.26 0.56 0.12 0 0.03  0.2 0.3 0.42 0 0.05  0 0 0 1 0', '0.56 0.3 0.1 0 0.03  0.26 0.58 0.1 0 0.03  0.2 0.3 0.46 0 0.05  0 0 0 1 0'],
 	// his desk lamp on in the dark apartment: the room a little warmer, people lit warm
 	lamp: ['0.92 0.06 0 0 0.03  0.02 0.86 0.02 0 0.02  0 0.02 0.8 0 0.01  0 0 0 1 0', '0.98 0 0 0 0.03  0 0.9 0 0 0.02  0 0 0.8 0 0.01  0 0 0 1 0'],
+	// floor ten: the plate is already red; people lit dull red by the sky
+	red: [null, '0.9 0.08 0 0 0.04  0 0.62 0 0 0  0 0 0.6 0 0  0 0 0 1 0'],
+	// an ordinary plate turned to the world under the red sky (the flat, the lift): dim, everything red
+	redlit: ['0.62 0.18 0.05 0 0.06  0.06 0.3 0.04 0 0  0.04 0.08 0.3 0 0  0 0 0 1 0', '0.86 0.08 0 0 0.04  0 0.56 0 0 0  0 0 0.56 0 0  0 0 0 1 0'],
+	// the lift at one in the morning: cold, a little green, hard light from above
+	lift: ['0.86 0 0 0 0  0 0.92 0 0 0.01  0 0 0.94 0 0.02  0 0 0 1 0', '0.9 0 0 0 0  0 0.95 0 0 0.02  0 0 0.95 0 0.03  0 0 0 1 0'],
 	// grey dawn in the bedroom
 	dawn: ['0.72 0 0 0 0.03  0 0.76 0 0 0.04  0 0 0.86 0 0.06  0 0 0 1 0', '0.85 0 0 0 0.01  0 0.85 0 0 0.02  0 0 0.9 0 0.03  0 0 0 1 0'],
 };
@@ -270,8 +273,8 @@ const QAReport: React.FC<{scene: string}> = ({scene}) => {
 /** the CSS/SVG filter the Stage puts on a plate under this light (so a cut-out of the plate drawn over the characters matches) */
 export const plateFilter = (lt: Light) => (MATS[lt][0] ? `url(#pl_${lt})` : undefined);
 
-export const Stage: React.FC<{set: SetId; z: number; f: Pt; t: number; light?: Light; shake?: number; wash?: number; children?: React.ReactNode; over?: React.ReactNode; qaScene?: string}> = ({set, z, f, t, light, shake = 0, wash = 0, children, over, qaScene = ''}) => {
-	const lt: Light = light ?? (set.endsWith('_night') ? 'night' : 'day');
+export const Stage: React.FC<{insets?: Inset[]; set: SetId; z: number; f: Pt; t: number; light?: Light; shake?: number; wash?: number; children?: React.ReactNode; over?: React.ReactNode; qaScene?: string}> = ({insets = [], set, z, f, t, light, shake = 0, wash = 0, children, over, qaScene = ''}) => {
+	const lt: Light = light ?? (set.endsWith('_night') ? 'night' : set.endsWith('_red') ? 'red' : 'day');
 	const pf = MATS[lt][0];
 	const c = camNums(z, f, t, shake);
 	const w = clamp01(wash);
@@ -286,6 +289,17 @@ export const Stage: React.FC<{set: SetId; z: number; f: Pt; t: number; light?: L
 			{set !== 'black' && set !== 'paper' ? (
 				<div style={{position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, transformOrigin: '0 0', transform: `translate(${c.tx}px, ${c.ty}px) scale(${c.z})`}}>
 					<Img src={staticFile(`plates/${set}.jpg`)} style={{width: 1920, height: 1080, display: 'block', filter: css || undefined}} />
+					{insets.map((ins, i) => {
+						const [x0, y0, x1, y1] = ins.rect;
+						const il: Light = ins.light ?? (ins.set.endsWith('_night') ? 'night' : ins.set.endsWith('_red') ? 'red' : 'day');
+						const cx = (x0 + x1) / 2 - x0;
+						const cy = (y0 + y1) / 2 - y0;
+						return (
+							<div key={i} style={{position: 'absolute', left: x0, top: y0, width: x1 - x0, height: y1 - y0, overflow: 'hidden', background: '#000'}}>
+								<Img src={staticFile(`plates/${ins.set}.jpg`)} style={{position: 'absolute', width: 1920 * ins.z, height: 1080 * ins.z, left: cx - ins.at[0] * ins.z, top: cy - ins.at[1] * ins.z, filter: MATS[il][0] ? `url(#pl_${il})` : undefined}} />
+							</div>
+						);
+					})}
 					{lineK > 0 ? <Img src={staticFile(`plates/${set}_white.jpg`)} style={{position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, opacity: lineK}} /> : null}
 				</div>
 			) : null}
@@ -322,7 +336,7 @@ export const Shots: React.FC<{shots: Shot[]; world: (s: Shot, local: number) => 
 	const fp = p.s.track ? p.s.track(t) : lerpPt(p.s.f0, p.s.f1, p.k);
 	const wash = typeof p.s.wash === 'function' ? p.s.wash(t) : p.s.wash ?? 0;
 	return (
-		<Stage set={p.s.set} z={z} f={fp} t={t} light={p.s.light} shake={p.s.shake} wash={wash} qaScene={api.scene.id} over={overlay ? overlay(p.s, p.local) : undefined}>
+		<Stage insets={p.s.insets} set={p.s.set} z={z} f={fp} t={t} light={p.s.light} shake={p.s.shake} wash={wash} qaScene={api.scene.id} over={overlay ? overlay(p.s, p.local) : undefined}>
 			{world(p.s, p.local)}
 			{over ? over(p.s) : null}
 		</Stage>

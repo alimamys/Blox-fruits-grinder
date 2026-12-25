@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Write public/audio/sfx/CREDITS.md for "Eight Feet Tall": the sounds built here (build/eight_sfx_sources.json,
-from build_eight_sfx.py) plus the sounds copied unchanged from the earlier films (credited from that film's CREDITS.md;
+"""Write public/audio/sfx/CREDITS.md for "The Elevator Game": the sounds built here (build/elevator_sfx_sources.json,
+from build_elevator_sfx.py) plus the sounds copied unchanged from the earlier films (credited from that film's CREDITS.md;
 the copy is matched by file hash, so the credit is the one of the exact file in this folder).
 
     python3 scripts/sfx/road_credits.py
@@ -16,9 +16,9 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
 SFX = ROOT / 'public' / 'audio' / 'sfx'
-SIBLINGS = ['desert-road-stick', 'jinn-wedding-stick', 'rake-stick', 'widemouth-stick', 'goatman-stick', 'frame240-stick', 'door306-stick']
+SIBLINGS = ['eight-feet-stick', 'desert-road-stick', 'jinn-wedding-stick', 'rake-stick', 'widemouth-stick', 'goatman-stick', 'frame240-stick', 'door306-stick']
 ALIAS = {'room_tone': 'majlis_tone', 'river_flow': 'creek_flow'}  # renamed copies
-BUILT = json.loads((ROOT / 'build/eight_sfx_sources.json').read_text())
+BUILT = json.loads((ROOT / 'build/elevator_sfx_sources.json').read_text())
 EIGHT = sorted({n for v in BUILT.values() for n in v})
 
 
@@ -68,7 +68,7 @@ def main() -> None:
 
     lines = ['# Sound effect credits', '',
              'Every file in this folder is built from the recordings below (layered, filtered, pitched and convolved with',
-             'recorded room impulses) by `scripts/sfx/build_eight_sfx.py` (the cicadas, the summer night, the chopsticks,',
+             'recorded room impulses) by `scripts/sfx/build_elevator_sfx.py` (the cicadas, the summer night, the chopsticks,',
              'the bowl, the dog, the stone, the salt) and, for the sounds shared with the earlier films, `build_real_sfx.py`.',
              'Licences: CC0-1.0 (no attribution required, listed for provenance) and CC-BY (attribution required - keep this',
              'file with the project and credit these authors in the video description/credits).', '',

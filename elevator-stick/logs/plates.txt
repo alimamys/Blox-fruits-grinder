@@ -1,1 +1,16 @@
-OPENAI_API_KEY is missing - add it to .env (not here in chat).
+    $0.033  lift_doors  (total $0.07)
+saved lift_doors
+    $0.033  tower_day  (total $0.10)
+    $0.033  corridor_red  (total $0.13)
+    $0.033  corridor_night  (total $0.17)
+saved corridor_night
+saved corridor_red
+saved tower_day
+    $0.033  flat_kitchen  (total $0.20)
+saved flat_kitchen
+    $0.033  lobby  (total $0.23)
+    $0.033  city_red  (total $0.27)
+saved lobby
+    $0.033  stairs_red  (total $0.30)
+saved stairs_red
+saved city_red

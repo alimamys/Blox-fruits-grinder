@@ -3,7 +3,7 @@
 // village (it can split in two), the bowls of salt (white -> black), the bar across the door, the split-tailed carp,
 // the low table, rice bowls, the blanket over a head, the dog's eyes under the porch, a wall clock.
 import React, {useId} from 'react';
-import {HerBody} from '../components/characters/Cast';
+import {MumOld as HerBody} from '../components/characters/Cast'; // (unused in this film)
 import {boilOf, wob, wobCircle, wobEllipse, wobLine, wobPoly, type Pt} from '../utils/rough';
 import {INK, lerp, qaAdd, Tint, useStageCtx} from './kit';
 

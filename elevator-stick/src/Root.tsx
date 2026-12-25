@@ -2,7 +2,7 @@ import React from 'react';
 import {Composition} from 'remotion';
 import {FPS, HEIGHT, TIMELINE, TIMELINE_FULL, WIDTH} from './data/timeline';
 import {DEFAULT_SETTINGS} from './data/settings';
-import {EightFeet} from './EightFeet';
+import {Elevator} from './Elevator';
 import {Sheet, SHEET_FRAMES} from './dev/Sheet';
 import {Thumb} from './dev/Thumbs';
 
@@ -10,8 +10,8 @@ export const RemotionRoot: React.FC = () => (
 	<>
 		{/* Main composition: the ~7.5 minute YouTube cut, timed from the real voice files. */}
 		<Composition
-			id="EightFeet"
-			component={EightFeet}
+			id="Elevator"
+			component={Elevator}
 			durationInFrames={TIMELINE.totalFrames}
 			fps={FPS}
 			width={WIDTH}
@@ -20,8 +20,8 @@ export const RemotionRoot: React.FC = () => (
 		/>
 		{/* Every line at its written pacing. */}
 		<Composition
-			id="EightFeetFull"
-			component={EightFeet}
+			id="ElevatorFull"
+			component={Elevator}
 			durationInFrames={TIMELINE_FULL.totalFrames}
 			fps={FPS}
 			width={WIDTH}
