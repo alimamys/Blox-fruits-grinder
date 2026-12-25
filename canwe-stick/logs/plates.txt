@@ -1,0 +1,16 @@
+    $0.033  glass_close  (total $0.03)
+    $0.033  kitchen_day  (total $0.07)
+    $0.034  kitchen_night  (total $0.10)
+saved kitchen_night
+saved kitchen_day
+saved glass_close
+    $0.033  farm_day  (total $0.13)
+saved farm_day
+    $0.033  farm_night  (total $0.17)
+saved farm_night
+    $0.033  farm_dawn  (total $0.20)
+saved farm_dawn
+    $0.033  hallway_dark  (total $0.23)
+saved hallway_dark
+    $0.033  kitchen_now  (total $0.27)
+saved kitchen_now

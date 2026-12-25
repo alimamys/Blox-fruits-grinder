@@ -68,8 +68,8 @@ def main() -> None:
 
     lines = ['# Sound effect credits', '',
              'Every file in this folder is built from the recordings below (layered, filtered, pitched and convolved with',
-             'recorded room impulses) by `scripts/sfx/build_elevator_sfx.py` (the cicadas, the summer night, the chopsticks,',
-             'the bowl, the dog, the stone, the salt) and, for the sounds shared with the earlier films, `build_real_sfx.py`.',
+             'recorded room impulses) by `scripts/sfx/build_elevator_sfx.py` (the lift hum, the red wind, the chime, the button,',
+             'the doors, the footsteps, the stairs, the slam, the sob) and, for the sounds shared with the earlier films, `build_real_sfx.py`.',
              'Licences: CC0-1.0 (no attribution required, listed for provenance) and CC-BY (attribution required - keep this',
              'file with the project and credit these authors in the video description/credits).', '',
              'FSD50K: E. Fonseca, X. Favory, J. Pons, F. Font, X. Serra, "FSD50K: an Open Dataset of Human-Labeled Sound Events",',

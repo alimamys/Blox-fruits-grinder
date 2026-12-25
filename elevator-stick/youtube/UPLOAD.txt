@@ -1,0 +1,71 @@
+THE ELEVATOR GAME (stick-figure style, same code-drawn look as Eight Feet Tall and The Girl on the Desert Road)
+==============================================================================================================
+
+FILE
+out/elevator_1080p_send.mp4     (1920x1080, 24 fps, 6:50, 336 MB, -15.0 LUFS - the copy sent to you; upload this one)
+out/elevator_1080p_upload.mp4   (same film at a higher bitrate, 1.3 GB, kept on the build machine)
+
+TITLE (same pattern as your older videos)
+The Elevator Game | Animated Horror Story
+
+ALTERNATIVE TITLES (for Test & Compare)
+- I Played the Elevator Game. Floor 10 Was Wrong. | Animated Horror Story
+- Don't Look at the Woman Who Gets In at Floor 5 | Animated Horror Story
+
+DESCRIPTION
+------------------------------------------------------------
+"There's a game you can play in any elevator in Seoul. I'll tell you the rules. I've played it more times than anyone alive."
+Four. Two. Six. Two. Ten. Then five - and a woman gets in. Don't look at her. Don't speak to her. Then press one.
+If the elevator goes down, you lost. If it goes up... you won.
+Min-jun was seventeen. His mum worked nights. They'd had a fight. And his friend bet him ten thousand won he wouldn't
+do it.
+
+0:00 The rules
+0:47 Building 7
+1:41 The dare
+2:10 The game
+2:54 Floor ten
+3:49 The way back
+4:41 The doors
+5:16 Six years
+6:08 One a.m.
+
+Watch it twice. Everything was there from the first minute.
+
+About the story: "the elevator game" is an internet legend about a ritual played alone in an elevator, shared on
+forums since the late 2000s. "The Elevator Game" is our own original story built on it: the characters, the places,
+the events and the ending are invented. It is not a claim about any real person or event. Please don't try it.
+
+Credits - animation: original. Voices: Fish Audio. Backgrounds painted with an image model from our own layouts;
+characters drawn and animated in code. Sound effects built from Creative Commons recordings.
+Sound effects used under Creative Commons Attribution (CC BY):
+• "Pulsacions del cor.wav" by flosicalcat59 - https://freesound.org/s/238929/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: heartbeat_loop
+• "Staircase Impulse-Response long reverb 20m away clap" by jorickhoofd - https://freesound.org/s/160138/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: boom_hit, footsteps_out, lift_ding, low_horror_drone, riser_short, stair_steps, stinger, sub_drop, tension_pulse, whoosh_1
+• "Basement Impulse-Response reverb 6m away medium-pitched clap" by jorickhoofd - https://freesound.org/s/160143/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: bass_hit
+• "Elevator #7" by namikiri - https://freesound.org/s/433663/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: lift_hum
+• "Elevator #5" by namikiri - https://freesound.org/s/433665/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: lift_hum
+
+#animatedhorror #scarystories #elevatorgame
+------------------------------------------------------------
+
+TAGS
+the elevator game, elevator game, elevator ritual, another world elevator, korean urban legend, elevator horror story, floor 10, creepypasta, animated horror story, horror animation, scary story, stick figure horror, urban legend, twist ending horror, sad horror story
+
+THUMBNAILS (youtube/)
+- thumbnail_A_dont_look.jpg      DON'T LOOK     (first choice: him in the lift, eyes wide; behind him the grey coat, her face in shadow)
+- thumbnail_B_who_got_in.jpg     WHO GOT IN?    (the steel doors and the reflection of the woman behind him - Test & Compare)
+- thumbnail_C_floor_10.jpg       FLOOR 10       (the red corridor, every door open - spare)
+
+SETTINGS
+- Audience: No, it's not made for kids
+- Category: Film & Animation   |   Language: English
+- Altered or synthetic content: answer honestly. The backgrounds are AI-painted cartoon art and the voices are
+  AI text-to-speech (not realistic footage of real people or places).
+
+PINNED COMMENT
+When did you work out who the woman in the lift was? (No spoilers in the first line, please, for people who haven't finished.)
+
+SHORTS (channel-branding/shorts/)
+- short_elevator_1_game.mp4   "At floor five, a woman gets in." / "Don't look at her."   (2:10-2:54)
+- short_elevator_2_ten.mp4    "The elevator went up." / "Floor ten was wrong."            (2:54-3:48)
+- titles and descriptions: ../channel-branding/shorts/ELEVATOR_SHORTS.txt

@@ -1,29 +1,22 @@
-# Eight Feet Tall (stick-figure film)
+# The Elevator Game (Daddy Tales, stick-figure style)
 
-An original horror story built on the Japanese internet legend of Hachishakusama, made in the same pipeline as the
-other stick films (Remotion, 24 fps, 1920x1080). Script: `SCRIPT.md`. Upload text, chapters, tags and credits:
-`youtube/UPLOAD.txt`.
+Film 1 of the five-film batch (see ../five-films/README.md). 6:50, 1920x1080, 24 fps.
+Min-jun, seventeen, plays the elevator game one night when his mum is at work. The woman who gets in at floor five is
+his mother - six years older, playing the game every night at one to come and find him. Neither may look or speak.
 
-## What is where
-- `src/data/` - the script as data (lines, scenes, sound cues); `src/data/generated/` is written by `npm run retime`
-  from the real voice durations.
-- `src/components/characters/Cast.tsx` - Kenta, the boy, Grandpa, Grandma, the uncles, Dad, her.
-- `src/stick/eight.tsx` - her (stretched to eight feet, the white hat), the old pine (and its split), salt bowls, door bar,
-  carp, blanket and the other props. `src/stick/kit.tsx` - sets, lights, camera, set geometry (`GEO`).
-- `src/scenes/` - one file per scene; `common.tsx` holds the shared set-ups (desk and lamp shadow, back room, van, hat
-  over the hedge).
-- `public/plates/` - the nine painted backgrounds (`scripts/images/stick_plates.py`, costs in `logs/image_costs.jsonl`).
-- `public/audio/` - voices (Fish Audio) and sounds (`scripts/sfx/build_eight_sfx.py`; credits in
-  `public/audio/sfx/CREDITS.md`).
-- `src/dev/Thumbs.tsx` - the three thumbnails (`node scripts/thumbs.mjs` -> `youtube/`).
+## Build
+    npm run generate-voices -- --provider fish        # FISH_API_KEY (proxy-injected here); free model s2.1-pro-free
+    .venv/bin/python scripts/sfx/build_elevator_sfx.py && .venv/bin/python scripts/sfx/elevator_credits.py
+    .venv/bin/python scripts/images/stick_sets.py && .venv/bin/python scripts/images/stick_plates.py <sets>   # OPENAI_API_KEY
+    .venv-chatterbox/bin/python scripts/voice/speech_timing.py && npm run retime && node scripts/check.mjs
+    SCALE=0.5 node scripts/stills.mjs <marker[:fraction]> ...                # stills -> out/stills
+    npx remotion bundle src/index.ts --out-dir=build/bundle && node scripts/qa.mjs --every=2   # frame QA
+    node scripts/render.mjs && bash scripts/post_render.sh                    # out/elevator_1080p_upload.mp4
+    node scripts/thumbs.mjs                                                   # youtube/thumbnail_*.jpg
+    python3 ../channel-branding/make_elevator_shorts.py                       # Shorts
 
-## Commands
-```bash
-npm run retime                 # timeline from the voice files
-node scripts/check.mjs         # timeline report (length, chapters, missing sounds)
-node scripts/qa.mjs --every=2  # frame QA (heads cut, people hidden) - needs build/bundle
-node scripts/render.mjs        # render + loudness master -> out/eight.mp4
-sh scripts/post_render.sh      # upload copy, 720p preview, loudness numbers, contact sheets
-python3 ../channel-branding/make_eight_shorts.py   # the two Shorts
-```
-Set `REMOTION_BROWSER_EXECUTABLE` to a local Chrome headless shell if Remotion can't download one.
+## Where things are
+- story and lines: SCRIPT.md (generated from src/data/voiceLines.ts), timeline: src/data/timeline.ts
+- sets: 9 painted plates in public/plates (layouts in scripts/images/stick_sets.py; $0.30 of images)
+- scenes: src/scenes/*.tsx, shared staging src/scenes/common.tsx, props src/stick/lift.tsx
+- sounds: public/audio/sfx (credits in CREDITS.md), upload text: youtube/UPLOAD.txt

@@ -1,0 +1,71 @@
+
+> desert-road-stick@1.0.0 generate-voices
+> node scripts/generate-voices.mjs --provider fish
+
+Exported 60 voice lines for 5 characters -> build/voice-data.json
+Wrote performance script + SSML for 60 lines -> voice-scripts/
+  [  1] boy/boy_001_hello.wav                                 4.49s
+  [  2] sarah/sa_001_twenty.wav                               6.60s
+  [  3] sarah/sa_002_bravest.wav                              5.83s
+  [  4] sarah/sa_003_dales.wav                                6.51s
+  [  5] sarah/sa_004_sixteen.wav                              4.57s
+  [  6] sarah/sa_005_cold.wav                                 6.19s
+  [  7] dale/dale_001_lily.wav                                6.85s
+  [  8] dale/dale_002_draughty.wav                           10.33s
+  [  9] sarah/sa_006_nobody.wav                               4.98s
+  [ 10] sarah/sa_007_doors.wav                                8.87s
+  [ 11] sarah/sa_008_upstairs.wav                             9.82s
+  [ 12] sarah/sa_009_settle.wav                               3.99s
+  [ 13] sarah/sa_010_kitchen.wav                              7.21s
+  [ 14] sarah/sa_011_knock.wav                                3.80s
+  [ 15] boy/boy_002_hello.wav                                 4.44s
+  [ 16] girl/girl_001_car.wav                                 2.37s
+  [ 17] sarah/sa_012_kids.wav                                 6.42s
+  [ 18] sarah/sa_013_wiped.wav                                2.91s
+  [ 19] sarah/sa_014_no.wav                                   5.78s
+  [ 20] boy/boy_003_minute.wav                                2.85s
+  [ 21] girl/girl_002_dark.wav                                3.20s
+  [ 22] sarah/sa_015_howlong.wav                              1.50s
+  [ 23] girl/girl_003_remember.wav                            1.89s
+  [ 24] sarah/sa_016_stories.wav                              6.52s
+  [ 25] sarah/sa_017_locked.wav                               7.40s
+  [ 26] sarah/sa_018_phone.wav                                3.56s
+  [ 27] sarah/sa_019_running.wav                              7.63s
+  [ 28] sarah/sa_020_asked.wav                                6.56s
+  [ 29] boy/boy_004_comein.wav                                1.46s
+  [ 30] girl/girl_004_coming.wav                              2.37s
+  [ 31] sarah/sa_021_threat.wav                               3.45s
+  [ 32] sarah/sa_022_mom.wav                                  1.08s
+  [ 33] boy/boy_005_stopped.wav                               1.83s
+  [ 34] sarah/sa_023_ear.wav                                  8.41s
+  [ 35] sarah/sa_024_sang.wav                                 5.77s
+  [ 36] sarah/sa_025_name.wav                                 6.32s
+  [ 37] sarah/sa_026_laughed.wav                              5.36s
+  [ 38] sarah/sa_027_breath.wav                               8.23s
+  [ 39] girl/girl_005_shh.wav                                 2.64s
+  [ 40] sarah/sa_028_three.wav                                9.77s
+  [ 41] girl/girl_006_here.wav                                3.77s
+  [ 42] sarah/sa_029_held.wav                                 4.83s
+  [ 43] sheriff/sher_001_tracks.wav                           7.91s
+  [ 44] sarah/sa_030_showed.wav                               3.92s
+  [ 45] sheriff/sher_002_outside.wav                          2.80s
+  [ 46] sheriff/sher_003_line.wav                             4.66s
+  [ 47] sarah/sa_031_flashlight.wav                           6.24s
+  [ 48] dale/dale_003_realtor.wav                             8.23s
+  [ 49] dale/dale_004_play.wav                                7.33s
+  [ 50] dale/dale_005_mother.wav                              7.98s
+  [ 51] dale/dale_006_sing.wav                                6.20s
+  [ 52] sarah/sa_032_eyes.wav                                 8.86s
+  [ 53] sarah/sa_033_already.wav                             10.12s
+  [ 54] sarah/sa_034_whatever.wav                             6.38s
+  [ 55] sarah/sa_035_kept.wav                                 2.47s
+  [ 56] sarah/sa_036_moved.wav                                6.33s
+  [ 57] sarah/sa_037_girls.wav                                6.55s
+  [ 58] boy/boy_006_hello.wav                                 2.16s
+  [ 59] sarah/sa_038_letthem.wav                              3.48s
+  [ 60] sarah/sa_039_stop.wav                                 2.62s
+
+Generated 60 line(s), 0 unchanged, in 87s with provider "fish" (4,660 characters sent).
+retime: 82 audio files (60 voice, 5.4 min of speech)
+retime: wrote src/data/generated/audioManifest.json - the timeline now uses the real durations.
+retime: run `npm run check` for a scene-by-scene timing report.

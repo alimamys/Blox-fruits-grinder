@@ -1,0 +1,106 @@
+{
+ "total": 406.25,
+ "scenes": [
+  {
+   "id": "open",
+   "name": "The question",
+   "start": 0,
+   "duration": 24.833,
+   "narrationText": "Twenty years ago, two children knocked on a door and asked me that. I said no. I said no all night. I've always told people that was the bravest thing I ever did. I don't tell it like that any more.",
+   "dialogueIds": [
+    "boy_001_hello"
+   ]
+  },
+  {
+   "id": "farm",
+   "name": "The farmhouse",
+   "start": 24.833,
+   "duration": 56.083,
+   "narrationText": "It was my first time babysitting for the Dales. They'd just bought the old Harlan place, out past the reservoir. I was sixteen. Twenty dollars a night, which back then was a fortune. It was the coldest week in thirty years. Twenty below. The kind of cold where your eyelashes freeze. I asked who else lived out there. She laughed. Nobody. Nobody for ten miles. The kitchen had two doors. A plain one, to the rest of the house. And an old one with frosted glass, which I just assumed went out to the yard.",
+   "dialogueIds": [
+    "dale_001_lily",
+    "dale_002_draughty"
+   ]
+  },
+  {
+   "id": "knock",
+   "name": "The knock",
+   "start": 80.917,
+   "duration": 52.792,
+   "narrationText": "At ten, I heard something upstairs. Slow. Like someone very heavy, walking very carefully, so as not to wake the baby. Old houses, I told myself. Old houses settle. At half past ten I brought Lily down into the kitchen with me. I didn't want her upstairs on her own. I couldn't have told you why. At twenty to midnight, somebody knocked on the back door. Two kids. Maybe ten years old. In the middle of nowhere, at midnight, in the snow. So polite. I wiped a clear spot on the glass to look at them.",
+   "dialogueIds": [
+    "boy_002_hello",
+    "girl_001_car"
+   ]
+  },
+  {
+   "id": "no",
+   "name": "No",
+   "start": 133.708,
+   "duration": 45.708,
+   "narrationText": "I didn't scream. I don't know why. I just said no. You can't come in. How long have you been out there? Every story I'd ever heard said the same thing. Don't let them in. They can't come in unless you say they can. So I said no. I locked the kitchen door, the one to the rest of the house, too. I wanted every door locked. I picked up the phone to call the police. The line was dead. I thought about running. Out the front, to my car. But the car was outside. And so were they. That's what I thought.",
+   "dialogueIds": [
+    "boy_003_minute",
+    "girl_002_dark",
+    "girl_003_remember"
+   ]
+  },
+  {
+   "id": "night",
+   "name": "All night",
+   "start": 179.417,
+   "duration": 86.667,
+   "narrationText": "They didn't shout. They didn't break anything. They just asked. Every few minutes, all night. That's what she said. It's coming. I thought it was a threat. Where's your mom now? At one, I put my ear to the glass. Behind their voices there was no wind. No snow. Just a very quiet house. When Lily cried, the girl sang to her through the glass. An old song. I'd never heard it. Then she said her name. Lily. I'd never said her name out loud. Not once. At half past one, Lily laughed, and reached out her hands toward the glass. Like she knew them. And there were things I noticed, and didn't understand. When they talked, their breath didn't fog. Not once, in twenty below. At three o'clock, the girl stopped asking. She just put her hand flat on the glass. And she looked behind her, into the dark. And she started to cry. I held Lily and I said no. I said it until they stopped knocking.",
+   "dialogueIds": [
+    "boy_004_comein",
+    "girl_004_coming",
+    "boy_005_stopped",
+    "girl_005_shh",
+    "girl_006_here"
+   ]
+  },
+  {
+   "id": "morning",
+   "name": "Morning",
+   "start": 266.083,
+   "duration": 37.333,
+   "narrationText": "I told him they were at the back door. All night. I showed him. He walked down that hallway with his flashlight. He came back very fast. And he wouldn't tell us what he'd seen.",
+   "dialogueIds": [
+    "sher_001_tracks",
+    "sher_002_outside",
+    "sher_003_line"
+   ]
+  },
+  {
+   "id": "harlans",
+   "name": "The Harlans",
+   "start": 303.417,
+   "duration": 63.167,
+   "narrationText": "Black eyes. I'd seen them in the light, from the kitchen. They'd been in the dark so long, I don't think they had any white left. They weren't asking to come into the house. They were already in the house. They were asking to come into the light. Away from whatever was in there with them. Whatever pulled out the phone. Whatever walked so carefully upstairs, so as not to wake the baby. And I kept them out. All night.",
+   "dialogueIds": [
+    "dale_003_realtor",
+    "dale_004_play",
+    "dale_005_mother",
+    "dale_006_sing"
+   ]
+  },
+  {
+   "id": "still",
+   "name": "Still asking",
+   "start": 366.583,
+   "duration": 37.167,
+   "narrationText": "The Dales moved out that spring. Nobody lived there for twenty years. Last week, a family moved in. Two little girls. I saw their picture in the paper. Standing in that kitchen, by the door with the frosted glass. If you're reading this, and you live there. Let them in. Because one night, they'll stop asking.",
+   "dialogueIds": [
+    "boy_006_hello"
+   ]
+  },
+  {
+   "id": "end",
+   "name": "End",
+   "start": 403.75,
+   "duration": 2.5,
+   "narrationText": "",
+   "dialogueIds": []
+  }
+ ]
+}

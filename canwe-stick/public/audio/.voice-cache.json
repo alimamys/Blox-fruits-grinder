@@ -1,0 +1,607 @@
+{
+ "boy/boy_001_hello.wav": {
+  "hash": "54225f0d77cd111e2bd213b753a85489",
+  "provider": "fish",
+  "seconds": 4.492
+ },
+ "boy/boy_002_hello.wav": {
+  "hash": "54225f0d77cd111e2bd213b753a85489",
+  "provider": "fish",
+  "seconds": 4.443
+ },
+ "boy/boy_003_minute.wav": {
+  "hash": "9365886a920edf518cdf1c71452d6bd3",
+  "provider": "fish",
+  "seconds": 2.852
+ },
+ "boy/boy_004_comein.wav": {
+  "hash": "847503c8274656f9ee1828ba1fcb24d5",
+  "provider": "fish",
+  "seconds": 1.459
+ },
+ "boy/boy_005_stopped.wav": {
+  "hash": "efe4cb17ccffe0abd5eee5c27ee1d2ce",
+  "provider": "fish",
+  "seconds": 1.829
+ },
+ "boy/boy_006_hello.wav": {
+  "hash": "b0beaccefa81f8e648809105f6e37f2a",
+  "provider": "fish",
+  "seconds": 2.164
+ },
+ "dale/dale_001_lily.wav": {
+  "hash": "d007eb7b5f3408a76d927fadbc2787c8",
+  "provider": "fish",
+  "seconds": 6.846
+ },
+ "dale/dale_002_draughty.wav": {
+  "hash": "78d0eff734a3eec6bf62cf7b9f0812d5",
+  "provider": "fish",
+  "seconds": 10.329
+ },
+ "dale/dale_003_realtor.wav": {
+  "hash": "17752be168a1ca4f33c52c26e3720bf8",
+  "provider": "fish",
+  "seconds": 8.234
+ },
+ "dale/dale_004_play.wav": {
+  "hash": "5508a6af1957ac14b97d80287ca6b4f8",
+  "provider": "fish",
+  "seconds": 7.332
+ },
+ "dale/dale_005_mother.wav": {
+  "hash": "e186c605b541f4b5141bb669b1004313",
+  "provider": "fish",
+  "seconds": 7.984
+ },
+ "dale/dale_006_sing.wav": {
+  "hash": "ae8ebedcb095d80150e1e64c4b3e2c56",
+  "provider": "fish",
+  "seconds": 6.199
+ },
+ "girl/girl_001_car.wav": {
+  "hash": "e080f30740e5174d4996ac3424491e24",
+  "provider": "fish",
+  "seconds": 2.371
+ },
+ "girl/girl_002_dark.wav": {
+  "hash": "4fb3d19db6ed3c09a77c386185527ff9",
+  "provider": "fish",
+  "seconds": 3.202
+ },
+ "girl/girl_003_remember.wav": {
+  "hash": "1ae343f04a70841741aa8e679bb48f9f",
+  "provider": "fish",
+  "seconds": 1.887
+ },
+ "girl/girl_004_coming.wav": {
+  "hash": "b3310b044859fef016b12c8e46189e02",
+  "provider": "fish",
+  "seconds": 2.374
+ },
+ "girl/girl_005_shh.wav": {
+  "hash": "870380e52ae2ef4cdd31e666901e9795",
+  "provider": "fish",
+  "seconds": 2.641
+ },
+ "girl/girl_006_here.wav": {
+  "hash": "32c12a2c5664c1fd1562b3640cee2ede",
+  "provider": "fish",
+  "seconds": 3.773
+ },
+ "guard/park_001_again.wav": {
+  "hash": "2763ba804801bb0cb521beec5b0eba7c",
+  "provider": "fish",
+  "seconds": 3.456
+ },
+ "jiho/jiho_001_bet.wav": {
+  "hash": "1d1a85e04a1fad066b6886ce8af75db7",
+  "provider": "fish",
+  "seconds": 2.012
+ },
+ "jiho/jiho_002_cousin.wav": {
+  "hash": "befac2cafd94210668b6f678f2d885ea",
+  "provider": "fish",
+  "seconds": 6.145
+ },
+ "jiho/jiho_003_nobody.wav": {
+  "hash": "db81436186ece39495234a13888ecf51",
+  "provider": "fish",
+  "seconds": 2.84
+ },
+ "minjun/mj_001_game.wav": {
+  "hash": "7d5b46b9789b43e1482778ce710c3d06",
+  "provider": "fish",
+  "seconds": 7.167
+ },
+ "minjun/mj_002_rules.wav": {
+  "hash": "715e99146846b67ea26587c4f4de8784",
+  "provider": "fish",
+  "seconds": 4.075
+ },
+ "minjun/mj_003_press.wav": {
+  "hash": "994343a5ddffbf1ca38188b204c2cf07",
+  "provider": "fish",
+  "seconds": 7.695
+ },
+ "minjun/mj_004_stop.wav": {
+  "hash": "6b7c081d9d2b7d88642fc8573f4a0e94",
+  "provider": "fish",
+  "seconds": 5.448
+ },
+ "minjun/mj_005_woman.wav": {
+  "hash": "21276f047b4bd62ded681b47e2a9c05b",
+  "provider": "fish",
+  "seconds": 7.193
+ },
+ "minjun/mj_006_one.wav": {
+  "hash": "d2a60951fd68cf4077f0d7b3acb51a4e",
+  "provider": "fish",
+  "seconds": 7.292
+ },
+ "minjun/mj_007_seven.wav": {
+  "hash": "7e5806dca43cdc614a48f7ff315127b6",
+  "provider": "fish",
+  "seconds": 6.283
+ },
+ "minjun/mj_008_nights.wav": {
+  "hash": "9fabbf283ba8aac42805a9dfb5620c2f",
+  "provider": "fish",
+  "seconds": 7.306
+ },
+ "minjun/mj_009_notes.wav": {
+  "hash": "ee45fa7e1290e69e462d97cca233b825",
+  "provider": "fish",
+  "seconds": 3.927
+ },
+ "minjun/mj_009b_text.wav": {
+  "hash": "4f51e00425a22147bb3689b138569692",
+  "provider": "fish",
+  "seconds": 4.705
+ },
+ "minjun/mj_009c_read.wav": {
+  "hash": "bdc10cd7e7aa9225c47284584b73dfe2",
+  "provider": "fish",
+  "seconds": 3.606
+ },
+ "minjun/mj_010_fight.wav": {
+  "hash": "67d63a1236604a63e74f31e20cc7cf5f",
+  "provider": "fish",
+  "seconds": 5.82
+ },
+ "minjun/mj_011_never.wav": {
+  "hash": "9363fec5d9ee7c9880ad12fe4d4c392d",
+  "provider": "fish",
+  "seconds": 5.123
+ },
+ "minjun/mj_012_last.wav": {
+  "hash": "6427d9da177bb4d02d7ec0c1b02e9ba9",
+  "provider": "fish",
+  "seconds": 2.924
+ },
+ "minjun/mj_013_story.wav": {
+  "hash": "e585295bfe97725a13bf29eeedca9d29",
+  "provider": "fish",
+  "seconds": 3.717
+ },
+ "minjun/mj_014_then.wav": {
+  "hash": "4129e584f2cb2258ad90155eaa65ef2b",
+  "provider": "fish",
+  "seconds": 1.084
+ },
+ "minjun/mj_015_free.wav": {
+  "hash": "499fb75c9198037964b71d0130cd3d3c",
+  "provider": "fish",
+  "seconds": 1.929
+ },
+ "minjun/mj_016_waited.wav": {
+  "hash": "14357f1a922e386df9a159d5e01e6599",
+  "provider": "fish",
+  "seconds": 5.952
+ },
+ "minjun/mj_017_four.wav": {
+  "hash": "a1d179e321120b56773285183a3931a9",
+  "provider": "fish",
+  "seconds": 5.211
+ },
+ "minjun/mj_018_nobody.wav": {
+  "hash": "c428317caa0dbbd9de4963f20451d810",
+  "provider": "fish",
+  "seconds": 4.891
+ },
+ "minjun/mj_018b_floors.wav": {
+  "hash": "3c18a9036bffde57f426653285b2c673",
+  "provider": "fish",
+  "seconds": 10.005
+ },
+ "minjun/mj_019_five.wav": {
+  "hash": "c4945926f01d83484e59fb13763a76e3",
+  "provider": "fish",
+  "seconds": 3.068
+ },
+ "minjun/mj_020_breathing.wav": {
+  "hash": "250d616be90ff70e44fca7d7d3e6548f",
+  "provider": "fish",
+  "seconds": 6.78
+ },
+ "minjun/mj_021_up.wav": {
+  "hash": "a9bfbdb987b0cc50b2b3c23aa4b217e3",
+  "provider": "fish",
+  "seconds": 2.702
+ },
+ "minjun/mj_022_building.wav": {
+  "hash": "0399774bb3aac24d62d029f2b17569b4",
+  "provider": "fish",
+  "seconds": 5.646
+ },
+ "minjun/mj_023_empty.wav": {
+  "hash": "f7cc8ea3e259778ab821fecdb792cc36",
+  "provider": "fish",
+  "seconds": 8.606
+ },
+ "minjun/mj_024_shouted.wav": {
+  "hash": "4eeea7defc2aac36ae9d575e46f862c0",
+  "provider": "fish",
+  "seconds": 3.952
+ },
+ "minjun/mj_025_home.wav": {
+  "hash": "70148cb47f1dbb4de264d3bee9e94277",
+  "provider": "fish",
+  "seconds": 7.77
+ },
+ "minjun/mj_026_phone.wav": {
+  "hash": "6a6ce05e14559e8f5dc563059efe9649",
+  "provider": "fish",
+  "seconds": 5.899
+ },
+ "minjun/mj_026b_text.wav": {
+  "hash": "5f1b26d90e577417075c67db7a3693a7",
+  "provider": "fish",
+  "seconds": 5.21
+ },
+ "minjun/mj_026c_yes.wav": {
+  "hash": "5b932cc4d2df37d985b4d7e8659e8402",
+  "provider": "fish",
+  "seconds": 2.493
+ },
+ "minjun/mj_027_forum.wav": {
+  "hash": "cd6d22c28b1e833adf14a4a95f6f2f27",
+  "provider": "fish",
+  "seconds": 8.885
+ },
+ "minjun/mj_028_again.wav": {
+  "hash": "81755139cd941d6cf83df1ada60d6b5c",
+  "provider": "fish",
+  "seconds": 4.888
+ },
+ "minjun/mj_029_every.wav": {
+  "hash": "648da615af3d65d2805a29a9f362c90a",
+  "provider": "fish",
+  "seconds": 9.024
+ },
+ "minjun/mj_029b_count.wav": {
+  "hash": "236f5a71ac8116ee36887059fd37ba97",
+  "provider": "fish",
+  "seconds": 6.528
+ },
+ "minjun/mj_030_cry.wav": {
+  "hash": "c3afb63c0b9687147386a2042fdc128e",
+  "provider": "fish",
+  "seconds": 4.458
+ },
+ "minjun/mj_031_hand.wav": {
+  "hash": "459f24061e3c02b7180339dd1b8ca9d8",
+  "provider": "fish",
+  "seconds": 8.125
+ },
+ "minjun/mj_032_rule.wav": {
+  "hash": "b1868bc0b2e8aa1ffc8e0424054301d0",
+  "provider": "fish",
+  "seconds": 2.922
+ },
+ "minjun/mj_033_noticed.wav": {
+  "hash": "a0cce605b1526d01d31afbeeb543537f",
+  "provider": "fish",
+  "seconds": 4.52
+ },
+ "minjun/mj_034_reflection.wav": {
+  "hash": "c39ffa31dc46a7b9b4a60a0a010f5c0d",
+  "provider": "fish",
+  "seconds": 4.768
+ },
+ "minjun/mj_035_mum.wav": {
+  "hash": "d1cedaed6c3359b9e4d7f3bcbd270c75",
+  "provider": "fish",
+  "seconds": 5.19
+ },
+ "minjun/mj_036_card.wav": {
+  "hash": "3943c4c4fdabf74ba5bb8220a6d4dadc",
+  "provider": "fish",
+  "seconds": 5.031
+ },
+ "minjun/mj_036b_lips.wav": {
+  "hash": "b737c9991f759e2a3c68c7597b7fb09f",
+  "provider": "fish",
+  "seconds": 5.121
+ },
+ "minjun/mj_037_coat.wav": {
+  "hash": "5dd182eda52edd801dc96f023c8bfd99",
+  "provider": "fish",
+  "seconds": 4.46
+ },
+ "minjun/mj_038_stopped.wav": {
+  "hash": "19cc5235e7f239258fcad415875c6f13",
+  "provider": "fish",
+  "seconds": 4.254
+ },
+ "minjun/mj_039_back.wav": {
+  "hash": "3cb8b7ac7f90db338e65bbad12e4bb21",
+  "provider": "fish",
+  "seconds": 4.099
+ },
+ "minjun/mj_040_six.wav": {
+  "hash": "32e64d274e25ab70e3ce5f0c6d633af8",
+  "provider": "fish",
+  "seconds": 6.517
+ },
+ "minjun/mj_041_find.wav": {
+  "hash": "8e981588e2106881fcbd4960919a59d2",
+  "provider": "fish",
+  "seconds": 5.524
+ },
+ "minjun/mj_041b_rail.wav": {
+  "hash": "cfa82cda3f68b3a59c93ecd69b7a74e3",
+  "provider": "fish",
+  "seconds": 5.929
+ },
+ "minjun/mj_042_lost.wav": {
+  "hash": "1bb1551d72b66fa25593f63938e5ba52",
+  "provider": "fish",
+  "seconds": 6.099
+ },
+ "minjun/mj_043_foot.wav": {
+  "hash": "c8af9dac6d1a5cca56ab4431bd073ac0",
+  "provider": "fish",
+  "seconds": 4.35
+ },
+ "minjun/mj_044_hospital.wav": {
+  "hash": "fff8cce799fab489bf4ceaa96771536c",
+  "provider": "fish",
+  "seconds": 4.946
+ },
+ "minjun/mj_045_neighbours.wav": {
+  "hash": "696cb7c32a44d578014118f18659d092",
+  "provider": "fish",
+  "seconds": 7.445
+ },
+ "minjun/mj_046_knows.wav": {
+  "hash": "1e88212b0f896fc5f5d9efd8c00d30cc",
+  "provider": "fish",
+  "seconds": 4.769
+ },
+ "minjun/mj_047_sorry.wav": {
+  "hash": "2a8ed058de79d2d89e1bb2e2b6cd3c5a",
+  "provider": "fish",
+  "seconds": 4.502
+ },
+ "mum/mum_001_sorry.wav": {
+  "hash": "45ca1a25b42db68276b852296781ba89",
+  "provider": "fish",
+  "seconds": 2.755
+ },
+ "mum/mum_002_home.wav": {
+  "hash": "2f0e5c81ac006602c07eaa70aee65a5c",
+  "provider": "fish",
+  "seconds": 4.015
+ },
+ "sarah/sa_001_twenty.wav": {
+  "hash": "790e0d7bcbb5ea83910e7b0e50fb5838",
+  "provider": "fish",
+  "seconds": 6.596
+ },
+ "sarah/sa_002_bravest.wav": {
+  "hash": "aaccfbe1200ee1dc668fcbec3874d6c7",
+  "provider": "fish",
+  "seconds": 5.829
+ },
+ "sarah/sa_003_dales.wav": {
+  "hash": "0ed7960de6f1ab0a3381ec0223dcecf6",
+  "provider": "fish",
+  "seconds": 6.514
+ },
+ "sarah/sa_004_sixteen.wav": {
+  "hash": "807547d796769c137a3d259588e9fbeb",
+  "provider": "fish",
+  "seconds": 4.566
+ },
+ "sarah/sa_005_cold.wav": {
+  "hash": "d6aa67be40dd2c3cd605cf9eddf89225",
+  "provider": "fish",
+  "seconds": 6.192
+ },
+ "sarah/sa_006_nobody.wav": {
+  "hash": "55aac523bde1c668e9ce434f2022cc55",
+  "provider": "fish",
+  "seconds": 4.984
+ },
+ "sarah/sa_007_doors.wav": {
+  "hash": "b026f5d6f6a26ddb3b1b855a40c5128f",
+  "provider": "fish",
+  "seconds": 8.87
+ },
+ "sarah/sa_008_upstairs.wav": {
+  "hash": "0e44d3775e66f99cc8b3b4145f65414e",
+  "provider": "fish",
+  "seconds": 9.816
+ },
+ "sarah/sa_009_settle.wav": {
+  "hash": "dd4fbdfc9548be87437e404325293024",
+  "provider": "fish",
+  "seconds": 3.989
+ },
+ "sarah/sa_010_kitchen.wav": {
+  "hash": "d6b857872cccea0422bb0593e96f711d",
+  "provider": "fish",
+  "seconds": 7.213
+ },
+ "sarah/sa_011_knock.wav": {
+  "hash": "ce04714dd530ca27c71e5802385adddc",
+  "provider": "fish",
+  "seconds": 3.803
+ },
+ "sarah/sa_012_kids.wav": {
+  "hash": "cbc0a3993421a3c56f5bd3acecc8a41c",
+  "provider": "fish",
+  "seconds": 6.424
+ },
+ "sarah/sa_013_wiped.wav": {
+  "hash": "a234ee7cc4fecd3293bb19cef1af43c2",
+  "provider": "fish",
+  "seconds": 2.914
+ },
+ "sarah/sa_014_no.wav": {
+  "hash": "a9dab3c0d3eaa5153f92889efd51bed1",
+  "provider": "fish",
+  "seconds": 5.779
+ },
+ "sarah/sa_015_howlong.wav": {
+  "hash": "cc07446fd81547d24ebe2adb82869c94",
+  "provider": "fish",
+  "seconds": 1.501
+ },
+ "sarah/sa_016_stories.wav": {
+  "hash": "3c73e5d76eba63dd41f0f6239b9b861c",
+  "provider": "fish",
+  "seconds": 6.517
+ },
+ "sarah/sa_017_locked.wav": {
+  "hash": "77a211bc6b992b4d97ab365c06369ba5",
+  "provider": "fish",
+  "seconds": 7.399
+ },
+ "sarah/sa_018_phone.wav": {
+  "hash": "b06484572202722a4f43d44f2d7526be",
+  "provider": "fish",
+  "seconds": 3.561
+ },
+ "sarah/sa_019_running.wav": {
+  "hash": "6fc47edcd598e2bdceff1db33984b303",
+  "provider": "fish",
+  "seconds": 7.631
+ },
+ "sarah/sa_020_asked.wav": {
+  "hash": "e9df1ce38cf94c35ccacb5a8f1dc267d",
+  "provider": "fish",
+  "seconds": 6.563
+ },
+ "sarah/sa_021_threat.wav": {
+  "hash": "7672095eeb8e8633ab336efc33a55809",
+  "provider": "fish",
+  "seconds": 3.452
+ },
+ "sarah/sa_022_mom.wav": {
+  "hash": "a4cd2bbd01a50d46cd91918a9f1d8af8",
+  "provider": "fish",
+  "seconds": 1.083
+ },
+ "sarah/sa_023_ear.wav": {
+  "hash": "2e5a191998b02cce1cb21050416b788b",
+  "provider": "fish",
+  "seconds": 8.409
+ },
+ "sarah/sa_024_sang.wav": {
+  "hash": "570b805b909fd390b15cfd1ee37fc130",
+  "provider": "fish",
+  "seconds": 5.774
+ },
+ "sarah/sa_025_name.wav": {
+  "hash": "64586a1b2e3a9a641ebf8edd311dfaae",
+  "provider": "fish",
+  "seconds": 6.324
+ },
+ "sarah/sa_026_laughed.wav": {
+  "hash": "8266f53e8fe5ab6b24d5df5604b76d49",
+  "provider": "fish",
+  "seconds": 5.356
+ },
+ "sarah/sa_027_breath.wav": {
+  "hash": "ae3292635fca5d3da9946c0c273789b9",
+  "provider": "fish",
+  "seconds": 8.235
+ },
+ "sarah/sa_028_three.wav": {
+  "hash": "ff8bcb2cba3b175691e415654b707107",
+  "provider": "fish",
+  "seconds": 9.77
+ },
+ "sarah/sa_029_held.wav": {
+  "hash": "d198c54d4443150bef4352a2376d1f1d",
+  "provider": "fish",
+  "seconds": 4.829
+ },
+ "sarah/sa_030_showed.wav": {
+  "hash": "57efdd328e8602a1d73003595f31c2c9",
+  "provider": "fish",
+  "seconds": 3.916
+ },
+ "sarah/sa_031_flashlight.wav": {
+  "hash": "aabdb9680fcffbd2946b38ab35f027b6",
+  "provider": "fish",
+  "seconds": 6.238
+ },
+ "sarah/sa_032_eyes.wav": {
+  "hash": "75b359ee14885fd7d20f3f01bef50795",
+  "provider": "fish",
+  "seconds": 8.858
+ },
+ "sarah/sa_033_already.wav": {
+  "hash": "7b55b3b0084d822e023b066c38a2b1d5",
+  "provider": "fish",
+  "seconds": 10.122
+ },
+ "sarah/sa_034_whatever.wav": {
+  "hash": "75d174deea626b9be684dc63df476839",
+  "provider": "fish",
+  "seconds": 6.375
+ },
+ "sarah/sa_035_kept.wav": {
+  "hash": "f1c29a0838ccf51fde3e409bd6886c0d",
+  "provider": "fish",
+  "seconds": 2.466
+ },
+ "sarah/sa_036_moved.wav": {
+  "hash": "122ea75837d309ce0612e237591153cf",
+  "provider": "fish",
+  "seconds": 6.331
+ },
+ "sarah/sa_037_girls.wav": {
+  "hash": "70896012aaf8ba33c127f20772051a7d",
+  "provider": "fish",
+  "seconds": 6.546
+ },
+ "sarah/sa_038_letthem.wav": {
+  "hash": "870a73f44799cd40ab6bfc2ce0c300f1",
+  "provider": "fish",
+  "seconds": 3.483
+ },
+ "sarah/sa_039_stop.wav": {
+  "hash": "fa998f8d9459ce1444bd171877ffca5c",
+  "provider": "fish",
+  "seconds": 2.621
+ },
+ "sheriff/sher_001_tracks.wav": {
+  "hash": "86075ed35d3a3d2334ab8d610dfb8b1c",
+  "provider": "fish",
+  "seconds": 7.914
+ },
+ "sheriff/sher_002_outside.wav": {
+  "hash": "fb214f77862f6aab8661bd63d614d711",
+  "provider": "fish",
+  "seconds": 2.798
+ },
+ "sheriff/sher_003_line.wav": {
+  "hash": "1ca880f9cee95cb1571dca9b5efe09e4",
+  "provider": "fish",
+  "seconds": 4.663
+ }
+}

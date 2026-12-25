@@ -27,7 +27,7 @@ export const Thumb: React.FC<{v: 'A' | 'B' | 'C'}> = ({v}) => {
 		return (
 			<AbsoluteFill style={{background: '#000'}}>
 				<AbsoluteFill style={pop}>
-					<Stage set="lift_inside" z={1.75} f={[1010, 560]} t={0} light="lift">
+					<Stage set="lift_inside" z={1.75} f={[850, 560]} t={0} light="lift">
 						<InLift f={0} t={0} floor={5} her="veiled" boy={{eyes: 'wide', brows: 'worried', mouth: 'o', sweat: true, idle: false}} />
 					</Stage>
 				</AbsoluteFill>
@@ -40,11 +40,11 @@ export const Thumb: React.FC<{v: 'A' | 'B' | 'C'}> = ({v}) => {
 		return (
 			<AbsoluteFill style={{background: '#000'}}>
 				<AbsoluteFill style={pop}>
-					<Stage set="lift_doors" z={1.45} f={[900, 520]} t={0} light="lift">
+					<Stage set="lift_doors" z={1.45} f={[1080, 520]} t={0} light="lift">
 						<FrontWall f={0} open={0} floor={5} glass={0.95} mirror={<Reflection frame={0} cx={957} floor={960} s={1.9} />} />
 					</Stage>
 				</AbsoluteFill>
-				<Words x={50} y={70} rot={3} align="right" lines={[{t: 'WHO', c: '#fff', size: 190}, {t: 'GOT IN?', c: '#ffcc00', size: 190}]} />
+				<Words x={50} y={70} rot={3} align="right" lines={[{t: 'WHO', c: '#fff', size: 190}, {t: 'GOT IN?', c: '#ffcc00', size: 175}]} />
 			</AbsoluteFill>
 		);
 	}

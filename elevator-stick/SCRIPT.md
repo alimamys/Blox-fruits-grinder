@@ -1,114 +1,93 @@
-# Eight Feet Tall
+# The Elevator Game - final script (as voiced)
 
-An original story built on the Japanese internet legend of Hachishakusama, the eight-foot-tall woman in a white hat
-who says "po... po... po..." (first told anonymously on a Japanese forum in 2008), retold in our own words with a new
-ending. Set in a mountain village in Japan, summer 2006, and in a city apartment twenty years later.
+About 7 minutes (6:50 as cut). Narrated by Min-jun, seventeen. Every line below is in the film, in order.
+914 spoken words.
 
-The legend's famous escape - the boy sealed in a room with salt overnight, then driven out of the village under a
-blanket in a silent convoy of relatives - is told straight, from the boy's side. The twist: the family's ritual worked
-the wrong way round. The salt turned black because she was *inside* the room. The voice at the door really was Grandpa.
-The family carried her out of the village themselves, past the old pines that had held her in for a hundred years. The man
-telling us the story is not Kenta. And the real Kenta is still in the village, at the hedge, eight feet tall, saying
-the only thing a stolen voice can say: "po... po... po..."
+## 1. The Rules - night, an elevator, a boy alone in the middle of it
 
-Target length: about 7.5 minutes (about 900 spoken words; Desert Road had 760 for 6:38). English, Japanese voices. Cast: Kenta (adult, the narrator), young Kenta (12), Grandpa,
-Grandma, her ("po... po... po...").
+**MIN-JUN:** There's a game you can play in any elevator in Seoul. You need a building with at least ten floors, and you need to be alone.  
+**MIN-JUN:** I'll tell you the rules. I've played it more times than anyone alive.  
+**MIN-JUN:** Get in on the ground floor. Press four. Then two. Then six. Then two again. Then ten.  
+**MIN-JUN:** If anybody gets in along the way, you have to stop. If nobody does, press five.  
+**MIN-JUN:** At five, a woman gets in. Don't look at her. Don't speak to her. Whatever she does. Whatever she says.  
+**MIN-JUN:** Then press one. If the elevator goes down, you lost, and you go home. If it goes up... you won.  
 
-## 1. The letter
-(Night. A small city apartment. A desk lamp. Long hands open an old envelope.)
-KENTA: My grandfather wrote this letter twenty years ago, the winter after my last summer in his village. He wrote it to
-my father. My father locked it in a drawer, and he never let me read it. Dad died last month. Tonight, I opened the
-drawer. Before I read it to you, you should know what happened that summer.
-(Title: EIGHT FEET TALL)
+## 2. Building 7 - the tower by day; the flat; the note on the fridge; the fight
 
-## 2. The village
-KENTA: I was twelve. Every summer, my parents sent me to my grandparents' village in the mountains. Rice fields, one bus
-a day, and on every road into the village, one huge old pine tree. Grandma said they kept the village safe.
-I never asked from what.
-KENTA: Grandpa and I went fishing every morning. That Tuesday, I caught a carp with a split tail. The biggest fish of my
-life.
-GRANDPA: A split tail! That one's been waiting for you, Kenta.
-KENTA: On the far bank, above the reeds, there was a white hat. I thought it was a scarecrow.
+**MIN-JUN:** We lived on the fifth floor of Building 7. Just me and Mum. Dad left when I was small.  
+**MIN-JUN:** Mum worked nights in a hospital laundry. She left at nine, she came home at two, and she slept while I was at school.  
+**MIN-JUN:** Some weeks, we only ever saw each other through notes on the fridge.  
+**MIN-JUN:** And every night at one twenty, on her break, she sent me the same text.  
+**MIN-JUN:** I never answered it. I thought there'd always be another night.  
+**MIN-JUN:** That week, we'd had a fight. A stupid one. She'd missed my school concert because of a shift.  
+**MUM:** I'm sorry, Min-jun. Next time, I promise.  
+**MIN-JUN:** You always say that. You're never here. Why don't you just live at the hospital?  
+**MIN-JUN:** That's the last thing I ever said to her.  
 
-## 3. The hedge
-KENTA: That afternoon I was alone in the yard, and I heard it.
-HER: Po... po... po...
-KENTA: A deep voice, like a man trying to say a word he'd forgotten. It came from the other side of the hedge, and the
-hedge was taller than Grandpa. Above it, a wide white hat was moving. Slowly. As if someone very, very tall was walking
-along the hedge, looking for the gap. I found the gap first. I wanted to see her face.
-(Black. Silence.)
-GRANDMA: Kenta! Where have you been? You've been gone an hour!
-KENTA: It felt like a minute.
+## 3. The Dare - the lift lobby; Ji-ho with the rules on his phone
 
-## 4. Dinner
-KENTA: I had to duck to get through the kitchen door. I must have grown that summer. The dog wouldn't come out from
-under the porch. At dinner, I told them about the lady in the hat. Grandpa put his chopsticks down.
-GRANDPA: How tall was she?
-YOUNG KENTA: Taller than the hedge. She kept saying "po, po, po".
-KENTA: Grandma dropped her bowl.
-GRANDPA: Did she see you? Did you go near her?
-YOUNG KENTA: No, Grandpa.
-KENTA: I don't know why I lied.
-GRANDPA: There is a woman who walks the edge of this village. Eight feet tall. When she wants a child, she takes him.
-The old pines keep her inside. They've held her in for a hundred years. Tonight, you sleep in the back room, and you do
-exactly what I say.
+**JI-HO:** Ten thousand won says you won't do it.  
+**MIN-JUN:** It's a story, Ji-ho. Somebody made it up on the internet.  
+**JI-HO:** My cousin's friend did it. He got out at ten, and the whole city was empty. He said the sky was red.  
+**MIN-JUN:** And then what?  
+**JI-HO:** Then nobody ever saw him again. So nobody knows.  
+**MIN-JUN:** Then it's ten thousand won for free.  
+**MIN-JUN:** That night, Mum was at work. I waited until one in the morning, when nobody uses the lift.  
 
-## 5. The room
-KENTA: Grandma put a bowl of salt in each corner of the room. Grandpa showed me how to bar the door.
-GRANDPA: Bar the door from the inside. Don't open it until seven. Not for anyone. Not even for me. She can use our
-voices. And don't talk to her, whatever she says.
-KENTA: I sat in the middle of the room, hugging my knees, and I watched the salt. At one o'clock, the salt
-started to turn black. All four bowls. At the same time. I knew what it meant. She was very close.
-KENTA: At two o'clock, someone knocked.
-GRANDPA: (through the door) Kenta. It's Grandpa. Open the door. Just for a second. I need to see your face.
-KENTA: It sounded exactly like him. That's how I knew it wasn't.
-GRANDPA: Kenta... if it's really you in there, tell me something only you would know. What did we catch at the river
-on Tuesday?
-KENTA: I didn't answer. You don't talk to her. That's the rule.
-GRANDPA: (a long silence) ...Please, Kenta.
-KENTA: Then the footsteps went away. A little later, I heard Grandpa crying in the kitchen. Or something that sounded
-like him.
+## 4. The Game - the buttons, the empty corridors, floor five, the grey coat
 
-## 6. Seven o'clock
-KENTA: At seven, Grandma opened the door. She didn't look at me. She put a blanket over my head.
-GRANDMA: Don't look at anything. And don't let anything look at you.
-KENTA: The neighbours had come in their cars. They put me in the back of Grandpa's van, with an uncle on each side,
-and we drove out in a line - cars in front, cars behind. Nobody said a word. As we passed the old pine at the edge of
-the village, I heard it.
-HER: Po... po... po...
-KENTA: Right outside my window. The uncles shut their eyes tight. Nobody looked. Behind us, somebody shouted that the old
-pine had split in half. I kept my eyes shut all the way to the station.
+**MIN-JUN:** Four. Two. Six. Two. Ten.  
+**MIN-JUN:** Every time the doors opened, there was nobody there. Just the same grey corridor.  
+**MIN-JUN:** At four, the corridor lights were off. At six, I could hear a TV somewhere, very far away. At ten, I couldn't hear anything at all.  
+**MIN-JUN:** I pressed five. My own floor.  
+**MIN-JUN:** I didn't look. I could hear her breathing. She stood so close, I could feel it on my neck. Warm.  
+**MIN-JUN:** I pressed one. The elevator went up.  
 
-## 7. After
-KENTA: My father met me at the station. Grandpa didn't hug me goodbye. He didn't look at me at all. I never went back.
-That winter, Grandpa died, and left this letter. After Dad read it, he never once let me hold my baby sister.
+## 5. Floor Ten - the same building, silent, every door open, a red sky
 
-## 8. The letter
-KENTA: Tonight, I read it.
-GRANDPA: (the letter) Son. I have to tell you what we did. The salt turned black at one o'clock, all four bowls at once.
-Salt goes black when she comes near. All four at once means she was in the middle of the room. I knocked at two. I asked
-him about the carp. A boy doesn't forget the biggest fish of his life. He didn't answer. In the morning, we put a
-blanket over its head, and we drove it out of the village ourselves, past the old pines. We carried her out.
-I don't know where Kenta is. Some evenings, I hear him at the hedge. He can't say his name any more. He just says
-po... po... po. Don't let it near the baby.
+**MIN-JUN:** It was my building. The same doors, the same shoes outside the same flats.  
+**MIN-JUN:** But every door was open, and every flat was empty. No cars on the road. No lights in the city. Just that red sky.  
+**MIN-JUN:** I shouted. Nobody answered. Not even an echo.  
+**MIN-JUN:** I went down to the fifth floor. Our door was open too. The rice cooker was on. Mum's note was still on the fridge.  
+**MIN-JUN:** My phone said one twenty a.m. It said one twenty a.m. the whole time I was there.  
+**MIN-JUN:** No signal. And at the top of the screen, her text from that night. Did you eat?  
+**MIN-JUN:** I typed yes. It wouldn't send.  
 
-## 9. The rule
-(The apartment. He puts the letter down.)
-KENTA: My grandfather was wrong about one thing. I knew about the carp. A split tail. I watched him catch it, from the
-reeds. I just didn't want to talk. A good boy doesn't answer the door. That's the rule.
-(He stands up - and keeps standing up. His head bends against the ceiling. On the wall behind him, his shadow is
-wearing a wide hat.)
-(The village, night. Above the hedge, a white hat moves slowly along.)
-YOUNG KENTA: (the same sound, in a boy's voice) Po... po... po...
-(Black. EIGHT FEET TALL.)
+## 6. The Way Back - again and again; the sound; the hand on his shoulder
 
-## The clues (all in plain sight on a second watch)
-- A white hat in the reeds while Kenta catches the carp: she was watching him.
-- The lost hour at the gap in the hedge - "it felt like a minute".
-- He has to duck under the kitchen door; the dog hides from him; he lies to Grandpa and doesn't know why.
-- All four bowls of salt go black at once: not something coming closer from outside, but something in the middle.
-- On the paper door, the shadow of the knocking Grandpa is Grandpa's height.
-- He won't answer the one question only Kenta could answer.
-- "Po... po... po..." right outside the van window: the real Kenta, running beside the van, trying to say his name.
-- The old pine splits as the van passes it; Grandpa won't look at him; Dad keeps him away from the baby.
-- In the first scene we only ever see him sitting down.
+**MIN-JUN:** Ji-ho's forum said there's a way back. You play the game again, from floor ten. And if the woman gets in, you still don't look, and you still don't speak.  
+**MIN-JUN:** She got in again, at five. I didn't look. I pressed one. It went up.  
+**MIN-JUN:** I tried again. And again. Every time, she got in at five. Every time, she stood behind me, breathing, and every time, the lift went up.  
+**MIN-JUN:** I counted the rides. Forty. A hundred. After five hundred, I stopped counting.  
+**MIN-JUN:** Once, I heard her make a sound. Like she was trying not to cry.  
+**MIN-JUN:** Once, I felt her hand. Just for a second. Here, on my shoulder. Then she took it away, very fast.  
+**MIN-JUN:** I didn't speak to her. That's the rule.  
+
+## 7. The Doors - her reflection in the steel
+
+**MIN-JUN:** I don't know how many times I played. Then one night, I noticed the doors.  
+**MIN-JUN:** You aren't allowed to look at her. Nobody said anything about her reflection.  
+**MIN-JUN:** It was Mum. Older. Much older. Her hair had gone grey.  
+**MIN-JUN:** She was holding my school card. The one with my photo on it. The one they put on the posters.  
+**MIN-JUN:** Her lips were moving. She was counting the floors under her breath, the way I count them.  
+**MIN-JUN:** She was wearing her long grey coat. The one from the hook by our door.  
+
+## 8. Six Years - floor one opens for her, never for him; the posters
+
+**MIN-JUN:** The lift stopped at one. For her. Never for me.  
+**MIN-JUN:** She stepped out. She didn't look back. She's not allowed to either.  
+**MIN-JUN:** I disappeared six years ago. For me it's still the same night. For her, it's been more than two thousand nights.  
+**MIN-JUN:** And every night, at one in the morning, she plays the game to come and find me.  
+**MIN-JUN:** Some nights she's so tired, she has to lean on the rail. She still doesn't look.  
+**MIN-JUN:** If she looks at me, we're both lost. If I speak to her, we're both lost. So we just stand there.  
+**MIN-JUN:** A foot apart. Every night. Neither of us says a word.  
+**MIN-JUN:** And the last thing I ever said to her was, why don't you just live at the hospital.  
+
+## 9. One A.M. - the guard's monitor; an old woman alone in the lift; a whisper
+
+**MR PARK:** There she goes again. The lift lady.  
+**MIN-JUN:** The neighbours think she lost her mind when I disappeared. Mr Park, the guard, lets her ride. He's never once asked her why.  
+**MIN-JUN:** She isn't lost. She's the only one who knows exactly where I am.  
+**MUM:** Rice in the cooker, Min-jun. I'm home.  
+**MIN-JUN:** I'm sorry, Mum. I can't say it. Not out loud. Not yet.  
+

@@ -1,0 +1,500 @@
+{
+ "generatedAt": "2026-12-25T06:19:27.372Z",
+ "files": {
+  "boy/boy_001_hello.wav": {
+   "duration": 4.492,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "boy/boy_002_hello.wav": {
+   "duration": 4.443,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "boy/boy_003_minute.wav": {
+   "duration": 2.852,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "boy/boy_004_comein.wav": {
+   "duration": 1.459,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "boy/boy_005_stopped.wav": {
+   "duration": 1.829,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "boy/boy_006_hello.wav": {
+   "duration": 2.164,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "dale/dale_001_lily.wav": {
+   "duration": 6.846,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "dale/dale_002_draughty.wav": {
+   "duration": 10.329,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "dale/dale_003_realtor.wav": {
+   "duration": 8.234,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "dale/dale_004_play.wav": {
+   "duration": 7.332,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "dale/dale_005_mother.wav": {
+   "duration": 7.984,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "dale/dale_006_sing.wav": {
+   "duration": 6.199,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "girl/girl_001_car.wav": {
+   "duration": 2.371,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "girl/girl_002_dark.wav": {
+   "duration": 3.202,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "girl/girl_003_remember.wav": {
+   "duration": 1.887,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "girl/girl_004_coming.wav": {
+   "duration": 2.374,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "girl/girl_005_shh.wav": {
+   "duration": 2.641,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "girl/girl_006_here.wav": {
+   "duration": 3.773,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sarah/sa_001_twenty.wav": {
+   "duration": 6.596,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sarah/sa_002_bravest.wav": {
+   "duration": 5.829,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sarah/sa_003_dales.wav": {
+   "duration": 6.514,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sarah/sa_004_sixteen.wav": {
+   "duration": 4.566,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sarah/sa_005_cold.wav": {
+   "duration": 6.192,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sarah/sa_006_nobody.wav": {
+   "duration": 4.984,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sarah/sa_007_doors.wav": {
+   "duration": 8.87,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sarah/sa_008_upstairs.wav": {
+   "duration": 9.816,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sarah/sa_009_settle.wav": {
+   "duration": 3.989,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sarah/sa_010_kitchen.wav": {
+   "duration": 7.213,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sarah/sa_011_knock.wav": {
+   "duration": 3.803,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sarah/sa_012_kids.wav": {
+   "duration": 6.424,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sarah/sa_013_wiped.wav": {
+   "duration": 2.914,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sarah/sa_014_no.wav": {
+   "duration": 5.779,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sarah/sa_015_howlong.wav": {
+   "duration": 1.501,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sarah/sa_016_stories.wav": {
+   "duration": 6.517,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sarah/sa_017_locked.wav": {
+   "duration": 7.399,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sarah/sa_018_phone.wav": {
+   "duration": 3.561,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sarah/sa_019_running.wav": {
+   "duration": 7.631,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sarah/sa_020_asked.wav": {
+   "duration": 6.563,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sarah/sa_021_threat.wav": {
+   "duration": 3.452,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sarah/sa_022_mom.wav": {
+   "duration": 1.083,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sarah/sa_023_ear.wav": {
+   "duration": 8.409,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sarah/sa_024_sang.wav": {
+   "duration": 5.774,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sarah/sa_025_name.wav": {
+   "duration": 6.324,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sarah/sa_026_laughed.wav": {
+   "duration": 5.356,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sarah/sa_027_breath.wav": {
+   "duration": 8.235,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sarah/sa_028_three.wav": {
+   "duration": 9.77,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sarah/sa_029_held.wav": {
+   "duration": 4.829,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sarah/sa_030_showed.wav": {
+   "duration": 3.916,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sarah/sa_031_flashlight.wav": {
+   "duration": 6.238,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sarah/sa_032_eyes.wav": {
+   "duration": 8.858,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sarah/sa_033_already.wav": {
+   "duration": 10.122,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sarah/sa_034_whatever.wav": {
+   "duration": 6.375,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sarah/sa_035_kept.wav": {
+   "duration": 2.466,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sarah/sa_036_moved.wav": {
+   "duration": 6.331,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sarah/sa_037_girls.wav": {
+   "duration": 6.546,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sarah/sa_038_letthem.wav": {
+   "duration": 3.484,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sarah/sa_039_stop.wav": {
+   "duration": 2.621,
+   "channels": 1,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sfx/bass_hit.wav": {
+   "duration": 2,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/boom_hit.wav": {
+   "duration": 3,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/car_door.wav": {
+   "duration": 1.4,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/city_night.wav": {
+   "duration": 30.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/clock_ticks.wav": {
+   "duration": 40.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/cloth_rustle.wav": {
+   "duration": 1.15,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/door_close.wav": {
+   "duration": 1,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/door_open.wav": {
+   "duration": 1.3,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/door_touch.wav": {
+   "duration": 0.8,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/floor_creak.wav": {
+   "duration": 1.8,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/footsteps_in.wav": {
+   "duration": 2.6,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/heartbeat_loop.wav": {
+   "duration": 41.643,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/hill_wind.wav": {
+   "duration": 40.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/house_tone.wav": {
+   "duration": 40.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/knock_soft.wav": {
+   "duration": 1.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/lock_turn.wav": {
+   "duration": 0.6,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/low_horror_drone.wav": {
+   "duration": 60.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/musicbox_lullaby.wav": {
+   "duration": 34.786,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/phone_pickup.wav": {
+   "duration": 0.6,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/phone_vibrate.wav": {
+   "duration": 1.1,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/riser_short.wav": {
+   "duration": 2,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/room_tone.wav": {
+   "duration": 40.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/soft_sob.wav": {
+   "duration": 2.6,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/stinger.wav": {
+   "duration": 2.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/sub_drop.wav": {
+   "duration": 2,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/tension_pulse.wav": {
+   "duration": 60.5,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sfx/whoosh_1.wav": {
+   "duration": 0.7,
+   "channels": 2,
+   "sampleRate": 48000
+  },
+  "sheriff/sher_001_tracks.wav": {
+   "duration": 7.914,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sheriff/sher_002_outside.wav": {
+   "duration": 2.798,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  },
+  "sheriff/sher_003_line.wav": {
+   "duration": 4.663,
+   "channels": 2,
+   "sampleRate": 24000,
+   "provider": "fish"
+  }
+ }
+}
