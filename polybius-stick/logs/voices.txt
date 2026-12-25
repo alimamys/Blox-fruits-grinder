@@ -1,0 +1,71 @@
+
+> desert-road-stick@1.0.0 generate-voices
+> node scripts/generate-voices.mjs --provider fish
+
+Exported 59 voice lines for 7 characters -> build/voice-data.json
+Wrote performance script + SSML for 59 lines -> voice-scripts/
+  [  1] danny/dn_001_summer.wav                               6.45s
+  [  2] danny/dn_002_word.wav                                 9.61s
+  [  3] danny/dn_003_myth.wav                                 4.57s
+  [  4] danny/dn_004_best.wav                                 7.10s
+  [  5] danny/dn_005_alley.wav                                9.76s
+  [  6] danny/dn_006_lived.wav                                8.87s
+  [  7] kev/kv_001_new.wav                                    2.94s
+  [  8] danny/dn_007_eleventh.wav                            10.05s
+  [  9] danny/dn_008_order.wav                                5.71s
+  [ 10] pike/pk_001_leave.wav                                 4.76s
+  [ 11] marcy/mc_001_credits.wav                              4.15s
+  [ 12] danny/dn_009_alone.wav                                1.81s
+  [ 13] danny/dn_010_tunnel.wav                               9.12s
+  [ 14] danny/dn_011_beautiful.wav                            6.64s
+  [ 15] danny/dn_012_flash.wav                                6.30s
+  [ 16] kev/kv_002_what.wav                                   2.43s
+  [ 17] marcy/mc_002_headache.wav                             3.54s
+  [ 18] danny/dn_013_read.wav                                 5.45s
+  [ 19] danny/dn_014_words.wav                                4.29s
+  [ 20] danny/dn_015_did.wav                                  1.23s
+  [ 21] danny/dn_016_nightmares.wav                           7.68s
+  [ 22] kev/kv_003_pulling.wav                                4.42s
+  [ 23] danny/dn_017_busstop.wav                              7.48s
+  [ 24] danny/dn_018_me.wav                                   3.45s
+  [ 25] marcy/mc_003_who.wav                                  2.66s
+  [ 26] danny/dn_019_more.wav                                 8.91s
+  [ 27] danny/dn_020_bike.wav                                 6.09s
+  [ 28] danny/dn_021_never.wav                                5.46s
+  [ 29] danny/dn_022_closing.wav                              8.72s
+  [ 30] danny/dn_023_company.wav                              8.47s
+  [ 31] danny/dn_024_paper.wav                                9.81s
+  [ 32] danny/dn_025_hid.wav                                  5.46s
+  [ 33] danny/dn_026_list.wav                                10.74s
+  [ 34] danny/dn_027_circled.wav                              5.11s
+  [ 35] suit/su_001_him.wav                                   0.57s
+  [ 36] suit/su_002_car.wav                                   2.15s
+  [ 37] danny/dn_028_gone.wav                                11.04s
+  [ 38] pike/pk_002_ten.wav                                   3.41s
+  [ 39] danny/dn_029_rumour.wav                               9.41s
+  [ 40] danny/dn_030_car.wav                                  5.53s
+  [ 41] danny/dn_031_scholarship.wav                         11.24s
+  [ 42] mom/mo_001_picked.wav                                 5.36s
+  [ 43] danny/dn_032_cheque.wav                               6.80s
+  [ 44] danny/dn_033_school.wav                               1.61s
+  [ 45] danny/dn_034_white.wav                                7.14s
+  [ 46] suit/su_003_tell.wav                                  2.01s
+  [ 47] young/yd_001_says.wav                                 2.50s
+  [ 48] suit/su_004_good.wav                                  1.69s
+  [ 49] danny/dn_035_test.wav                                 8.03s
+  [ 50] danny/dn_036_couldnt.wav                              8.87s
+  [ 51] danny/dn_037_million.wav                              5.79s
+  [ 52] danny/dn_038_patient.wav                              7.04s
+  [ 53] danny/dn_039_suit.wav                                 3.12s
+  [ 54] danny/dn_040_pocket.wav                               7.24s
+  [ 55] danny/dn_041_free.wav                                 7.48s
+  [ 56] danny/dn_042_most.wav                                 8.47s
+  [ 57] danny/dn_043_sorry.wav                                5.21s
+  [ 58] danny/dn_044_watching.wav                             7.80s
+  [ 59] danny/dn_045_way.wav                                  3.20s
+
+Generated 59 line(s), 0 unchanged, in 109s with provider "fish" (4,564 characters sent).
+retime: 93 audio files (59 voice, 5.9 min of speech)
+retime: wrote src/data/generated/audioManifest.json - the timeline now uses the real durations.
+retime: run `npm run check` for a scene-by-scene timing report.
+VOICESDONE

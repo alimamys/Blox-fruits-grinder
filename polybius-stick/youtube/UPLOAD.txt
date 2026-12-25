@@ -1,0 +1,77 @@
+POLYBIUS (stick-figure style, same code-drawn look as The Elevator Game, Can We Come In?, Kisaragi Station and The Brights)
+=========================================================================================================================
+
+FILE
+out/polybius_1080p_send.mp4     (1920x1080, 24 fps, 7:06 - the copy sent to you; upload this one)
+out/polybius_1080p_upload.mp4   (same film at a higher bitrate, kept on the build machine)
+
+TITLE (same pattern as your older videos)
+Polybius | Animated Horror Story
+
+ALTERNATIVE TITLES (for Test & Compare)
+- The Arcade Game Nobody Made | Animated Horror Story
+- I Was the Best Player Polybius Ever Had | Animated Horror Story
+
+DESCRIPTION
+------------------------------------------------------------
+In the summer of 1981, there was a game in a Portland arcade that nobody made. A black cabinet in the back corner,
+one word down the side. Kids who played it got headaches, nightmares, and worse. You've probably heard the myth.
+I was the best player it ever had. And I'm the only one still alive.
+
+0:00 Game over
+0:35 Star Alley
+1:30 The game
+2:17 The sick kids
+3:12 The men in suits
+4:12 Gone
+4:48 The one
+5:58 Still looking
+
+Photosensitivity note: this film contains a few soft, single screen flashes (never more than one every 1.5 seconds,
+nothing strobing).
+
+About the story: "Polybius" is our own original story built on a well-known internet legend about a mysterious 1981
+arcade cabinet. The characters, the arcade, the places, the events and the ending are invented. It is not a claim
+about any real person, company or event.
+
+Credits - animation: original. Voices: Fish Audio. Backgrounds painted with an image model from our own layouts;
+characters drawn and animated in code. Sound effects built from Creative Commons recordings.
+Sound effects used under Creative Commons Attribution (CC BY):
+• "20080505_1306playground01.wav" by Asparagus_P - https://freesound.org/s/52882/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: morning_street
+• "light suburban ambiance.wav" by dkaufman - https://freesound.org/s/121287/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: morning_street
+• "20070408.vineyard.night.wav" by dobroide - https://freesound.org/s/33794/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: summer_night
+• "thrush_city.mp3" by dobroide - https://freesound.org/s/4250/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: morning_street
+• "Car in the Distance" by FairhavenCollection - https://freesound.org/s/376994/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: morning_street
+• "Pulsacions del cor.wav" by flosicalcat59 - https://freesound.org/s/238929/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: heartbeat_loop
+• "Creak_12.wav" by HerbertBoland - https://freesound.org/s/29685/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: door_open
+• "Subway speaker malfunction.wav" by jobro - https://freesound.org/s/75131/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: glitch
+• "wooden_door_close.wav" by joedeshon - https://freesound.org/s/117415/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: door_close
+• "Staircase Impulse-Response long reverb 20m away clap" by jorickhoofd - https://freesound.org/s/160138/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: arcade_bed, boom_hit, game_flash, game_spin, low_horror_drone, riser_short, stinger, sub_drop, tension_pulse, whoosh_1
+• "Basement Impulse-Response reverb 6m away medium-pitched clap" by jorickhoofd - https://freesound.org/s/160143/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: bass_hit, phone_alert
+• "Ambient poolhall/school background noise, children/adolescents talking" by Loffy - https://freesound.org/s/269584/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: arcade_bed
+• "CPU Fan and HDD atmosphere" by TRNGLE - https://freesound.org/s/378070/ - CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - used in: computer_fan
+
+#animatedhorror #scarystories #urbanlegend
+------------------------------------------------------------
+
+TAGS
+polybius, polybius arcade, polybius urban legend, arcade urban legend, 1981 arcade game, men in black arcade, video game creepypasta, urban legend, creepypasta, animated horror story, horror animation, scary story, stick figure horror, twist ending horror, retro gaming horror
+
+THUMBNAILS (youtube/)
+- thumbnail_A_dont_play_it.jpg      DON'T PLAY IT    (first choice: the black cabinet glowing in the dark arcade, Danny staring)
+- thumbnail_B_they_chose_me.jpg     THEY CHOSE ME    (the printout: every line crossed out, D.R. circled in red - Test & Compare)
+- thumbnail_C_can_you_read_it.jpg   CAN YOU READ IT? (the game screen, shapes in the tunnel - spare)
+
+SETTINGS
+- Audience: No, it's not made for kids
+- Category: Film & Animation   |   Language: English
+- Altered or synthetic content: answer honestly. The backgrounds are AI-painted cartoon art and the voices are
+  AI text-to-speech (not realistic footage of real people or places).
+
+PINNED COMMENT
+Did you see the words in the flash? (Be honest.)
+
+SHORTS (channel-branding/shorts/)
+- short_polybius_1_game.mp4    "A game nobody made" / "showed up in our arcade."     (1:32-2:17)
+- short_polybius_2_list.mp4    "They never took the coins." / "They took paper."    (3:32-4:11)
+- titles and descriptions: ../channel-branding/shorts/POLYBIUS_SHORTS.txt

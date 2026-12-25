@@ -1,0 +1,97 @@
+{
+ "total": 425.7916666666667,
+ "scenes": [
+  {
+   "id": "open",
+   "name": "Game over",
+   "start": 0,
+   "duration": 35.708,
+   "narrationText": "In the summer of nineteen eighty-one, there was a game in a Portland arcade that nobody made. No company name. No copyright. No coin box you could open. Just one word down the side, in white letters. Polybius. You've probably read about it online. Most people think it's a myth. I was the best player it ever had. And I'm the only one still alive to say so.",
+   "dialogueIds": []
+  },
+  {
+   "id": "arcade",
+   "name": "Star Alley",
+   "start": 35.708,
+   "duration": 54.833,
+   "narrationText": "Star Alley was a hole in the wall on Eighty-Second Avenue. Ten cabinets, sticky carpet, and Mr Pike behind the counter, making change. That summer, Kev and Marcy and me practically lived there. Twelve years old. A dollar each, if we were lucky. One Monday, there was an eleventh cabinet, in the back corner. Black, with no pictures on the side. Nobody saw it come in. Mr Pike said he didn't order it. He said he didn't remember plugging it in. Nobody left it alone.",
+   "dialogueIds": [
+    "kv_001_new",
+    "pk_001_leave",
+    "mc_001_credits"
+   ]
+  },
+  {
+   "id": "game",
+   "name": "The game",
+   "start": 90.542,
+   "duration": 47.208,
+   "narrationText": "It was a shooting game, sort of. Black and white shapes, spinning, and a tunnel that pulled you in, deeper every level. It was the most beautiful thing I'd ever seen. You couldn't stop looking at it. You didn't want to. And every few seconds, there was a flash. Like a picture, in between the pictures. Kev couldn't see it. Marcy couldn't stand it. But I could read it. Two words. Every time. Keep playing. So I did.",
+   "dialogueIds": [
+    "kv_002_what",
+    "mc_002_headache"
+   ]
+  },
+  {
+   "id": "sick",
+   "name": "The sick kids",
+   "start": 137.75,
+   "duration": 54.458,
+   "narrationText": "After a week, Kev started having nightmares. His mom said he woke up screaming about a tunnel, every single night. Marcy blacked out at the bus stop on Foster Road. When they found her, she didn't know her own address. When I went round to see her, she didn't know me. More kids got sick. Headaches. Nosebleeds. Kids falling asleep in class, and not waking up when the bell rang. A boy from Lents fell asleep riding his bike home, and rolled right out into traffic. I played it every single day. I never got so much as a headache.",
+   "dialogueIds": [
+    "kv_003_pulling",
+    "mc_003_who"
+   ]
+  },
+  {
+   "id": "suits",
+   "name": "The men in suits",
+   "start": 192.208,
+   "duration": 60.208,
+   "narrationText": "Every night at closing time, two men in grey suits came in to empty it. Same suits. Same grey car outside. Mr Pike said they were from the company. When I asked him which company, he looked at me like he didn't understand the question. They never took any coins out. They opened a panel in the back, and took out paper. Long printouts, folded like an accordion. One night I hid behind the pinball machine at closing time, and watched them read it. It was a list. Initials, and scores, and dates. Almost every line was crossed out. Kev's. Marcy's. The boy from Lents. One line was circled. D. R. Daniel Reyes. Me.",
+   "dialogueIds": [
+    "su_001_him",
+    "su_002_car"
+   ]
+  },
+  {
+   "id": "gone",
+   "name": "Gone",
+   "start": 252.417,
+   "duration": 36,
+   "narrationText": "The next morning, the cabinet was gone. No van. No delivery men. Just a clean square on the dirty carpet, where it used to stand. Kev's nightmares stopped. Marcy never got her memory back. By September, everybody said the whole thing was a rumour. And on the first day of school, there was a grey car outside my house.",
+   "dialogueIds": [
+    "pk_002_ten"
+   ]
+  },
+  {
+   "id": "one",
+   "name": "The one",
+   "start": 288.417,
+   "duration": 70.208,
+   "narrationText": "They told my mom it was a scholarship. A special school, for gifted children. Everything paid for. Even a little money, for the family. She cried, she was so proud. She was still holding the cheque when the car pulled away. It wasn't a school. It was a white room with a screen in it. And men in grey suits behind the glass, with notebooks. Polybius was never a game. It was a test. Ten thousand kids could look at it, and it would hurt every single one of them. It wasn't looking for a high score. It was looking for the one kid it couldn't hurt. The one who could read the pictures in between. One in a million. That's what they told me. One in a million.",
+   "dialogueIds": [
+    "mo_001_picked",
+    "su_003_tell",
+    "yd_001_says",
+    "su_004_good"
+   ]
+  },
+  {
+   "id": "still",
+   "name": "Still looking",
+   "start": 358.625,
+   "duration": 64.667,
+   "narrationText": "They were very patient with me. They taught me everything. I've worked for them for forty years now. I'm the one in the grey suit, these days. We don't need cabinets any more. We don't need arcades. Every kid on Earth carries a screen in their pocket. We put it out last month. A free game. Spinning shapes, and a tunnel that pulls you in. Most of the kids who play it will just get headaches. Some will get nightmares. Some... won't wake up. I'm sorry about that. I really am. But we have to find the next one. So if you're watching this, and the shapes are spinning, and every few seconds you can read something, in between the pictures... Don't worry. We're already on our way.",
+   "dialogueIds": []
+  },
+  {
+   "id": "end",
+   "name": "End",
+   "start": 423.292,
+   "duration": 2.5,
+   "narrationText": "",
+   "dialogueIds": []
+  }
+ ]
+}
